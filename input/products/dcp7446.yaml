@@ -1,0 +1,21 @@
+id: dcp7446
+slug: dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor
+titulo: Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar
+descricao: Zero Açúcar
+preco_brl: 32.0
+preco_texto_fonte: R$ 32,00
+categoria: Sobremesas
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fdbbd83e3-cb75-49c4-88fd-bd219593495e%3Fv%3D2026-08-01T13%3A51%3A46%2B00%3A00
+imagem_arquivo: input\products\images\dcp7446.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

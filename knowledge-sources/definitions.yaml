@@ -1,0 +1,179 @@
+schema_version: 1
+document:
+  page_size: A4
+  orientation: portrait
+  title: Doce Menu
+  language: pt-BR
+design:
+  palette:
+    paper: '#F7F2E9'
+    paper-deep: '#EAE2D4'
+    olive: '#596B56'
+    olive-dark: '#384438'
+    gold: '#B49A70'
+    rust: '#A96655'
+    ink: '#36372F'
+    muted: '#77756B'
+    rule: '#D8CEBD'
+  typography:
+    display: Montserrat
+    section: Playfair Display
+    body: Open Sans
+    interface: Open Sans
+    header: Olivia
+  components:
+    food_image:
+      border_width: 0.25mm
+      border_radius: 1mm
+    text_only_row:
+      min_height: 14mm
+      vertical_padding: 1mm
+  principles:
+  - Use clear category headings and consistent item-name, description, and price hierarchy.
+  - Keep descriptions concise and omit them when source data is absent.
+  - Use food photography for dishes and desserts; keep beverage lists typographic.
+  - Use the supplied logo consistently and preserve generous page margins.
+  - Use Playfair Display for section titles while preserving the Doce Cozinha palette and rectangular food photography.
+research:
+  consulted_on: 2026-11-26
+  scope_note: References are template galleries and platform-authored examples, used for general visual direction rather than copying a specific template.
+  sources:
+  - title: 10 Modelos de Cardapio Gratuitos que Todo Restaurante Precisa
+    publisher: BOWWE
+    url: https://bowwe.com/pt/blog/modelos-de-cardapio-para-restaurantes
+    reuse: Textual reference only; source artwork was not copied or redistributed.
+    observations:
+    - Separate categories and keep descriptions concise.
+    - Make prices easy to locate and use food photography selectively.
+    - Italian and dessert examples helped inform the food imagery and palette direction.
+  - title: Modelos de Menu para Restaurante
+    publisher: Venngage
+    url: https://pt.venngage.com/templates/menus/restaurant
+    reuse: Textual reference only; templates were not downloaded or redistributed.
+    observations:
+    - Adapt layout and typography to the restaurant brand.
+    - Use clear sections and a legible hierarchy.
+    - The gallery includes varied restaurant categories and pastel template examples.
+  - title: Italian Taste | Food Menu template
+    publisher: BOWWE
+    url: https://bowwe.com/pt/preview/micropage/italian-taste/en?mode=767
+    reuse: General inspiration only; no template copy, wording, images, logo, or distinctive graphics reused.
+    observations:
+    - Course-led food sections and repeated name, description, image, and price fields informed the menu hierarchy.
+    - Retain Doce Cozinha's palette, fonts, square-cornered imagery, section names, and product data for a distinct result.
+catalog:
+  category_order:
+  - Entradas
+  - Pratos
+  - Sobremesas
+  - Bebidas
+  - Vinhos
+  section_group_headings:
+    Bebidas: Para acompanhar
+  product_display:
+    food_categories:
+    - Entradas
+    - Pratos
+    - Sobremesas
+    text_only_categories:
+    - Bebidas
+    - Vinhos
+    required_fields:
+      food:
+      - image
+      - name
+      - price
+      text_only:
+      - name
+      - price
+    optional_fields:
+    - description
+  beverage_order:
+  - Refrigerantes
+  - Sucos
+  - Água
+  - Cervejas
+  wine_order:
+  - Vinhos
+  - Espumantes
+  - Serviço
+  flow_groups:
+  - - Bebidas
+    - Vinhos
+  section_intros:
+    Entradas: Para abrir a mesa
+    Pratos: Receitas para apreciar sem pressa
+    Bebidas: ''
+    Vinhos: Rótulos e serviço para acompanhar a mesa
+    Sobremesas: Um final feito para ficar na memória
+  category_ids:
+    Entradas:
+    - ppb8058
+    - uxw8612
+    - yoc2899
+    - zfe0573
+    - fzc2521
+    - aks4688
+    Pratos:
+    - ata9993
+    - cia9644
+    - ebu2976
+    - flx1079
+    - gcq7124
+    - lem9922
+    - mmz3801
+    - nca1964
+    - rkg5140
+    - rkj7602
+    - xyc7659
+    Sobremesas:
+    - dcp7446
+    - hkz1214
+    - lhf1740
+  beverage_groups:
+    Refrigerantes:
+    - csc8101
+    - hxm9327
+    - imc8197
+    - jmm6051
+    - mmq9843
+    - svm2582
+    - uet3576
+    - xpz2112
+    Sucos:
+    - bbf0650
+    - eqs4668
+    - jgj3794
+    - ktz5206
+    - oah1169
+    - scs4375
+    - vxt5547
+    Água:
+    - cvs5147
+    - sel3235
+    Cervejas:
+    - mrv6349
+    - rrr1361
+    - xdk1634
+  wine_groups:
+    Vinhos:
+    - bck0680
+    - bzu1643
+    - edf4391
+    - eol7652
+    - fwi4240
+    - gmm7059
+    - hvh5052
+    - mgf8782
+    - mqi1439
+    - mso1177
+    - njb4147
+    - qua0288
+    - rfo8796
+    - tjc6926
+    - wdq1724
+    - ymn1370
+    Espumantes:
+    - wfu5561
+    Serviço:
+    - qdg3150

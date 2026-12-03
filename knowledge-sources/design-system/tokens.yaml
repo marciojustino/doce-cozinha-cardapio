@@ -1,0 +1,89 @@
+# Tokens de design — Doce Cozinha (extraídos/inferidos da logomarca)
+# Fonte: input/marca/logo_transparente.png
+# Uso: cardápio físico A4, impressão profissional
+schema_version: 1
+
+brand:
+  name: "Doce Cozinha"
+  proprietor: "Lívia Corrêa"
+  tagline_visual: "Cozinha italiana · alma mineira"
+
+color:
+  # Aproximações visuais extraídas da logomarca (refinar com manual oficial se disponível)
+  extracted:
+    cream: "#F3E6C8"        # fundo quente do selo
+    cream_light: "#F7F2E9"  # papel claro para composição
+    brown_deep: "#5C3A21"   # traços/texto principal do selo
+    brown: "#6B4423"        # variação de marrom
+    terracotta: "#C65A2E"   # acento floral/ferrugem
+    amber: "#D4A34A"        # detalhe dourado/âmbar
+    ink: "#36372F"          # texto escuro de apoio
+    muted: "#77756B"        # texto secundário
+  semantic:
+    background: "#F7F2E9"
+    background_alt: "#EAE2D4"
+    primary: "#384438"      # verde-oliva profundo (elegância, contraste com quente)
+    primary_mid: "#596B56"
+    accent: "#A96655"       # terracota/ferrugem para preços e destaques
+    accent_warm: "#B49A70"  # dourado discreto para linhas/regras
+    text: "#36372F"
+    text_muted: "#77756B"
+    rule: "#D8CEBD"
+    on_dark: "#FFFDF7"
+
+typography:
+  families:
+    display: "Montserrat" # títulos de itens, categorias e subgrupos
+    section: "Playfair Display" # títulos editoriais de seção
+    heading: "Montserrat" # títulos de itens e categorias
+    body: "Open Sans"     # descrições
+    ui: "Open Sans"       # valores, rótulos e textos de apoio
+    header: "Olivia" # título e cabeçalho recorrente; assinaturas da capa preservam Playfair Display
+  intent:
+    display: "Nomes de itens, categorias e subgrupos com leitura clara."
+    section: "Títulos de seção com acabamento editorial e contraste com o corpo sans-serif."
+    heading: "Nomes de itens e categorias em Montserrat."
+    body: "Descrições em Open Sans para leitura confortável na impressão."
+    ui: "Valores, rótulos e metadados em Open Sans."
+    header: "Título Doce Menu e cabeçalho recorrente usam Olivia; assinaturas da capa mantêm Playfair Display."
+  fallbacks:
+    display: ["Arial", "Helvetica", "sans-serif"]
+    section: ["Georgia", "Times New Roman", "serif"]
+    heading: ["Arial", "Helvetica", "sans-serif"]
+    body: ["Arial", "Helvetica", "sans-serif"]
+    ui: ["Arial", "Helvetica", "sans-serif"]
+    header: ["Georgia", "Times New Roman", "serif"]
+
+spacing:
+  page_margin_mm:
+    top: 11
+    right: 14
+    bottom: 9
+    left: 14
+  rhythm_mm:
+    section_gap: 3
+    item_gap: 2
+    text_row_padding_v: 1
+
+components:
+  header:
+    style: "imagem intimista com gradiente vertical esmaecendo para legibilidade"
+    title: "Doce Menu"
+    logo_position: "ao lado do título"
+    gradient: "vertical (fade suave para garantir contraste do título e da logomarca)"
+  food_image:
+    border_width_mm: 0.25
+    border_radius_mm: 1
+    border_color_token: "color.semantic.rule"
+  text_only_row:
+    min_height_mm: 14
+    vertical_padding_mm: 1
+  price:
+    emphasis: "accent"
+    alignment: "direita"
+
+imagery:
+  tone: "fotografia acolhedora, luz quente, enquadramento limpo"
+  treatment: "recorte consistente, sem distorção; borda sutil e raio discreto"
+  categories_with_image: ["Entradas", "Pratos", "Sobremesas"]
+  categories_text_only: ["Bebidas", "Vinhos"]

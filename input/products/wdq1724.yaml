@@ -1,0 +1,32 @@
+id: wdq1724
+slug: wdq1724-condor-peak-chardonnay-2025
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/wdq1724-condor-peak-chardonnay-2025
+titulo: Condor Peak Chardonnay 2025
+descricao: 'Origem: Argentina, Mendoza
+
+
+  Uva: Chardonnay
+
+
+  Classificação: Seco
+
+
+  Harmonização: Pratos leves, carnes brancas, frutos do mar, molhos cítricos ou à
+  base de azeite, ervas frescas ou queijos cremosos. Dicas: peixe assado, pizza de
+  palmito, espaguete com manteiga e sálvia.'
+preco_brl: 94.9
+preco_texto_fonte: R$ 94,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F371b85a2-a33a-4e48-9413-8e751d692b70%3Fv%3D2026-11-14T21%3A19%3A50%2B00%3A00
+imagem_arquivo: input\products\images\wdq1724.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

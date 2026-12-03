@@ -1,0 +1,22 @@
+id: fzc2521
+slug: fzc2521-bruschetta-de-tomate-fresco-gratinada-com-
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-
+titulo: Bruschetta de tomate fresco gratinada com parmesão
+descricao: Pão de fermentação natural, tomate fresco, queijo parmesão
+preco_brl: 34.0
+preco_texto_fonte: R$ 34,00
+categoria: Entradas
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff46affb-67bf-47e1-a7b0-1b6ed34a312f%3Fv%3D2026-11-14T21%3A49%3A37%2B00%3A00
+imagem_arquivo: input\products\images\fzc2521.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria
+  mapeada em definitions.yaml: Entradas.'

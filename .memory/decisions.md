@@ -1,0 +1,26 @@
+# Decisões duráveis — Doce Cozinha
+
+Registre decisões de processo, conteúdo e design. Marque decisões substituídas para que instruções antigas não sejam interpretadas como vigentes.
+
+| Data | Decisão | Motivo / impacto | Estado |
+|---|---|---|---|
+| 2026-11-24 | Imagens de produto ficam em `input/products/images/`; YAMLs referenciam o arquivo no campo `imagem_arquivo`. | Mantém os caminhos consistentes entre extração, validação e geração. | Vigente |
+| 2026-11-24 | Entradas, Pratos e Sobremesas exibem imagem; Bebidas e Vinhos não exibem imagem. | Sustenta a hierarquia visual e a legibilidade das listas. | Vigente |
+| 2026-11-24 | O design system é documentado em `knowledge-sources/design-system/`, inferido da logomarca enquanto não houver manual oficial. | Mantém consistência de paleta, tom e layout. | Vigente |
+| 2026-11-24 | Agentes leem `.memory/MEMORY.md` antes de qualquer outra ação e registram estado, decisões, resultados e pendências de forma enxuta. | Preserva contexto entre sessões sem duplicar fontes ou artefatos. | Vigente |
+| 2026-11-25 | Separar responsabilidades entre Orquestrador, Extrator e Gerador de Cardápio, com Revisor de Extração como QA independente. | Distingue scraping/atualização de dados de renderização e auditoria. | Vigente |
+| 2026-11-25 | `scripts/validate.py` verifica estrutura e correspondência inventário ↔ YAMLs ↔ imagens; não prova fidelidade à loja nem layout do PDF. | Evita atribuir ao validador garantias que ele não fornece. | Vigente |
+| 2026-11-25 | Após edições em lote de dados UTF-8, verificar a codificação e preservar acentos antes de regenerar artefatos. | Evita propagação de mojibake para HTML/PDF. | Vigente |
+| 2026-11-25 | Capa full-bleed, com gradiente preto escurecendo a parte inferior, sem borda, e logomarca ao lado de `Doce Menu`. | Reforça a identidade visual e mantém o título legível. | Vigente |
+| 2026-11-25 | Bebidas seguem Refrigerantes → Sucos → Água → Cervejas; Vinhos seguem Vinhos → Serviço; Cervejas e Vinhos não têm quebra forçada se houver espaço. | Mantém grupos relacionados em sequência. | Atualizada em 2026-11-26 |
+| 2026-11-25 | A estimativa de paginação diferencia itens com imagem de itens text-only. | Evita quebras de página desnecessárias para listas sem imagem. | Vigente |
+| 2026-11-25 | O extrator remove produtos indisponíveis do inventário, mapeamento e base local com evidência; itens sem mapeamento podem receber inferência heurística para categorias existentes. | Mantém o catálogo alinhado à loja e rastreia reclassificações. | Vigente |
+| 2026-11-25 | Antes de extrair, o extrator abre a loja, seleciona `Todos`, recupera URLs e sincroniza `lista-links-produtos.txt`; cria backup se houver diferenças e preserva o inventário se o crawl retornar zero URLs. | Alinha o inventário ao catálogo publicado sem substituir a lista por um crawl vazio. | Vigente |
+| 2026-11-25 | **Tipografia anterior:** Playfair Display, Lora e Allura para itens, corpo e título, respectivamente. | Registro histórico da configuração anterior do cardápio. | **Substituída em 2026-11-26** |
+| 2026-11-26 | Playfair Display em `Doce Menu` e todos os textos dos cabeçalhos; Montserrat em títulos de seção, categorias/subgrupos e nomes dos itens; Open Sans em descrições, valores e textos de apoio fora dos cabeçalhos. | Combina acabamento editorial nos cabeçalhos com legibilidade e hierarquia consistentes no corpo. | Substituída em 2026-11-26 |
+| 2026-11-26 | Olivia (`input/marca/Olivia.ttf`) em `Doce Menu` e no cabeçalho recorrente; manter Playfair Display em `COZINHA ITALIANA · ALMA MINEIRA` e `Doce Cozinha · Lívia Corrêa`; Montserrat e Open Sans nos papéis do corpo. | Aplica Olivia ao título e cabeçalho, preservando a tipografia original das duas assinaturas da capa. | Vigente; esclarece a decisão tipográfica anterior de 2026-11-26 |
+| 2026-11-26 | Cada produto tem uma categoria principal e o campo `subcategoria` em todo YAML; usar `null` quando não se aplica, sem categorias múltiplas. Bebidas e Vinhos mantêm subgrupos ordenados; WFU (`Garibaldi Moscato Zero Álcool`) é Vinhos / Espumantes. | Evita duplicação no cardápio e preserva a classificação de produto em sua fonte YAML; categorias e subcategorias são mapeadas, não presumidas como campos do HTML da loja. | Vigente |
+| 2026-11-26 | Vinhos seguem Vinhos → Espumantes → Serviço. | Inclui a subcategoria de espumantes confirmada pelo usuário. | Vigente; atualiza a ordem de 2026-11-25 |
+| 2026-11-26 | Seções seguem Entradas → Pratos → Sobremesas → Bebidas → Vinhos; exibir uma única divisão visual “Para acompanhar” antes de Bebidas/Vinhos. | Preserva a sequência da refeição e separa visualmente as cartas de comida e bebidas sem reclassificar produtos. | Vigente |
+| 2026-11-26 | Playfair Display nos títulos de seção; Montserrat em nomes e subgrupos; preservar paleta, fotos retangulares e demais elementos próprios da Doce Cozinha ao usar referências externas. | Dá acabamento editorial original sem reproduzir o layout, as imagens ou os elementos gráficos exclusivos de um template consultado. | Vigente |
+| 2026-11-26 | Relatórios de extração devem gerar HTML interativo com campos completos dos YAMLs, mantendo JSON e Markdown como formatos complementares. | Facilita a revisão detalhada sem remover formatos adequados a processamento e leitura simples. | Vigente |

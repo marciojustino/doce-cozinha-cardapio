@@ -1,0 +1,21 @@
+id: lhf1740
+slug: lhf1740-brownie-de-cafe-com-sorvete-de-creme
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/lhf1740-brownie-de-cafe-com-sorvete-de-creme
+titulo: Brownie De Café Com Sorvete De Creme
+descricao: null
+preco_brl: 27.9
+preco_texto_fonte: R$ 27,90
+categoria: Sobremesas
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F1b13a512-0e6b-4ba7-8351-bbdd2322890f%3Fv%3D2026-11-12T23%3A02%3A24%2B00%3A00
+imagem_arquivo: input\products\images\lhf1740.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

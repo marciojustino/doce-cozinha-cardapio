@@ -1,0 +1,21 @@
+id: edf4391
+slug: edf4391-chardonnay-v9-reserva-2024
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/edf4391-chardonnay-v9-reserva-2024
+titulo: Chardonnay V9 Reserva 2024
+descricao: null
+preco_brl: 110.9
+preco_texto_fonte: R$ 110,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fe6e88954-ab31-4247-b379-f218a8eb9c52%3Fv%3D2026-11-14T21%3A47%3A53%2B00%3A00
+imagem_arquivo: input\products\images\edf4391.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

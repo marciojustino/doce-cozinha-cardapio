@@ -1,0 +1,21 @@
+id: bbf0650
+slug: bbf0650-shot-de-limao-dose-25ml
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/bbf0650-shot-de-limao-dose-25ml
+titulo: Limão Taiti Espremido Shot 25ml
+descricao: null
+preco_brl: 3.0
+preco_texto_fonte: R$ 3,00
+categoria: Bebidas
+subcategoria: "Sucos"
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F62e17b93-8316-4465-9481-9e218637d448%3Fv%3D2026-04-20T22%3A29%3A57%2B00%3A00
+imagem_arquivo: input\products\images\bbf0650.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

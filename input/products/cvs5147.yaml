@@ -1,0 +1,21 @@
+id: cvs5147
+slug: cvs5147-agua-mineral-com-limao-300ml
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml
+titulo: Água Mineral Sem Gás São Lourenço 330ml
+descricao: Água mineral São Lourenço sem gás, 330ml
+preco_brl: 6.5
+preco_texto_fonte: R$ 6,50
+categoria: Bebidas
+subcategoria: "Água"
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F829d59c5-a3c2-48f3-a6d3-fac50b29d88e%3Fv%3D2026-04-12T00%3A58%3A46%2B00%3A00
+imagem_arquivo: input\products\images\cvs5147.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

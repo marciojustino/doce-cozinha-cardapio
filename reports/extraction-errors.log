@@ -1,0 +1,118 @@
+2026-11-25 20:05:15,450 | INFO | INVENTÁRIO LOJA: abrindo https://loja.infinitepay.io/docecozinhaliviacorrea para recuperar URLs de produtos...
+2026-11-25 20:05:15,771 | WARNING | [LOJA] Google Chrome não encontrado (BrowserType.launch: Chromium distribution 'chrome' is not found at C:\Users\marci\AppData\Local\Google\Chrome\Application\chrome.exe
+Run "playwright install chrome"). Tentando Chromium headless gerenciado pelo Playwright. 
+2026-11-25 20:05:15,982 | INFO | [LOJA] NAVEGADOR: Chromium do Playwright iniciado em modo headless (fallback).
+2026-11-25 20:05:20,762 | INFO | [LOJA] Categoria 'Todos' selecionada via seletor: button:has-text('Todos')
+2026-11-25 20:05:27,875 | INFO | [LOJA] URLs de produtos encontradas na loja: 58 (Todos selecionado=True)
+2026-11-25 20:05:28,590 | INFO | INVENTÁRIO: backup criado em C:\Users\marci\Downloads\doce_cozinha_base_inventario_lista_links\doce_cozinha_base\reports\lista-links-produtos.backup-20261125-200528.txt
+2026-11-25 20:05:28,591 | INFO | INVENTÁRIO: consolidado com URLs da loja. Adicionadas=1 Removidas=1 Total=58
+2026-11-25 20:05:28,615 | WARNING | Existem 1 YAML(s) que não constam em lista-links-produtos.txt; serão ignorados e não serão extraídos: cjx4386.yaml
+2026-11-25 20:05:28,616 | INFO | Inventário exclusivo: lista-links-produtos.txt | 58 URL(s) válida(s). A extração usará somente este arquivo. Log detalhado: C:\Users\marci\Downloads\doce_cozinha_base_inventario_lista_links\doce_cozinha_base\reports\extraction-errors.log
+2026-11-25 20:05:28,616 | INFO | [1/58 | 2%] [PRODUTO fzc2521] INICIANDO; URL: https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-
+2026-11-25 20:05:28,616 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CARREGAMENTO 1/4: iniciando navegador headless via Playwright (preferência: Google Chrome)...
+2026-11-25 20:05:28,912 | WARNING | [1/58 | 2%] [PRODUTO fzc2521] Google Chrome não encontrado (BrowserType.launch: Chromium distribution 'chrome' is not found at C:\Users\marci\AppData\Local\Google\Chrome\Application\chrome.exe
+Run "playwright install chrome"). Tentando Chromium headless gerenciado pelo Playwright. 
+2026-11-25 20:05:29,119 | INFO | [1/58 | 2%] [PRODUTO fzc2521] NAVEGADOR: Chromium do Playwright iniciado em modo headless (fallback).
+2026-11-25 20:05:29,188 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CARREGAMENTO 2/5: navegando para a página do produto e aguardando o evento load...
+2026-11-25 20:05:30,928 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CARREGAMENTO 3/5: evento load concluído; HTTP=200; URL final=https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-
+2026-11-25 20:05:30,928 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CARREGAMENTO 4/5: aguardando estabilização de rede (networkidle)...
+2026-11-25 20:05:31,995 | INFO | [1/58 | 2%] [PRODUTO fzc2521] Rede estabilizada: estado=networkidle
+2026-11-25 20:05:31,996 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CARREGAMENTO 5/5: aguardando elementos HTML do produto...
+2026-11-25 20:05:32,025 | INFO | [1/58 | 2%] [PRODUTO fzc2521] ELEMENTO PRONTO: h1[data-testid="product-name-txt"]
+2026-11-25 20:05:32,037 | INFO | [1/58 | 2%] [PRODUTO fzc2521] ELEMENTO PRONTO: p[data-testid="product-amount-txt"]
+2026-11-25 20:05:32,042 | INFO | [1/58 | 2%] [PRODUTO fzc2521] ELEMENTO PRONTO: img[alt="image-product"]
+2026-11-25 20:05:32,043 | INFO | [1/58 | 2%] [PRODUTO fzc2521] Página carregada; aguardando estabilização final do DOM (0,5s)...
+2026-11-25 20:05:33,246 | INFO | [1/58 | 2%] [PRODUTO fzc2521] EXTRAINDO: HTML renderizado obtido; HTTP 200; URL final: https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-; 161085 bytes de HTML
+2026-11-25 20:05:33,272 | INFO | [PRODUTO fzc2521] OK título: Bruschetta de tomate fresco gratinada com parmesão
+2026-11-25 20:05:33,272 | INFO | [PRODUTO fzc2521] OK preço: texto='R$ 34,00'; valor_numérico=34.00
+2026-11-25 20:05:33,272 | INFO | [PRODUTO fzc2521] OK descrição: Pão de fermentação natural, tomate fresco, queijo parmesão
+2026-11-25 20:05:33,272 | INFO | [PRODUTO fzc2521] OK URL da imagem: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff46affb-67bf-47e1-a7b0-1b6ed34a312f%3Fv%3D2026-11-14T21%3A49%3A37%2B00%3A00
+2026-11-25 20:05:33,272 | INFO | [PRODUTO fzc2521] DOWNLOAD IMAGEM: tentativa 1/4: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff46affb-67bf-47e1-a7b0-1b6ed34a312f%3Fv%3D2026-11-14T21%3A49%3A37%2B00%3A00
+2026-11-25 20:05:35,680 | INFO | [PRODUTO fzc2521] DOWNLOAD IMAGEM concluído na tentativa 1/4: fzc2521.webp (500104 bytes)
+2026-11-25 20:05:35,682 | INFO | [PRODUTO fzc2521] OK imagem baixada: input\products\images\fzc2521.webp (500104 bytes)
+2026-11-25 20:05:35,689 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CATEGORIA INFERIDA: Entradas / - (palavra-chave: entrada/porção)
+2026-11-25 20:05:35,691 | INFO | [1/58 | 2%] [PRODUTO fzc2521] CONCLUÍDO: EXTRAÇÃO COMPLETA.
+2026-11-25 20:05:35,994 | INFO | [2/58 | 3%] [PRODUTO uet3576] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:35,997 | INFO | [3/58 | 5%] [PRODUTO lem9922] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:36,000 | INFO | [4/58 | 7%] [PRODUTO vxt5547] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:36,000 | INFO | [5/58 | 9%] [PRODUTO aks4688] INICIANDO; URL: https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha
+2026-11-25 20:05:36,000 | INFO | [5/58 | 9%] [PRODUTO aks4688] CARREGAMENTO 1/4: iniciando navegador headless via Playwright (preferência: Google Chrome)...
+2026-11-25 20:05:36,283 | WARNING | [5/58 | 9%] [PRODUTO aks4688] Google Chrome não encontrado (BrowserType.launch: Chromium distribution 'chrome' is not found at C:\Users\marci\AppData\Local\Google\Chrome\Application\chrome.exe
+Run "playwright install chrome"). Tentando Chromium headless gerenciado pelo Playwright. 
+2026-11-25 20:05:36,491 | INFO | [5/58 | 9%] [PRODUTO aks4688] NAVEGADOR: Chromium do Playwright iniciado em modo headless (fallback).
+2026-11-25 20:05:36,555 | INFO | [5/58 | 9%] [PRODUTO aks4688] CARREGAMENTO 2/5: navegando para a página do produto e aguardando o evento load...
+2026-11-25 20:05:38,090 | INFO | [5/58 | 9%] [PRODUTO aks4688] CARREGAMENTO 3/5: evento load concluído; HTTP=200; URL final=https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha
+2026-11-25 20:05:38,090 | INFO | [5/58 | 9%] [PRODUTO aks4688] CARREGAMENTO 4/5: aguardando estabilização de rede (networkidle)...
+2026-11-25 20:05:39,262 | INFO | [5/58 | 9%] [PRODUTO aks4688] Rede estabilizada: estado=networkidle
+2026-11-25 20:05:39,262 | INFO | [5/58 | 9%] [PRODUTO aks4688] CARREGAMENTO 5/5: aguardando elementos HTML do produto...
+2026-11-25 20:05:39,288 | INFO | [5/58 | 9%] [PRODUTO aks4688] ELEMENTO PRONTO: h1[data-testid="product-name-txt"]
+2026-11-25 20:05:39,301 | INFO | [5/58 | 9%] [PRODUTO aks4688] ELEMENTO PRONTO: p[data-testid="product-amount-txt"]
+2026-11-25 20:05:39,305 | INFO | [5/58 | 9%] [PRODUTO aks4688] ELEMENTO PRONTO: img[alt="image-product"]
+2026-11-25 20:05:39,306 | INFO | [5/58 | 9%] [PRODUTO aks4688] Página carregada; aguardando estabilização final do DOM (0,5s)...
+2026-11-25 20:05:40,531 | INFO | [5/58 | 9%] [PRODUTO aks4688] EXTRAINDO: HTML renderizado obtido; HTTP 200; URL final: https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha; 160741 bytes de HTML
+2026-11-25 20:05:40,542 | INFO | [PRODUTO aks4688] OK título: Bruschetta Mineirinha
+2026-11-25 20:05:40,543 | INFO | [PRODUTO aks4688] OK preço: texto='R$ 40,00'; valor_numérico=40.00
+2026-11-25 20:05:40,543 | INFO | [PRODUTO aks4688] OK descrição: Pão italiano de fermentação natural tostado, carne de lata, queijo canastra e pimenta biquinho.
+2026-11-25 20:05:40,543 | INFO | [PRODUTO aks4688] OK URL da imagem: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc1801802-c3b4-4fff-95db-266f798045b1%3Fv%3D2026-11-12T22%3A11%3A50%2B00%3A00
+2026-11-25 20:05:40,543 | INFO | [PRODUTO aks4688] DOWNLOAD IMAGEM: tentativa 1/4: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc1801802-c3b4-4fff-95db-266f798045b1%3Fv%3D2026-11-12T22%3A11%3A50%2B00%3A00
+2026-11-25 20:05:43,187 | INFO | [PRODUTO aks4688] DOWNLOAD IMAGEM concluído na tentativa 1/4: aks4688.webp (454366 bytes)
+2026-11-25 20:05:43,188 | INFO | [PRODUTO aks4688] OK imagem baixada: input\products\images\aks4688.webp (454366 bytes)
+2026-11-25 20:05:43,194 | INFO | [5/58 | 9%] [PRODUTO aks4688] CATEGORIA INFERIDA: Entradas / - (palavra-chave: entrada/porção)
+2026-11-25 20:05:43,195 | INFO | [5/58 | 9%] [PRODUTO aks4688] CONCLUÍDO: EXTRAÇÃO COMPLETA.
+2026-11-25 20:05:43,499 | INFO | [6/58 | 10%] [PRODUTO ata9993] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,502 | INFO | [7/58 | 12%] [PRODUTO xpz2112] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,505 | INFO | [8/58 | 14%] [PRODUTO mmq9843] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,509 | INFO | [9/58 | 16%] [PRODUTO bck0680] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,512 | INFO | [10/58 | 17%] [PRODUTO tjc6926] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,516 | INFO | [11/58 | 19%] [PRODUTO dcp7446] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,519 | INFO | [12/58 | 21%] [PRODUTO flx1079] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,522 | INFO | [13/58 | 22%] [PRODUTO nca1964] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,525 | INFO | [14/58 | 24%] [PRODUTO eol7652] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,528 | INFO | [15/58 | 26%] [PRODUTO fwi4240] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,531 | INFO | [16/58 | 28%] [PRODUTO wdq1724] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,534 | INFO | [17/58 | 29%] [PRODUTO qdg3150] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,538 | INFO | [18/58 | 31%] [PRODUTO qua0288] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,541 | INFO | [19/58 | 33%] [PRODUTO mqi1439] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,544 | INFO | [20/58 | 34%] [PRODUTO rfo8796] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,547 | INFO | [21/58 | 36%] [PRODUTO hvh5052] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,550 | INFO | [22/58 | 38%] [PRODUTO mgf8782] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,553 | INFO | [23/58 | 40%] [PRODUTO njb4147] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,556 | INFO | [24/58 | 41%] [PRODUTO wfu5561] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,559 | INFO | [25/58 | 43%] [PRODUTO hkz1214] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,562 | INFO | [26/58 | 45%] [PRODUTO imc8197] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,565 | INFO | [27/58 | 47%] [PRODUTO bzu1643] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,567 | INFO | [28/58 | 48%] [PRODUTO edf4391] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,570 | INFO | [29/58 | 50%] [PRODUTO mso1177] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,573 | INFO | [30/58 | 52%] [PRODUTO ymn1370] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,576 | INFO | [31/58 | 53%] [PRODUTO gmm7059] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,579 | INFO | [32/58 | 55%] [PRODUTO bbf0650] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,582 | INFO | [33/58 | 57%] [PRODUTO jgj3794] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,584 | INFO | [34/58 | 59%] [PRODUTO hxm9327] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,588 | INFO | [35/58 | 60%] [PRODUTO svm2582] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,591 | INFO | [36/58 | 62%] [PRODUTO xdk1634] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,594 | INFO | [37/58 | 64%] [PRODUTO csc8101] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,597 | INFO | [38/58 | 66%] [PRODUTO gcq7124] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,600 | INFO | [39/58 | 67%] [PRODUTO rkj7602] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,603 | INFO | [40/58 | 69%] [PRODUTO yoc2899] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,605 | INFO | [41/58 | 71%] [PRODUTO zfe0573] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,608 | INFO | [42/58 | 72%] [PRODUTO xyc7659] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,611 | INFO | [43/58 | 74%] [PRODUTO oah1169] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,614 | INFO | [44/58 | 76%] [PRODUTO scs4375] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,617 | INFO | [45/58 | 78%] [PRODUTO mrv6349] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,619 | INFO | [46/58 | 79%] [PRODUTO rrr1361] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,622 | INFO | [47/58 | 81%] [PRODUTO cvs5147] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,625 | INFO | [48/58 | 83%] [PRODUTO sel3235] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,627 | INFO | [49/58 | 84%] [PRODUTO ktz5206] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,630 | INFO | [50/58 | 86%] [PRODUTO eqs4668] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,633 | INFO | [51/58 | 88%] [PRODUTO jmm6051] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,636 | INFO | [52/58 | 90%] [PRODUTO lhf1740] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,639 | INFO | [53/58 | 91%] [PRODUTO ebu2976] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,642 | INFO | [54/58 | 93%] [PRODUTO mmz3801] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,645 | INFO | [55/58 | 95%] [PRODUTO rkg5140] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,648 | INFO | [56/58 | 97%] [PRODUTO cia9644] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,651 | INFO | [57/58 | 98%] [PRODUTO uxw8612] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:43,654 | INFO | [58/58 | 100%] [PRODUTO ppb8058] IGNORADO: extração confirmada e saída validada.
+2026-11-25 20:05:44,135 | INFO | ========================================================================
+2026-11-25 20:05:44,135 | INFO | RESUMO FINAL: 58 produto(s) no inventário inicial; 58 no inventário final; 58 completo(s); 56 ignorado(s) já confirmado(s); 0 removido(s) por indisponibilidade; 0 com erro(s); 0 erro(s) no total; 2 reclassificado(s).
+2026-11-25 20:05:44,135 | INFO | Relatório de extração: C:\Users\marci\Downloads\doce_cozinha_base_inventario_lista_links\doce_cozinha_base\reports\extraction\extraction-report-20261125-200544.md
+2026-11-25 20:05:44,135 | INFO | Log detalhado salvo em: C:\Users\marci\Downloads\doce_cozinha_base_inventario_lista_links\doce_cozinha_base\reports\extraction-errors.log

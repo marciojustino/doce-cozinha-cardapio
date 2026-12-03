@@ -1,0 +1,34 @@
+id: bck0680
+slug: bck0680-vinho-tinto-seco-v9-carmenere-reserva
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/bck0680-vinho-tinto-seco-v9-carmenere-reserva
+titulo: Vinho Tinto Seco V9 Carménere Reserva
+descricao: 'Uva: Carménère
+
+  País - Região: Chile - Valle del Rapel
+
+  Classificação: Seco
+
+  Safra: 2024
+
+  Olfativo: Frutas pretas, frutas vermelhas, tostado, especiarias e notas herbáceas.
+
+  Visual: Rubi médio com reflexos violáceos.
+
+  Gustativo: Vinho jovem, corpo médio, frutado, taninos presentes e macios, acidez
+  média, boa persistência.'
+preco_brl: 104.9
+preco_texto_fonte: R$ 104,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fae69724f-be90-4fe7-881c-b984aed6784d%3Fv%3D2026-11-12T22%3A51%3A42%2B00%3A00
+imagem_arquivo: input\products\images\bck0680.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

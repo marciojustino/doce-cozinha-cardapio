@@ -1,0 +1,21 @@
+id: ppb8058
+slug: ppb8058-tilapia-crocante-com-molho-especial
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/ppb8058-tilapia-crocante-com-molho-especial
+titulo: Tilápia Crocante Com Molho Especial
+descricao: null
+preco_brl: 54.9
+preco_texto_fonte: R$ 54,90
+categoria: Entradas
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F74533f9c-aedd-4f68-b936-1b2348034731%3Fv%3D2026-11-12T22%3A23%3A20%2B00%3A00
+imagem_arquivo: input\products\images\ppb8058.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

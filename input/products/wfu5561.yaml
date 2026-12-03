@@ -1,0 +1,21 @@
+id: wfu5561
+slug: wfu5561-garibaldi-moscato-zero-alcool
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/wfu5561-garibaldi-moscato-zero-alcool
+titulo: Garibaldi Moscato Zero Álcool
+descricao: null
+preco_brl: 95.9
+preco_texto_fonte: R$ 95,90
+categoria: Vinhos
+subcategoria: "Espumantes"
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fee89c512-3a2b-40cd-a321-fc09a0d9ac6a%3Fv%3D2026-04-25T22%3A28%3A09%2B00%3A00
+imagem_arquivo: input\products\images\wfu5561.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

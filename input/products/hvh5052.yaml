@@ -1,0 +1,30 @@
+id: hvh5052
+slug: hvh5052-vinho-tinto-infinitum-primitivo-puglia
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/hvh5052-vinho-tinto-infinitum-primitivo-puglia
+titulo: Vinho Tinto Infinitum Primitivo Puglia
+descricao: 'Origem: Italia, de Puglia.
+
+  Tipo: Tinto.
+
+  Característica: Notas de frutas pretas maduras, como ameixas e cerejas, aveludado,
+  com taninos suaves e acidez refrescante
+
+  Harmonização: Carnes vermelhas, pizzas e massas de molho vermelho, queijos.
+
+  Uva: Primitivo.'
+preco_brl: 134.9
+preco_texto_fonte: R$ 134,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc8a68838-9be0-4fe0-9d6f-db22f7d634e0%3Fv%3D2026-11-14T21%3A31%3A16%2B00%3A00
+imagem_arquivo: input\products\images\hvh5052.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

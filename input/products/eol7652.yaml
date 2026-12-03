@@ -1,0 +1,31 @@
+id: eol7652
+slug: eol7652-namorico-doc-vinho-verde
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/eol7652-namorico-doc-vinho-verde
+titulo: Namorico D.O.C. Vinho Verde
+descricao: 'Origem: Portugal
+
+
+  Característica: Meio Seco
+
+
+  Uva: Loureiro, Azal
+
+
+  Harmonização:  Pratos mais leves, e até mesmo frituras, pois a acidez ajuda a limpar
+  o paladar. Dicas: coxinha de frango, peixe frito, empadão de palmito, saladas.'
+preco_brl: 120.9
+preco_texto_fonte: R$ 120,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff356e41-f621-4c15-be70-ec6041dc6476%3Fv%3D2026-11-14T21%3A15%3A14%2B00%3A00
+imagem_arquivo: input\products\images\eol7652.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

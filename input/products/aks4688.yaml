@@ -1,0 +1,23 @@
+id: aks4688
+slug: aks4688-bruschetta-mineirinha
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha
+titulo: Bruschetta Mineirinha
+descricao: Pão italiano de fermentação natural tostado, carne de lata, queijo canastra
+  e pimenta biquinho.
+preco_brl: 40.0
+preco_texto_fonte: R$ 40,00
+categoria: Entradas
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc1801802-c3b4-4fff-95db-266f798045b1%3Fv%3D2026-11-12T22%3A11%3A50%2B00%3A00
+imagem_arquivo: input\products\images\aks4688.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria
+  mapeada em definitions.yaml: Entradas.'

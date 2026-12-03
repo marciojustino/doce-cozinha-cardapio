@@ -1,0 +1,28 @@
+id: rfo8796
+slug: rfo8796-vinho-tinto-infinitum-montepulciano-dabruz
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/rfo8796-vinho-tinto-infinitum-montepulciano-dabruz
+titulo: Vinho Tinto Infinitum Montepulciano d'Abruzzo
+descricao: 'Origem: Itália, Abruzzo
+
+  Características: Notas de cerejas maduras e amoras, equilibrado e encorpado, com
+  taninos macios.
+
+  Harmonização: Carnes vermelhas, Pizzas e massas de molho vermelho, Queijos.
+
+  Uva: Montepulciano.'
+preco_brl: 134.9
+preco_texto_fonte: R$ 134,90
+categoria: Vinhos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F40e48f92-4b1b-451e-b44a-2a723d702036%3Fv%3D2026-11-14T21%3A27%3A58%2B00%3A00
+imagem_arquivo: input\products\images\rfo8796.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

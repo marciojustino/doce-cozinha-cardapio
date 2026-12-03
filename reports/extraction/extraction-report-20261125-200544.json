@@ -1,0 +1,1053 @@
+{
+  "generated_at": "2026-11-25T20:05:44.130953",
+  "inventory_file": "lista-links-produtos.txt",
+  "inventory_sync": {
+    "attempted": true,
+    "ok": true,
+    "store_url": "https://loja.infinitepay.io/docecozinhaliviacorrea",
+    "selected_todos": true,
+    "store_urls_count": 58,
+    "added_urls": [
+      "https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha"
+    ],
+    "removed_urls": [
+      "https://loja.infinitepay.io/docecozinhaliviacorrea/cjx4386-semifredo-de-nutella"
+    ],
+    "changed": true,
+    "backup_file": "reports\\lista-links-produtos.backup-20261125-200528.txt",
+    "error": null,
+    "inventory_file": "lista-links-produtos.txt",
+    "existing_urls_count": 58,
+    "final_urls_count": 58
+  },
+  "total_inventory_initial": 58,
+  "total_inventory_final": 58,
+  "extracted_confirmed": 58,
+  "skipped_confirmed": 56,
+  "products_with_errors": 0,
+  "total_errors": 0,
+  "out_of_stock_removed_count": 0,
+  "out_of_stock_removed": [],
+  "reclassified_count": 2,
+  "reclassified_products": [
+    {
+      "id": "fzc2521",
+      "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+      "categoria": "Entradas",
+      "subgrupo": null,
+      "motivo": "palavra-chave: entrada/porção"
+    },
+    {
+      "id": "aks4688",
+      "titulo": "Bruschetta Mineirinha",
+      "categoria": "Entradas",
+      "subgrupo": null,
+      "motivo": "palavra-chave: entrada/porção"
+    }
+  ],
+  "extracted_products": [
+    {
+      "id": "fzc2521",
+      "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\fzc2521.webp"
+    },
+    {
+      "id": "uet3576",
+      "titulo": "Sprite Limão Zero Açúcar 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uet3576-sprite-limao-zero-acucar-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\uet3576.webp"
+    },
+    {
+      "id": "lem9922",
+      "titulo": "Prato Infantil",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lem9922-prato-infantil",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\lem9922.webp"
+    },
+    {
+      "id": "vxt5547",
+      "titulo": "Suco Del Valle Limão Classic Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/vxt5547-suco-del-valle-limao-classic-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\vxt5547.webp"
+    },
+    {
+      "id": "aks4688",
+      "titulo": "Bruschetta Mineirinha",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\aks4688.webp"
+    },
+    {
+      "id": "ata9993",
+      "titulo": "Fettuccine Gambari (camarão) Al Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ata9993-fettuccine-gambari-camarao-al-pomodoro",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\ata9993.webp"
+    },
+    {
+      "id": "xpz2112",
+      "titulo": "H2O Limoneto 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xpz2112-h2o-limoneto-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\xpz2112.webp"
+    },
+    {
+      "id": "mmq9843",
+      "titulo": "Sprite Limão 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmq9843-sprite-limao-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\mmq9843.webp"
+    },
+    {
+      "id": "bck0680",
+      "titulo": "Vinho Tinto Seco V9 Carménere Reserva",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bck0680-vinho-tinto-seco-v9-carmenere-reserva",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\bck0680.webp"
+    },
+    {
+      "id": "tjc6926",
+      "titulo": "Espumante Garibaldi Moscatel Rosé - 750ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/tjc6926-espumante-garibaldi-moscatel-rose",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\tjc6926.webp"
+    },
+    {
+      "id": "dcp7446",
+      "titulo": "Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": "Sobremesas",
+      "imagem_arquivo": "input\\products\\images\\dcp7446.webp"
+    },
+    {
+      "id": "flx1079",
+      "titulo": "Salmão ao Molho Cítrico com Tagliolini Artesanal",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/flx1079-salmao-ao-molho-citrico-com-tagliolini-art",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\flx1079.webp"
+    },
+    {
+      "id": "nca1964",
+      "titulo": "Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/nca1964-contrafile-grelhado-ao-chimichurri-com-tag",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\nca1964.webp"
+    },
+    {
+      "id": "eol7652",
+      "titulo": "Namorico D.O.C. Vinho Verde",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eol7652-namorico-doc-vinho-verde",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\eol7652.webp"
+    },
+    {
+      "id": "fwi4240",
+      "titulo": "La Grupa Gran Selección Malbec",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fwi4240-la-grupa-gran-seleccion-malbec",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\fwi4240.webp"
+    },
+    {
+      "id": "wdq1724",
+      "titulo": "Condor Peak Chardonnay 2025",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wdq1724-condor-peak-chardonnay-2025",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\wdq1724.webp"
+    },
+    {
+      "id": "qdg3150",
+      "titulo": "Taxa De Rolha",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qdg3150-taxa-de-rolha",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Serviço",
+      "imagem_arquivo": "input\\products\\images\\qdg3150.webp"
+    },
+    {
+      "id": "qua0288",
+      "titulo": "Condor Peak Merlot 2025",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qua0288-condor-peak-merlot-2025",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\qua0288.webp"
+    },
+    {
+      "id": "mqi1439",
+      "titulo": "Vinho Tinto Infinitum Sangiovese Rubicone",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mqi1439-vinho-tinto-infinitum-sangiovese-rubicone",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\mqi1439.webp"
+    },
+    {
+      "id": "rfo8796",
+      "titulo": "Vinho Tinto Infinitum Montepulciano d'Abruzzo",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rfo8796-vinho-tinto-infinitum-montepulciano-dabruz",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\rfo8796.webp"
+    },
+    {
+      "id": "hvh5052",
+      "titulo": "Vinho Tinto Infinitum Primitivo Puglia",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hvh5052-vinho-tinto-infinitum-primitivo-puglia",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\hvh5052.webp"
+    },
+    {
+      "id": "mgf8782",
+      "titulo": "Espumante U By Undurraga Demi Sec",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mgf8782-espumante-u-by-undurraga-demi-sec",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\mgf8782.webp"
+    },
+    {
+      "id": "njb4147",
+      "titulo": "Mirablau Branco Brut",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/njb4147-mirablau-branco-brut",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\njb4147.webp"
+    },
+    {
+      "id": "wfu5561",
+      "titulo": "Garibaldi Moscato Zero Álcool",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wfu5561-garibaldi-moscato-zero-alcool",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\wfu5561.webp"
+    },
+    {
+      "id": "hkz1214",
+      "titulo": "Semifreddo De Frutas Vermelhas",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hkz1214-semifreddo-de-frutas-vermelhas",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": "Sobremesas",
+      "imagem_arquivo": "input\\products\\images\\hkz1214.webp"
+    },
+    {
+      "id": "imc8197",
+      "titulo": "Coca Cola Zero Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/imc8197-coca-cola-zero-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\imc8197.webp"
+    },
+    {
+      "id": "bzu1643",
+      "titulo": "Taça Vinho Branco Seco 180ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bzu1643-taca-finca-patagonia-expedicion-selection-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\bzu1643.webp"
+    },
+    {
+      "id": "edf4391",
+      "titulo": "Chardonnay V9 Reserva 2024",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/edf4391-chardonnay-v9-reserva-2024",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\edf4391.webp"
+    },
+    {
+      "id": "mso1177",
+      "titulo": "Taça Vinho Tinto Seco 180ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mso1177-taca-selection-92-reserva-cabernet-sauvign",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\mso1177.webp"
+    },
+    {
+      "id": "ymn1370",
+      "titulo": "Root: 1 D.O. Valle De Casablanca Pinot Noir 2022",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ymn1370-root-1-do-valle-de-casablanca-pinot-noir-2",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\ymn1370.webp"
+    },
+    {
+      "id": "gmm7059",
+      "titulo": "Partridge Reserva Pinot Noir 2023",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gmm7059-partridge-reserva-pinot-noir-2023-garrafa",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Vinhos",
+      "imagem_arquivo": "input\\products\\images\\gmm7059.webp"
+    },
+    {
+      "id": "bbf0650",
+      "titulo": "Limão Taiti Espremido Shot 25ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bbf0650-shot-de-limao-dose-25ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\bbf0650.webp"
+    },
+    {
+      "id": "jgj3794",
+      "titulo": "Suco Del Valle Maracujá Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jgj3794-suco-del-valle-maracuja-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\jgj3794.webp"
+    },
+    {
+      "id": "hxm9327",
+      "titulo": "Guaraná Antartica Zero Lata 250ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hxm9327-guarana-antartica-zero-lata-250ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\hxm9327.webp"
+    },
+    {
+      "id": "svm2582",
+      "titulo": "Guaraná Antartica Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/svm2582-guarana-antartica-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\svm2582.webp"
+    },
+    {
+      "id": "xdk1634",
+      "titulo": "Stella Pure Gold Long Neck",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xdk1634-stella-pure-gold-long-neck",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Cervejas",
+      "imagem_arquivo": "input\\products\\images\\xdk1634.webp"
+    },
+    {
+      "id": "csc8101",
+      "titulo": "Água Tônica Antarctica Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/csc8101-agua-tonica-antarctica",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\csc8101.webp"
+    },
+    {
+      "id": "gcq7124",
+      "titulo": "Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gcq7124-file-de-frango-empanado-ao-molho-de-queijo",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\gcq7124.webp"
+    },
+    {
+      "id": "rkj7602",
+      "titulo": "Escalope De Filé Mignon Com Farofa De Castanhas",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkj7602-escalope-de-file-mignon-com-farofa-de-cast",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\rkj7602.webp"
+    },
+    {
+      "id": "yoc2899",
+      "titulo": "Tirinhas de Frango Ao Molho de Requeijão",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/yoc2899-tirinhas-de-frango-ao-molho-de-requeijao",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\yoc2899.webp"
+    },
+    {
+      "id": "zfe0573",
+      "titulo": "Palitos De Queijo Canastra Com Geleia de Pimenta",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/zfe0573-cubos-de-queijo-canastra-com-geleia-de-pim",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\zfe0573.webp"
+    },
+    {
+      "id": "xyc7659",
+      "titulo": "Risoto de Funchi Chileno com Iscas de Filé Mignon",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xyc7659-risoto-de-funchi-chileno-com-iscas-de-file",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\xyc7659.webp"
+    },
+    {
+      "id": "oah1169",
+      "titulo": "Suco Del Valle Goiaba Zero Açúcar Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/oah1169-suco-del-valle-goiaba-zero-acucar-lata-290",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\oah1169.webp"
+    },
+    {
+      "id": "scs4375",
+      "titulo": "Suco Del Valle Pessego Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/scs4375-suco-del-valle-pessego-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\scs4375.webp"
+    },
+    {
+      "id": "mrv6349",
+      "titulo": "Heineken Long Neck Sem Álcool 330ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mrv6349-heineken-long-neck-sem-alcool-330ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Cervejas",
+      "imagem_arquivo": "input\\products\\images\\mrv6349.webp"
+    },
+    {
+      "id": "rrr1361",
+      "titulo": "Heineken Long Neck 330ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rrr1361-heineken-long-neck-330ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Cervejas",
+      "imagem_arquivo": "input\\products\\images\\rrr1361.webp"
+    },
+    {
+      "id": "cvs5147",
+      "titulo": "Água Mineral Sem Gás São Lourenço 330ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Água",
+      "imagem_arquivo": "input\\products\\images\\cvs5147.webp"
+    },
+    {
+      "id": "sel3235",
+      "titulo": "Água Mineral com Gás São Lourenço 300ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/sel3235-agua-mineral-com-gas-300ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Água",
+      "imagem_arquivo": "input\\products\\images\\sel3235.webp"
+    },
+    {
+      "id": "ktz5206",
+      "titulo": "Suco Integral Uva Panizzon 300ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ktz5206-suco-le-verger-integral-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\ktz5206.webp"
+    },
+    {
+      "id": "eqs4668",
+      "titulo": "Suco Del Valle Uva Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eqs4668-suco-del-valle-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\eqs4668.webp"
+    },
+    {
+      "id": "jmm6051",
+      "titulo": "Coca Cola Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jmm6051-refrigerante-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\jmm6051.webp"
+    },
+    {
+      "id": "lhf1740",
+      "titulo": "Brownie De Café Com Sorvete De Creme",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lhf1740-brownie-de-cafe-com-sorvete-de-creme",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": "Sobremesas",
+      "imagem_arquivo": "input\\products\\images\\lhf1740.webp"
+    },
+    {
+      "id": "ebu2976",
+      "titulo": "Tornedor De Filé Mignon Com Arroz Piamontese",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ebu2976-tornedor-de-file-mignon-com-arroz-piamonte",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\ebu2976.webp"
+    },
+    {
+      "id": "mmz3801",
+      "titulo": "Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmz3801-gnocchi-de-batata-com-iscas-de-file-mignon",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\mmz3801.webp"
+    },
+    {
+      "id": "rkg5140",
+      "titulo": "Gnocchi De Camarão Ao Molho De Limão Siciliano",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkg5140-gnocchi-de-batata-com-camarao-ao-molho-de-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\rkg5140.webp"
+    },
+    {
+      "id": "cia9644",
+      "titulo": "Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cia9644-risoto-de-abobora-com-costela-de-boi-brase",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": "Pratos",
+      "imagem_arquivo": "input\\products\\images\\cia9644.webp"
+    },
+    {
+      "id": "uxw8612",
+      "titulo": "Cesta de Pães Artesanal de Fermentação Natural",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uxw8612-cesta-de-pao-artesanal-de-fermentacao-natu",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\uxw8612.webp"
+    },
+    {
+      "id": "ppb8058",
+      "titulo": "Tilápia Crocante Com Molho Especial",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ppb8058-tilapia-crocante-com-molho-especial",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": "Entradas",
+      "imagem_arquivo": "input\\products\\images\\ppb8058.webp"
+    }
+  ],
+  "categories_found": {
+    "Bebidas": 20,
+    "Entradas": 6,
+    "Pratos": 11,
+    "Sobremesas": 3,
+    "Vinhos": 18
+  },
+  "file_base_status": [
+    {
+      "id": "aks4688",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bruschetta Mineirinha",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "ata9993",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Fettuccine Gambari (camarão) Al Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "bbf0650",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Limão Taiti Espremido Shot 25ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "bck0680",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Seco V9 Carménere Reserva",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "bzu1643",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taça Vinho Branco Seco 180ml",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "cia9644",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "cjx4386",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Semifreddo de Nutella",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "csc8101",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Tônica Antarctica Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "cvs5147",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Mineral Sem Gás São Lourenço 330ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "dcp7446",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "ebu2976",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tornedor De Filé Mignon Com Arroz Piamontese",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "edf4391",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Chardonnay V9 Reserva 2024",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "eol7652",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Namorico D.O.C. Vinho Verde",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "eqs4668",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Uva Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "flx1079",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Salmão ao Molho Cítrico com Tagliolini Artesanal",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "fwi4240",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "La Grupa Gran Selección Malbec",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "fzc2521",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "gcq7124",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "gmm7059",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Partridge Reserva Pinot Noir 2023",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "hkz1214",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Semifreddo De Frutas Vermelhas",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "hvh5052",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Primitivo Puglia",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "hxm9327",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Guaraná Antartica Zero Lata 250ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "imc8197",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Coca Cola Zero Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "jgj3794",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Maracujá Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "jmm6051",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Coca Cola Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "ktz5206",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Integral Uva Panizzon 300ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "lem9922",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Prato Infantil",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "lhf1740",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Brownie De Café Com Sorvete De Creme",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "mgf8782",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Espumante U By Undurraga Demi Sec",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "mmq9843",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Sprite Limão 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "mmz3801",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "mqi1439",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Sangiovese Rubicone",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "mrv6349",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Heineken Long Neck Sem Álcool 330ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "mso1177",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taça Vinho Tinto Seco 180ml",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "nca1964",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "njb4147",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Mirablau Branco Brut",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "oah1169",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Goiaba Zero Açúcar Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "ppb8058",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tilápia Crocante Com Molho Especial",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "qdg3150",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taxa De Rolha",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "qua0288",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Condor Peak Merlot 2025",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "rfo8796",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Montepulciano d'Abruzzo",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "rkg5140",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Gnocchi De Camarão Ao Molho De Limão Siciliano",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "rkj7602",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Escalope De Filé Mignon Com Farofa De Castanhas",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "rrr1361",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Heineken Long Neck 330ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "scs4375",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Pessego Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "sel3235",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Mineral com Gás São Lourenço 300ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "svm2582",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Guaraná Antartica Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "tjc6926",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Espumante Garibaldi Moscatel Rosé - 750ml",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "uet3576",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Sprite Limão Zero Açúcar 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "uxw8612",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Cesta de Pães Artesanal de Fermentação Natural",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "vxt5547",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Limão Classic Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "wdq1724",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Condor Peak Chardonnay 2025",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "wfu5561",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Garibaldi Moscato Zero Álcool",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "xdk1634",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Stella Pure Gold Long Neck",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "xpz2112",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "H2O Limoneto 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "xyc7659",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Risoto de Funchi Chileno com Iscas de Filé Mignon",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "ymn1370",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Root: 1 D.O. Valle De Casablanca Pinot Noir 2022",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "yoc2899",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tirinhas de Frango Ao Molho de Requeijão",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "zfe0573",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Palitos De Queijo Canastra Com Geleia de Pimenta",
+      "categoria_mapeada": "Entradas"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+id: lem9922
+slug: lem9922-prato-infantil
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/lem9922-prato-infantil
+titulo: Prato Infantil
+descricao: 'Disponível somente para crianças até 12 anos.
+
+  Arroz, batata frita, picadinho de filé mignon.'
+preco_brl: 45.0
+preco_texto_fonte: R$ 45,00
+categoria: Pratos
+subcategoria: null
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fdd1408cb-21b1-4aed-b38c-e13ab22d4e85%3Fv%3D2026-09-12T22%3A04%3A02%2B00%3A00
+imagem_arquivo: input\products\images\lem9922.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

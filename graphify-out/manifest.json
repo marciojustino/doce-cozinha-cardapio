@@ -1,0 +1,872 @@
+{
+  "gerador-cardapio/gerar_cardapio.py": {
+    "mtime": 1795735916.9173594,
+    "seen": 1796332713.7255692,
+    "ast_hash": "5a9ec8f78a976f983af695364e889e23",
+    "semantic_hash": "5a9ec8f78a976f983af695364e889e23"
+  },
+  "gerador-cardapio/menu.css": {
+    "mtime": 1795735916.9193966,
+    "seen": 1796332713.7255692,
+    "ast_hash": "36ba62ca939d1611f7826c156abfe728",
+    "semantic_hash": "36ba62ca939d1611f7826c156abfe728"
+  },
+  "input/products/aks4688.yaml": {
+    "mtime": 1795731288.3198,
+    "seen": 1796332713.7255692,
+    "ast_hash": "23a80b19db215cad85fb014fdc259490",
+    "semantic_hash": "23a80b19db215cad85fb014fdc259490"
+  },
+  "input/products/ata9993.yaml": {
+    "mtime": 1795731470.2300293,
+    "seen": 1796332713.7255692,
+    "ast_hash": "37e73f00acc3e460c024805403b9e015",
+    "semantic_hash": "37e73f00acc3e460c024805403b9e015"
+  },
+  "input/products/bbf0650.yaml": {
+    "mtime": 1795731470.2300293,
+    "seen": 1796332713.7255692,
+    "ast_hash": "d91fd7bc51060e1f95cfa7763a00d1d2",
+    "semantic_hash": "d91fd7bc51060e1f95cfa7763a00d1d2"
+  },
+  "input/products/bck0680.yaml": {
+    "mtime": 1795731470.231003,
+    "seen": 1796332713.7255692,
+    "ast_hash": "98fe34edca571447ae181b935500871d",
+    "semantic_hash": "98fe34edca571447ae181b935500871d"
+  },
+  "input/products/bzu1643.yaml": {
+    "mtime": 1795731470.231003,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2005e60b761590ab1a0a0a82abc65f77",
+    "semantic_hash": "2005e60b761590ab1a0a0a82abc65f77"
+  },
+  "input/products/cia9644.yaml": {
+    "mtime": 1795731470.231003,
+    "seen": 1796332713.7255692,
+    "ast_hash": "227d5623ee62698dccc38ded57b5d8c7",
+    "semantic_hash": "227d5623ee62698dccc38ded57b5d8c7"
+  },
+  "input/products/csc8101.yaml": {
+    "mtime": 1795731470.231003,
+    "seen": 1796332713.7255692,
+    "ast_hash": "556b40189f77e39e9d57f9cb0e7ba710",
+    "semantic_hash": "556b40189f77e39e9d57f9cb0e7ba710"
+  },
+  "input/products/cvs5147.yaml": {
+    "mtime": 1795731470.231003,
+    "seen": 1796332713.7255692,
+    "ast_hash": "42db31e2913ab4879743026e5aa8ecc0",
+    "semantic_hash": "42db31e2913ab4879743026e5aa8ecc0"
+  },
+  "input/products/dcp7446.yaml": {
+    "mtime": 1795731470.23202,
+    "seen": 1796332713.7255692,
+    "ast_hash": "5e1ed08f86fab37a8daecbf2d5f3bbe1",
+    "semantic_hash": "5e1ed08f86fab37a8daecbf2d5f3bbe1"
+  },
+  "input/products/ebu2976.yaml": {
+    "mtime": 1795731470.23202,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8c33cf7ff4e3576c50ba0fb300a2d79e",
+    "semantic_hash": "8c33cf7ff4e3576c50ba0fb300a2d79e"
+  },
+  "input/products/edf4391.yaml": {
+    "mtime": 1795731470.23202,
+    "seen": 1796332713.7255692,
+    "ast_hash": "fcb5041670799eca8096c2409e7a1ac4",
+    "semantic_hash": "fcb5041670799eca8096c2409e7a1ac4"
+  },
+  "input/products/eol7652.yaml": {
+    "mtime": 1795731470.23202,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8d95cd854e32b8f83e228674c837f90d",
+    "semantic_hash": "8d95cd854e32b8f83e228674c837f90d"
+  },
+  "input/products/eqs4668.yaml": {
+    "mtime": 1795731470.233011,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b7548dcc8e76d333e5a9aa55a4066481",
+    "semantic_hash": "b7548dcc8e76d333e5a9aa55a4066481"
+  },
+  "input/products/flx1079.yaml": {
+    "mtime": 1795731470.233011,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ffa0cedf19b56daa9c6baf5a80b3e39d",
+    "semantic_hash": "ffa0cedf19b56daa9c6baf5a80b3e39d"
+  },
+  "input/products/fwi4240.yaml": {
+    "mtime": 1795731470.233011,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b77dc255dd3ab446ea98350fe3b6ce4c",
+    "semantic_hash": "b77dc255dd3ab446ea98350fe3b6ce4c"
+  },
+  "input/products/fzc2521.yaml": {
+    "mtime": 1795731288.340036,
+    "seen": 1796332713.7255692,
+    "ast_hash": "7aec4d7737093c3273240ff90d491a6f",
+    "semantic_hash": "7aec4d7737093c3273240ff90d491a6f"
+  },
+  "input/products/gcq7124.yaml": {
+    "mtime": 1795731470.233011,
+    "seen": 1796332713.7255692,
+    "ast_hash": "560182cfa0959609694d7952e7dcbe33",
+    "semantic_hash": "560182cfa0959609694d7952e7dcbe33"
+  },
+  "input/products/gmm7059.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8320c9c86dc896c9442d352b2d9c9bf7",
+    "semantic_hash": "8320c9c86dc896c9442d352b2d9c9bf7"
+  },
+  "input/products/hkz1214.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6a251f2df32e0ed57b098665f6232ec8",
+    "semantic_hash": "6a251f2df32e0ed57b098665f6232ec8"
+  },
+  "input/products/hvh5052.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f486bc08f6a83b9c1fc0fe8e258a3ab5",
+    "semantic_hash": "f486bc08f6a83b9c1fc0fe8e258a3ab5"
+  },
+  "input/products/hxm9327.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "a7a67bbc60936fc0d014c2fd38c6933d",
+    "semantic_hash": "a7a67bbc60936fc0d014c2fd38c6933d"
+  },
+  "input/products/imc8197.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ba7d9761b3344c38e728a06f3368ef62",
+    "semantic_hash": "ba7d9761b3344c38e728a06f3368ef62"
+  },
+  "input/products/jgj3794.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "a7e792ae7716e0843829266d52cf6757",
+    "semantic_hash": "a7e792ae7716e0843829266d52cf6757"
+  },
+  "input/products/jmm6051.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "5ab098f58a0e387149a17aa1ba898c2d",
+    "semantic_hash": "5ab098f58a0e387149a17aa1ba898c2d"
+  },
+  "input/products/ktz5206.yaml": {
+    "mtime": 1795731470.2340107,
+    "seen": 1796332713.7255692,
+    "ast_hash": "63c2b6cdf979b440104bfaf54cf1ed55",
+    "semantic_hash": "63c2b6cdf979b440104bfaf54cf1ed55"
+  },
+  "input/products/lem9922.yaml": {
+    "mtime": 1795731470.2355187,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6aa3a3d76641a510cf73c43df5ef0fbb",
+    "semantic_hash": "6aa3a3d76641a510cf73c43df5ef0fbb"
+  },
+  "input/products/lhf1740.yaml": {
+    "mtime": 1795731470.2355187,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6f74c1027edfd87eb59b3d0bdec90c1c",
+    "semantic_hash": "6f74c1027edfd87eb59b3d0bdec90c1c"
+  },
+  "input/products/mgf8782.yaml": {
+    "mtime": 1795731470.2355187,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ab765bad015e961a76f5526ab78e3a2c",
+    "semantic_hash": "ab765bad015e961a76f5526ab78e3a2c"
+  },
+  "input/products/mmq9843.yaml": {
+    "mtime": 1795731470.236073,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f6a8cc13417e3ee8fab17843f11ae387",
+    "semantic_hash": "f6a8cc13417e3ee8fab17843f11ae387"
+  },
+  "input/products/mmz3801.yaml": {
+    "mtime": 1795731470.236073,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ba5fc948f82cb2c555d97674ee6872cd",
+    "semantic_hash": "ba5fc948f82cb2c555d97674ee6872cd"
+  },
+  "input/products/mqi1439.yaml": {
+    "mtime": 1795731470.236073,
+    "seen": 1796332713.7255692,
+    "ast_hash": "fa5c681edc34b45971f47b6fcf195c7a",
+    "semantic_hash": "fa5c681edc34b45971f47b6fcf195c7a"
+  },
+  "input/products/mrv6349.yaml": {
+    "mtime": 1795731470.236073,
+    "seen": 1796332713.7255692,
+    "ast_hash": "d2d631de6f723040f81627bbc0fbae46",
+    "semantic_hash": "d2d631de6f723040f81627bbc0fbae46"
+  },
+  "input/products/mso1177.yaml": {
+    "mtime": 1795731470.236073,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2359cac591849ed9a50e90b52fac4ad5",
+    "semantic_hash": "2359cac591849ed9a50e90b52fac4ad5"
+  },
+  "input/products/nca1964.yaml": {
+    "mtime": 1795731470.237078,
+    "seen": 1796332713.7255692,
+    "ast_hash": "670d9345214b28b6198b2021f3ba1a42",
+    "semantic_hash": "670d9345214b28b6198b2021f3ba1a42"
+  },
+  "input/products/njb4147.yaml": {
+    "mtime": 1795731470.237078,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6eb8ad24de0f8dfea7528776ccccc6a4",
+    "semantic_hash": "6eb8ad24de0f8dfea7528776ccccc6a4"
+  },
+  "input/products/oah1169.yaml": {
+    "mtime": 1795731470.237078,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6f124c65b405480821bf750d3cf25826",
+    "semantic_hash": "6f124c65b405480821bf750d3cf25826"
+  },
+  "input/products/ppb8058.yaml": {
+    "mtime": 1795731470.237078,
+    "seen": 1796332713.7255692,
+    "ast_hash": "45db400d2dec3a0471e81210bfe423ff",
+    "semantic_hash": "45db400d2dec3a0471e81210bfe423ff"
+  },
+  "input/products/qdg3150.yaml": {
+    "mtime": 1795731470.237078,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1aae3c72c252360b6a2c9f2074ec57cd",
+    "semantic_hash": "1aae3c72c252360b6a2c9f2074ec57cd"
+  },
+  "input/products/qua0288.yaml": {
+    "mtime": 1795731470.238085,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b8b5043df8e0bed97c9b99aeebd007c9",
+    "semantic_hash": "b8b5043df8e0bed97c9b99aeebd007c9"
+  },
+  "input/products/rfo8796.yaml": {
+    "mtime": 1795731470.238085,
+    "seen": 1796332713.7255692,
+    "ast_hash": "47c4d57cbb36b4dfdfca20e21632b46d",
+    "semantic_hash": "47c4d57cbb36b4dfdfca20e21632b46d"
+  },
+  "input/products/rkg5140.yaml": {
+    "mtime": 1795731470.2386048,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1c779ec5d3afe33a1173b8d478e203a8",
+    "semantic_hash": "1c779ec5d3afe33a1173b8d478e203a8"
+  },
+  "input/products/rkj7602.yaml": {
+    "mtime": 1795731470.2391431,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1d1aee833be9c6aebe8ad9b9eb53375a",
+    "semantic_hash": "1d1aee833be9c6aebe8ad9b9eb53375a"
+  },
+  "input/products/rrr1361.yaml": {
+    "mtime": 1795731470.2391431,
+    "seen": 1796332713.7255692,
+    "ast_hash": "92f6c872e1b5f7204baa13312b9a177a",
+    "semantic_hash": "92f6c872e1b5f7204baa13312b9a177a"
+  },
+  "input/products/scs4375.yaml": {
+    "mtime": 1795731470.2391431,
+    "seen": 1796332713.7255692,
+    "ast_hash": "480d5a15b72511fd6befc1bd53e55e02",
+    "semantic_hash": "480d5a15b72511fd6befc1bd53e55e02"
+  },
+  "input/products/sel3235.yaml": {
+    "mtime": 1795731470.2391431,
+    "seen": 1796332713.7255692,
+    "ast_hash": "73cb70ad2b8458625a30259bbe6714e0",
+    "semantic_hash": "73cb70ad2b8458625a30259bbe6714e0"
+  },
+  "input/products/svm2582.yaml": {
+    "mtime": 1795731470.2401533,
+    "seen": 1796332713.7255692,
+    "ast_hash": "575afe19c6578ccd10f04b989dc75ec1",
+    "semantic_hash": "575afe19c6578ccd10f04b989dc75ec1"
+  },
+  "input/products/tjc6926.yaml": {
+    "mtime": 1795731470.2401533,
+    "seen": 1796332713.7255692,
+    "ast_hash": "28915a00ebaa6af933bdba42b8a67a99",
+    "semantic_hash": "28915a00ebaa6af933bdba42b8a67a99"
+  },
+  "input/products/uet3576.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8f4e258ae2dffbdc4cb0b548724104c9",
+    "semantic_hash": "8f4e258ae2dffbdc4cb0b548724104c9"
+  },
+  "input/products/uxw8612.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "4652ae797a466281ca4509f9448be922",
+    "semantic_hash": "4652ae797a466281ca4509f9448be922"
+  },
+  "input/products/vxt5547.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "977ce7624856eeaa05db3e07972797f7",
+    "semantic_hash": "977ce7624856eeaa05db3e07972797f7"
+  },
+  "input/products/wdq1724.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "21b3176503679f5a3e6cdd6a8d9e94d6",
+    "semantic_hash": "21b3176503679f5a3e6cdd6a8d9e94d6"
+  },
+  "input/products/wfu5561.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f41046ff426879bd8280aad77476a296",
+    "semantic_hash": "f41046ff426879bd8280aad77476a296"
+  },
+  "input/products/xdk1634.yaml": {
+    "mtime": 1795731470.240663,
+    "seen": 1796332713.7255692,
+    "ast_hash": "507c3d757f1fd53a4a662c63d2dccd76",
+    "semantic_hash": "507c3d757f1fd53a4a662c63d2dccd76"
+  },
+  "input/products/xpz2112.yaml": {
+    "mtime": 1795731470.2416914,
+    "seen": 1796332713.7255692,
+    "ast_hash": "c6ae61b0af9b7258c3c19e6859589260",
+    "semantic_hash": "c6ae61b0af9b7258c3c19e6859589260"
+  },
+  "input/products/xyc7659.yaml": {
+    "mtime": 1795731470.2416914,
+    "seen": 1796332713.7255692,
+    "ast_hash": "73280ad204d731af3dc02c173b739a12",
+    "semantic_hash": "73280ad204d731af3dc02c173b739a12"
+  },
+  "input/products/ymn1370.yaml": {
+    "mtime": 1795731470.2416914,
+    "seen": 1796332713.7255692,
+    "ast_hash": "cada0a894094063df1d0b7e339a45e03",
+    "semantic_hash": "cada0a894094063df1d0b7e339a45e03"
+  },
+  "input/products/yoc2899.yaml": {
+    "mtime": 1795731470.2416914,
+    "seen": 1796332713.7255692,
+    "ast_hash": "092bccdd14c1c78b93da7b445ed78642",
+    "semantic_hash": "092bccdd14c1c78b93da7b445ed78642"
+  },
+  "input/products/zfe0573.yaml": {
+    "mtime": 1795731470.2416914,
+    "seen": 1796332713.7255692,
+    "ast_hash": "24a9a4089cb25f50404dfb3ac311b454",
+    "semantic_hash": "24a9a4089cb25f50404dfb3ac311b454"
+  },
+  "knowledge-sources/definitions.yaml": {
+    "mtime": 1795735916.912826,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ed219bf8fe47a59574efa8146ec0f379",
+    "semantic_hash": "ed219bf8fe47a59574efa8146ec0f379"
+  },
+  "reports/extraction/extraction-report-20261125-195238.json": {
+    "mtime": 1795712287.1013634,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2ad691bc6b668db533edd549255b6f55",
+    "semantic_hash": "2ad691bc6b668db533edd549255b6f55"
+  },
+  "reports/extraction/extraction-report-20261125-200544.json": {
+    "mtime": 1795712287.100361,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b9b500f935159bfdbae42fe5d2ccca60",
+    "semantic_hash": "b9b500f935159bfdbae42fe5d2ccca60"
+  },
+  "scripts/extract_products.py": {
+    "mtime": 1795733663.4293718,
+    "seen": 1796332713.7255692,
+    "ast_hash": "3345cd3a7f7f50f0e071b96c6da07185",
+    "semantic_hash": "3345cd3a7f7f50f0e071b96c6da07185"
+  },
+  "scripts/validate.py": {
+    "mtime": 1795731264.3789513,
+    "seen": 1796332713.7255692,
+    "ast_hash": "d787af2ba6a135fcffb50b6511414b0b",
+    "semantic_hash": "d787af2ba6a135fcffb50b6511414b0b"
+  },
+  "tmp_probe_store.py": {
+    "mtime": 1795712287.1063793,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1fb95757d59e669b5596c82f19660fc0",
+    "semantic_hash": "1fb95757d59e669b5596c82f19660fc0"
+  },
+  "gerador-cardapio/assets/fonts/OFL-Montserrat.txt": {
+    "mtime": 1795712287.236262,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2fdec60339ef243dcaca42a0c7bce717",
+    "semantic_hash": "2fdec60339ef243dcaca42a0c7bce717"
+  },
+  "gerador-cardapio/assets/fonts/OFL-OpenSans.txt": {
+    "mtime": 1795712287.2382677,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2f74ec5e0b1fbcd6869e9224d7b4d600",
+    "semantic_hash": "2f74ec5e0b1fbcd6869e9224d7b4d600"
+  },
+  "gerador-cardapio/assets/fonts/OFL-PlayfairDisplay.txt": {
+    "mtime": 1795712287.2182493,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b1c322433789a92e0e60359dcbfb96e3",
+    "semantic_hash": "b1c322433789a92e0e60359dcbfb96e3"
+  },
+  "gerador-cardapio/assets/fonts/OFL.txt": {
+    "mtime": 1795712287.2392676,
+    "seen": 1796332713.7255692,
+    "ast_hash": "71aa68bdb0793243e565e67f23a33c69",
+    "semantic_hash": "71aa68bdb0793243e565e67f23a33c69"
+  },
+  "gerador-cardapio/menu-livia-correa.html": {
+    "mtime": 1795735950.0538833,
+    "seen": 1796332713.7255692,
+    "ast_hash": "4e8a5062ad70d8d5623609b7561604e7",
+    "semantic_hash": "4e8a5062ad70d8d5623609b7561604e7"
+  },
+  "input/exemplos/referencias-e-estudos.md": {
+    "mtime": 1795712287.1899242,
+    "seen": 1796332713.7255692,
+    "ast_hash": "c83e35af0b2f06e75c1eadc704eab936",
+    "semantic_hash": "c83e35af0b2f06e75c1eadc704eab936"
+  },
+  "knowledge-sources/design-system/README.md": {
+    "mtime": 1795735916.924016,
+    "seen": 1796332713.7255692,
+    "ast_hash": "67c672c63480628d997ff072e067a2dc",
+    "semantic_hash": "67c672c63480628d997ff072e067a2dc"
+  },
+  "knowledge-sources/design-system/brand-tone.md": {
+    "mtime": 1795735916.9285383,
+    "seen": 1796332713.7255692,
+    "ast_hash": "581bf72153e52f7fd03f9bb29c33364f",
+    "semantic_hash": "581bf72153e52f7fd03f9bb29c33364f"
+  },
+  "knowledge-sources/design-system/layout-cardapio.md": {
+    "mtime": 1795735916.9260187,
+    "seen": 1796332713.7255692,
+    "ast_hash": "fb433fc8fe88811d632654aa06df929f",
+    "semantic_hash": "fb433fc8fe88811d632654aa06df929f"
+  },
+  "reports/extraction/extraction-report-20261125-195238.md": {
+    "mtime": 1795712287.100361,
+    "seen": 1796332713.7255692,
+    "ast_hash": "0343e1981a5a1170c00a5f0e6e557dad",
+    "semantic_hash": "0343e1981a5a1170c00a5f0e6e557dad"
+  },
+  "reports/extraction/extraction-report-20261125-200544.md": {
+    "mtime": 1795712287.0993724,
+    "seen": 1796332713.7255692,
+    "ast_hash": "814443d93ddb5886c71efa3afa8bff47",
+    "semantic_hash": "814443d93ddb5886c71efa3afa8bff47"
+  },
+  "reports/lista-links-produtos.backup-20261125-200528.txt": {
+    "mtime": 1795712287.1013634,
+    "seen": 1796332713.7255692,
+    "ast_hash": "85c792cf3e8c6d2017be058a018ddd18",
+    "semantic_hash": "85c792cf3e8c6d2017be058a018ddd18"
+  },
+  "requirements.txt": {
+    "mtime": 1795712287.1168876,
+    "seen": 1796332713.7255692,
+    "ast_hash": "9c6dded186b13daa0a74efc141409e74",
+    "semantic_hash": "9c6dded186b13daa0a74efc141409e74"
+  },
+  "gerador-cardapio/assets/aks4688-hero.webp": {
+    "mtime": 1795735924.0011733,
+    "seen": 1796332713.7255692,
+    "ast_hash": "3deaa942261e1aee7c573a17e7adaa11",
+    "semantic_hash": "3deaa942261e1aee7c573a17e7adaa11"
+  },
+  "gerador-cardapio/assets/aks4688.webp": {
+    "mtime": 1795735923.7629693,
+    "seen": 1796332713.7255692,
+    "ast_hash": "435e3d9b8d34c721bebda4389e5c6d34",
+    "semantic_hash": "435e3d9b8d34c721bebda4389e5c6d34"
+  },
+  "gerador-cardapio/assets/ata9993.webp": {
+    "mtime": 1795735924.4321065,
+    "seen": 1796332713.7255692,
+    "ast_hash": "266bfe6d7b0551977e017e0455c71ded",
+    "semantic_hash": "266bfe6d7b0551977e017e0455c71ded"
+  },
+  "gerador-cardapio/assets/bbf0650.webp": {
+    "mtime": 1795735924.8628883,
+    "seen": 1796332713.7255692,
+    "ast_hash": "df8b1133642ba07a96109fb32917d435",
+    "semantic_hash": "df8b1133642ba07a96109fb32917d435"
+  },
+  "gerador-cardapio/assets/bck0680.webp": {
+    "mtime": 1795735925.2119575,
+    "seen": 1796332713.7255692,
+    "ast_hash": "a9b796ca846dd4dafa5e2e36b1b2e0f3",
+    "semantic_hash": "a9b796ca846dd4dafa5e2e36b1b2e0f3"
+  },
+  "gerador-cardapio/assets/bzu1643.webp": {
+    "mtime": 1795735925.5492134,
+    "seen": 1796332713.7255692,
+    "ast_hash": "cf22616d21ff2c085ba0ba89a74f4a71",
+    "semantic_hash": "cf22616d21ff2c085ba0ba89a74f4a71"
+  },
+  "gerador-cardapio/assets/cia9644.webp": {
+    "mtime": 1795735926.3696277,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f58ae5c6af4e088c986edb63c6f94576",
+    "semantic_hash": "f58ae5c6af4e088c986edb63c6f94576"
+  },
+  "gerador-cardapio/assets/cjx4386.webp": {
+    "mtime": 1795712287.1959307,
+    "seen": 1796332713.7255692,
+    "ast_hash": "c50c9456775cfb800986995ad89af10d",
+    "semantic_hash": "c50c9456775cfb800986995ad89af10d"
+  },
+  "gerador-cardapio/assets/csc8101.webp": {
+    "mtime": 1795735926.9905498,
+    "seen": 1796332713.7255692,
+    "ast_hash": "cb014a447790242b28c39803d42cf2e7",
+    "semantic_hash": "cb014a447790242b28c39803d42cf2e7"
+  },
+  "gerador-cardapio/assets/cvs5147.webp": {
+    "mtime": 1795735927.5770924,
+    "seen": 1796332713.7255692,
+    "ast_hash": "777b435980cb458193ec5f1fe80367b5",
+    "semantic_hash": "777b435980cb458193ec5f1fe80367b5"
+  },
+  "gerador-cardapio/assets/dcp7446.webp": {
+    "mtime": 1795735928.2323995,
+    "seen": 1796332713.7255692,
+    "ast_hash": "2e1c4d9078b4acac7fb0a5eece7de7b9",
+    "semantic_hash": "2e1c4d9078b4acac7fb0a5eece7de7b9"
+  },
+  "gerador-cardapio/assets/ebu2976.webp": {
+    "mtime": 1795735928.6682851,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f65914ad6159d7e967e31b602f63b584",
+    "semantic_hash": "f65914ad6159d7e967e31b602f63b584"
+  },
+  "gerador-cardapio/assets/edf4391.webp": {
+    "mtime": 1795735929.004069,
+    "seen": 1796332713.7255692,
+    "ast_hash": "be00ed2aad8a229f0c418977502a6e6d",
+    "semantic_hash": "be00ed2aad8a229f0c418977502a6e6d"
+  },
+  "gerador-cardapio/assets/eol7652.webp": {
+    "mtime": 1795735929.3349705,
+    "seen": 1796332713.7255692,
+    "ast_hash": "9fecb0de5466ba4fbfd02e47c69dcf5a",
+    "semantic_hash": "9fecb0de5466ba4fbfd02e47c69dcf5a"
+  },
+  "gerador-cardapio/assets/eqs4668.webp": {
+    "mtime": 1795735929.899009,
+    "seen": 1796332713.7255692,
+    "ast_hash": "160616e50e73062f3924bd3a7890ad56",
+    "semantic_hash": "160616e50e73062f3924bd3a7890ad56"
+  },
+  "gerador-cardapio/assets/flx1079.webp": {
+    "mtime": 1795735930.541065,
+    "seen": 1796332713.7255692,
+    "ast_hash": "4db88071361f09cbdb4cb31b4728cc95",
+    "semantic_hash": "4db88071361f09cbdb4cb31b4728cc95"
+  },
+  "gerador-cardapio/assets/fwi4240.webp": {
+    "mtime": 1795735930.891461,
+    "seen": 1796332713.7255692,
+    "ast_hash": "b0b861671171b4d2da1c168661ed8168",
+    "semantic_hash": "b0b861671171b4d2da1c168661ed8168"
+  },
+  "gerador-cardapio/assets/fzc2521.webp": {
+    "mtime": 1795735931.307522,
+    "seen": 1796332713.7255692,
+    "ast_hash": "5aa619a239386b46e3918b2a9cc7b9bd",
+    "semantic_hash": "5aa619a239386b46e3918b2a9cc7b9bd"
+  },
+  "gerador-cardapio/assets/gcq7124.webp": {
+    "mtime": 1795735931.750941,
+    "seen": 1796332713.7255692,
+    "ast_hash": "3fe390bef1f7a0a7502166fe9d38aadc",
+    "semantic_hash": "3fe390bef1f7a0a7502166fe9d38aadc"
+  },
+  "gerador-cardapio/assets/gmm7059.webp": {
+    "mtime": 1795735932.0815156,
+    "seen": 1796332713.7255692,
+    "ast_hash": "15366f0fc8f3b9f5e5e6cfc9c691c6a3",
+    "semantic_hash": "15366f0fc8f3b9f5e5e6cfc9c691c6a3"
+  },
+  "gerador-cardapio/assets/hkz1214.webp": {
+    "mtime": 1795735932.8203628,
+    "seen": 1796332713.7255692,
+    "ast_hash": "e94b094832af9206dc7044611a6bb167",
+    "semantic_hash": "e94b094832af9206dc7044611a6bb167"
+  },
+  "gerador-cardapio/assets/hvh5052.webp": {
+    "mtime": 1795735933.185694,
+    "seen": 1796332713.7255692,
+    "ast_hash": "cb5070c9165cf4dae9683c7b9c6aa71f",
+    "semantic_hash": "cb5070c9165cf4dae9683c7b9c6aa71f"
+  },
+  "gerador-cardapio/assets/hxm9327.webp": {
+    "mtime": 1795735933.5573761,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6fea8e5ca5eaff4d723ac8ba3256fe4b",
+    "semantic_hash": "6fea8e5ca5eaff4d723ac8ba3256fe4b"
+  },
+  "gerador-cardapio/assets/imc8197.webp": {
+    "mtime": 1795735933.9015875,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f02fe4362f16c32dec2a1e5b4f67c497",
+    "semantic_hash": "f02fe4362f16c32dec2a1e5b4f67c497"
+  },
+  "gerador-cardapio/assets/jgj3794.webp": {
+    "mtime": 1795735934.264229,
+    "seen": 1796332713.7255692,
+    "ast_hash": "c4bc4a680098878ff181917e8962408c",
+    "semantic_hash": "c4bc4a680098878ff181917e8962408c"
+  },
+  "gerador-cardapio/assets/jmm6051.webp": {
+    "mtime": 1795735934.854586,
+    "seen": 1796332713.7255692,
+    "ast_hash": "36e7dc1f5a291b9f683fe91417642780",
+    "semantic_hash": "36e7dc1f5a291b9f683fe91417642780"
+  },
+  "gerador-cardapio/assets/ktz5206.webp": {
+    "mtime": 1795735935.2351522,
+    "seen": 1796332713.7255692,
+    "ast_hash": "9b7eeae6d15066690072abdc1231d746",
+    "semantic_hash": "9b7eeae6d15066690072abdc1231d746"
+  },
+  "gerador-cardapio/assets/lem9922.webp": {
+    "mtime": 1795735935.6270506,
+    "seen": 1796332713.7255692,
+    "ast_hash": "078278582e8012254343f2474e37d191",
+    "semantic_hash": "078278582e8012254343f2474e37d191"
+  },
+  "gerador-cardapio/assets/lhf1740.webp": {
+    "mtime": 1795735936.0326805,
+    "seen": 1796332713.7255692,
+    "ast_hash": "229de95943749cd186b0322b99897cde",
+    "semantic_hash": "229de95943749cd186b0322b99897cde"
+  },
+  "gerador-cardapio/assets/logo.webp": {
+    "mtime": 1795735949.963582,
+    "seen": 1796332713.7255692,
+    "ast_hash": "84a87bafc6a43a4819d644753d755fa0",
+    "semantic_hash": "84a87bafc6a43a4819d644753d755fa0"
+  },
+  "gerador-cardapio/assets/mgf8782.webp": {
+    "mtime": 1795735936.3711102,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1eeea279344bcb858623d68605a30952",
+    "semantic_hash": "1eeea279344bcb858623d68605a30952"
+  },
+  "gerador-cardapio/assets/mmq9843.webp": {
+    "mtime": 1795735936.717465,
+    "seen": 1796332713.7255692,
+    "ast_hash": "12f5bd7f6c2ec32563d4914a6d755237",
+    "semantic_hash": "12f5bd7f6c2ec32563d4914a6d755237"
+  },
+  "gerador-cardapio/assets/mmz3801.webp": {
+    "mtime": 1795735937.1243508,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f6c812f755804eb5b1afda57791cfb76",
+    "semantic_hash": "f6c812f755804eb5b1afda57791cfb76"
+  },
+  "gerador-cardapio/assets/mqi1439.webp": {
+    "mtime": 1795735937.4621878,
+    "seen": 1796332713.7255692,
+    "ast_hash": "c74ecbe49cf60467b9cd0b2c8deee720",
+    "semantic_hash": "c74ecbe49cf60467b9cd0b2c8deee720"
+  },
+  "gerador-cardapio/assets/mrv6349.webp": {
+    "mtime": 1795735938.025738,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8473969f248b021445deed83c9335604",
+    "semantic_hash": "8473969f248b021445deed83c9335604"
+  },
+  "gerador-cardapio/assets/mso1177.webp": {
+    "mtime": 1795735938.3726056,
+    "seen": 1796332713.7255692,
+    "ast_hash": "f314f2a96dac6688070a99c6c8708b53",
+    "semantic_hash": "f314f2a96dac6688070a99c6c8708b53"
+  },
+  "gerador-cardapio/assets/nca1964.webp": {
+    "mtime": 1795735938.876966,
+    "seen": 1796332713.7255692,
+    "ast_hash": "ddba66fc020f11eac6ba40e3f6f76893",
+    "semantic_hash": "ddba66fc020f11eac6ba40e3f6f76893"
+  },
+  "gerador-cardapio/assets/njb4147.webp": {
+    "mtime": 1795735939.2165973,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8eabd9b42169aa13ed596518387cfe0e",
+    "semantic_hash": "8eabd9b42169aa13ed596518387cfe0e"
+  },
+  "gerador-cardapio/assets/oah1169.webp": {
+    "mtime": 1795735939.7919178,
+    "seen": 1796332713.7255692,
+    "ast_hash": "07d1b5678fc274faccaffc8fccf6de25",
+    "semantic_hash": "07d1b5678fc274faccaffc8fccf6de25"
+  },
+  "gerador-cardapio/assets/ppb8058.webp": {
+    "mtime": 1795735940.2073815,
+    "seen": 1796332713.7255692,
+    "ast_hash": "bb657fc962ea123ed676407876843eae",
+    "semantic_hash": "bb657fc962ea123ed676407876843eae"
+  },
+  "gerador-cardapio/assets/qdg3150.webp": {
+    "mtime": 1795735940.8022618,
+    "seen": 1796332713.7255692,
+    "ast_hash": "44520ae43095e7ca6223b353c2d4d27e",
+    "semantic_hash": "44520ae43095e7ca6223b353c2d4d27e"
+  },
+  "gerador-cardapio/assets/qua0288.webp": {
+    "mtime": 1795735941.2682922,
+    "seen": 1796332713.7255692,
+    "ast_hash": "02337eb5fe7f0f53fc4b40509503d8c8",
+    "semantic_hash": "02337eb5fe7f0f53fc4b40509503d8c8"
+  },
+  "gerador-cardapio/assets/rfo8796.webp": {
+    "mtime": 1795735941.6094637,
+    "seen": 1796332713.7255692,
+    "ast_hash": "896b2ebb1b9660af2969740250d83478",
+    "semantic_hash": "896b2ebb1b9660af2969740250d83478"
+  },
+  "gerador-cardapio/assets/rkg5140.webp": {
+    "mtime": 1795735942.0520706,
+    "seen": 1796332713.7255692,
+    "ast_hash": "a5c00bf5291500dbc80ad9de7fc26d1e",
+    "semantic_hash": "a5c00bf5291500dbc80ad9de7fc26d1e"
+  },
+  "gerador-cardapio/assets/rkj7602.webp": {
+    "mtime": 1795735942.4840753,
+    "seen": 1796332713.7255692,
+    "ast_hash": "0c475c97ab890974dd2a0437d72118db",
+    "semantic_hash": "0c475c97ab890974dd2a0437d72118db"
+  },
+  "gerador-cardapio/assets/rrr1361.webp": {
+    "mtime": 1795735943.1095567,
+    "seen": 1796332713.7255692,
+    "ast_hash": "eb8f9935a9ea0ec3420e2cd3cfa5471d",
+    "semantic_hash": "eb8f9935a9ea0ec3420e2cd3cfa5471d"
+  },
+  "gerador-cardapio/assets/rti3317.webp": {
+    "mtime": 1795712287.2468443,
+    "seen": 1796332713.7255692,
+    "ast_hash": "5b3d47755da26b7b097fac6ac7118665",
+    "semantic_hash": "5b3d47755da26b7b097fac6ac7118665"
+  },
+  "gerador-cardapio/assets/scs4375.webp": {
+    "mtime": 1795735943.6969895,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1b13c25529b07832be4defae0510d8e2",
+    "semantic_hash": "1b13c25529b07832be4defae0510d8e2"
+  },
+  "gerador-cardapio/assets/sel3235.webp": {
+    "mtime": 1795735944.283075,
+    "seen": 1796332713.7255692,
+    "ast_hash": "56bdf7822b95301629337fd88d3da139",
+    "semantic_hash": "56bdf7822b95301629337fd88d3da139"
+  },
+  "gerador-cardapio/assets/svm2582.webp": {
+    "mtime": 1795735944.8689816,
+    "seen": 1796332713.7255692,
+    "ast_hash": "48ea6dcdf0c29f3a562bb7720edaab8e",
+    "semantic_hash": "48ea6dcdf0c29f3a562bb7720edaab8e"
+  },
+  "gerador-cardapio/assets/tjc6926.webp": {
+    "mtime": 1795735945.228449,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8243bc0536dc45de94295d851e0218a6",
+    "semantic_hash": "8243bc0536dc45de94295d851e0218a6"
+  },
+  "gerador-cardapio/assets/uet3576.webp": {
+    "mtime": 1795735945.6084552,
+    "seen": 1796332713.7255692,
+    "ast_hash": "6e0f5f755cc3fb062c8c83ee2aeb6f0d",
+    "semantic_hash": "6e0f5f755cc3fb062c8c83ee2aeb6f0d"
+  },
+  "gerador-cardapio/assets/uxw8612.webp": {
+    "mtime": 1795735945.9003532,
+    "seen": 1796332713.7255692,
+    "ast_hash": "d7a5378df40357430965b476449c51f6",
+    "semantic_hash": "d7a5378df40357430965b476449c51f6"
+  },
+  "gerador-cardapio/assets/vxt5547.webp": {
+    "mtime": 1795735946.2523813,
+    "seen": 1796332713.7255692,
+    "ast_hash": "80f4baa7545bc97d990fc41d73e3b077",
+    "semantic_hash": "80f4baa7545bc97d990fc41d73e3b077"
+  },
+  "gerador-cardapio/assets/wdq1724.webp": {
+    "mtime": 1795735946.5870461,
+    "seen": 1796332713.7255692,
+    "ast_hash": "d2516b9171ce0da7935070312b8a3fd2",
+    "semantic_hash": "d2516b9171ce0da7935070312b8a3fd2"
+  },
+  "gerador-cardapio/assets/wfu5561.webp": {
+    "mtime": 1795735946.9825313,
+    "seen": 1796332713.7255692,
+    "ast_hash": "8db7151f0a1d6bd8f0b712be4af39320",
+    "semantic_hash": "8db7151f0a1d6bd8f0b712be4af39320"
+  },
+  "gerador-cardapio/assets/xdk1634.webp": {
+    "mtime": 1795735947.5531995,
+    "seen": 1796332713.7255692,
+    "ast_hash": "cdf4cfdfac54913b532ee82a35d15784",
+    "semantic_hash": "cdf4cfdfac54913b532ee82a35d15784"
+  },
+  "gerador-cardapio/assets/xpz2112.webp": {
+    "mtime": 1795735947.9018035,
+    "seen": 1796332713.7255692,
+    "ast_hash": "9659c438b11a18f37aa2fb33ba16ae8d",
+    "semantic_hash": "9659c438b11a18f37aa2fb33ba16ae8d"
+  },
+  "gerador-cardapio/assets/xyc7659.webp": {
+    "mtime": 1795735948.6629796,
+    "seen": 1796332713.7255692,
+    "ast_hash": "4e7085eb6c62b1fd2490b37bc000716f",
+    "semantic_hash": "4e7085eb6c62b1fd2490b37bc000716f"
+  },
+  "gerador-cardapio/assets/ymn1370.webp": {
+    "mtime": 1795735949.0325902,
+    "seen": 1796332713.7255692,
+    "ast_hash": "271298ed8426b0363c1d4efecbdcaa5c",
+    "semantic_hash": "271298ed8426b0363c1d4efecbdcaa5c"
+  },
+  "gerador-cardapio/assets/yoc2899.webp": {
+    "mtime": 1795735949.4397967,
+    "seen": 1796332713.7255692,
+    "ast_hash": "563cfe0c178d1d79145d00be2454d1f2",
+    "semantic_hash": "563cfe0c178d1d79145d00be2454d1f2"
+  },
+  "gerador-cardapio/assets/zfe0573.webp": {
+    "mtime": 1795735949.8707132,
+    "seen": 1796332713.7255692,
+    "ast_hash": "7484e9eb5cc5036da02308e88a38311b",
+    "semantic_hash": "7484e9eb5cc5036da02308e88a38311b"
+  },
+  "input/exemplos/estudo-capa-intimista.svg": {
+    "mtime": 1795712287.1889591,
+    "seen": 1796332713.7255692,
+    "ast_hash": "1e023f68b64622f92973132b50fe3e7a",
+    "semantic_hash": "1e023f68b64622f92973132b50fe3e7a"
+  },
+  "input/exemplos/estudo-pagina-produtos.svg": {
+    "mtime": 1795712287.1899242,
+    "seen": 1796332713.7255692,
+    "ast_hash": "04670f6e28ded88281daab2cc50c0c63",
+    "semantic_hash": "04670f6e28ded88281daab2cc50c0c63"
+  },
+  "input/exemplos/modelo-base.jpg": {
+    "mtime": 1795712287.1899242,
+    "seen": 1796332713.7255692,
+    "ast_hash": "de35be4ccf27660bb5c1a39d496815c9",
+    "semantic_hash": "de35be4ccf27660bb5c1a39d496815c9"
+  },
+  "input/marca/logo_transparente.png": {
+    "mtime": 1795712287.1879435,
+    "seen": 1796332713.7255692,
+    "ast_hash": "23f0e13b23865158435ce81bfa59f211",
+    "semantic_hash": "23f0e13b23865158435ce81bfa59f211"
+  }
+}

@@ -1,0 +1,157 @@
+# Relatório de Extração - Doce Cozinha
+
+- Gerado em: 2026-11-25T20:05:44.130953
+- Inventário: lista-links-produtos.txt
+- Sincronização loja: ok (Todos selecionado=True)
+- URLs encontradas na loja: 58
+- URLs adicionadas ao inventário: 1
+- URLs removidas do inventário na sincronização: 1
+- Backup do inventário: reports\lista-links-produtos.backup-20261125-200528.txt
+- Total no inventário (início): 58
+- Total no inventário (final): 58
+- Extraídos/confirmados: 58
+- Ignorados (já confirmados): 56
+- Sem estoque/indisponíveis removidos: 0
+- Com erros/parciais: 0
+- Sem categoria reclassificados: 2
+
+## Sincronização do inventário com a loja
+- URLs adicionadas:
+  - https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha
+- URLs removidas na sincronização:
+  - https://loja.infinitepay.io/docecozinhaliviacorrea/cjx4386-semifredo-de-nutella
+
+## Produtos sem estoque/indisponíveis (removidos do inventário)
+- Nenhum.
+
+## Produtos extraídos/confirmados
+- `fzc2521` - Bruschetta de tomate fresco gratinada com parmesão (Entradas) - confirmado
+- `uet3576` - Sprite Limão Zero Açúcar 350ml (Bebidas) - confirmado
+- `lem9922` - Prato Infantil (Pratos) - confirmado
+- `vxt5547` - Suco Del Valle Limão Classic Lata 290ml (Bebidas) - confirmado
+- `aks4688` - Bruschetta Mineirinha (Entradas) - confirmado
+- `ata9993` - Fettuccine Gambari (camarão) Al Pomodoro (Pratos) - confirmado
+- `xpz2112` - H2O Limoneto 350ml (Bebidas) - confirmado
+- `mmq9843` - Sprite Limão 350ml (Bebidas) - confirmado
+- `bck0680` - Vinho Tinto Seco V9 Carménere Reserva (Vinhos) - confirmado
+- `tjc6926` - Espumante Garibaldi Moscatel Rosé - 750ml (Vinhos) - confirmado
+- `dcp7446` - Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar (Sobremesas) - confirmado
+- `flx1079` - Salmão ao Molho Cítrico com Tagliolini Artesanal (Pratos) - confirmado
+- `nca1964` - Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal (Pratos) - confirmado
+- `eol7652` - Namorico D.O.C. Vinho Verde (Vinhos) - confirmado
+- `fwi4240` - La Grupa Gran Selección Malbec (Vinhos) - confirmado
+- `wdq1724` - Condor Peak Chardonnay 2025 (Vinhos) - confirmado
+- `qdg3150` - Taxa De Rolha (Vinhos) - confirmado
+- `qua0288` - Condor Peak Merlot 2025 (Vinhos) - confirmado
+- `mqi1439` - Vinho Tinto Infinitum Sangiovese Rubicone (Vinhos) - confirmado
+- `rfo8796` - Vinho Tinto Infinitum Montepulciano d'Abruzzo (Vinhos) - confirmado
+- `hvh5052` - Vinho Tinto Infinitum Primitivo Puglia (Vinhos) - confirmado
+- `mgf8782` - Espumante U By Undurraga Demi Sec (Vinhos) - confirmado
+- `njb4147` - Mirablau Branco Brut (Vinhos) - confirmado
+- `wfu5561` - Garibaldi Moscato Zero Álcool (Vinhos) - confirmado
+- `hkz1214` - Semifreddo De Frutas Vermelhas (Sobremesas) - confirmado
+- `imc8197` - Coca Cola Zero Lata 350ml (Bebidas) - confirmado
+- `bzu1643` - Taça Vinho Branco Seco 180ml (Vinhos) - confirmado
+- `edf4391` - Chardonnay V9 Reserva 2024 (Vinhos) - confirmado
+- `mso1177` - Taça Vinho Tinto Seco 180ml (Vinhos) - confirmado
+- `ymn1370` - Root: 1 D.O. Valle De Casablanca Pinot Noir 2022 (Vinhos) - confirmado
+- `gmm7059` - Partridge Reserva Pinot Noir 2023 (Vinhos) - confirmado
+- `bbf0650` - Limão Taiti Espremido Shot 25ml (Bebidas) - confirmado
+- `jgj3794` - Suco Del Valle Maracujá Lata 290ml (Bebidas) - confirmado
+- `hxm9327` - Guaraná Antartica Zero Lata 250ml (Bebidas) - confirmado
+- `svm2582` - Guaraná Antartica Lata 350ml (Bebidas) - confirmado
+- `xdk1634` - Stella Pure Gold Long Neck (Bebidas) - confirmado
+- `csc8101` - Água Tônica Antarctica Lata 350ml (Bebidas) - confirmado
+- `gcq7124` - Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro (Pratos) - confirmado
+- `rkj7602` - Escalope De Filé Mignon Com Farofa De Castanhas (Pratos) - confirmado
+- `yoc2899` - Tirinhas de Frango Ao Molho de Requeijão (Entradas) - confirmado
+- `zfe0573` - Palitos De Queijo Canastra Com Geleia de Pimenta (Entradas) - confirmado
+- `xyc7659` - Risoto de Funchi Chileno com Iscas de Filé Mignon (Pratos) - confirmado
+- `oah1169` - Suco Del Valle Goiaba Zero Açúcar Lata 290ml (Bebidas) - confirmado
+- `scs4375` - Suco Del Valle Pessego Lata 290ml (Bebidas) - confirmado
+- `mrv6349` - Heineken Long Neck Sem Álcool 330ml (Bebidas) - confirmado
+- `rrr1361` - Heineken Long Neck 330ml (Bebidas) - confirmado
+- `cvs5147` - Água Mineral Sem Gás São Lourenço 330ml (Bebidas) - confirmado
+- `sel3235` - Água Mineral com Gás São Lourenço 300ml (Bebidas) - confirmado
+- `ktz5206` - Suco Integral Uva Panizzon 300ml (Bebidas) - confirmado
+- `eqs4668` - Suco Del Valle Uva Lata 290ml (Bebidas) - confirmado
+- `jmm6051` - Coca Cola Lata 350ml (Bebidas) - confirmado
+- `lhf1740` - Brownie De Café Com Sorvete De Creme (Sobremesas) - confirmado
+- `ebu2976` - Tornedor De Filé Mignon Com Arroz Piamontese (Pratos) - confirmado
+- `mmz3801` - Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro (Pratos) - confirmado
+- `rkg5140` - Gnocchi De Camarão Ao Molho De Limão Siciliano (Pratos) - confirmado
+- `cia9644` - Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve (Pratos) - confirmado
+- `uxw8612` - Cesta de Pães Artesanal de Fermentação Natural (Entradas) - confirmado
+- `ppb8058` - Tilápia Crocante Com Molho Especial (Entradas) - confirmado
+
+## Produtos sem categoria estabelecida/reclassificados
+- `fzc2521` - Bruschetta de tomate fresco gratinada com parmesão => Entradas / - (palavra-chave: entrada/porção)
+- `aks4688` - Bruschetta Mineirinha => Entradas / - (palavra-chave: entrada/porção)
+
+## Status na base de arquivos
+- `aks4688`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+- `ata9993`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `bbf0650`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `bck0680`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `bzu1643`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `cia9644`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `cjx4386`: status=confirmado yaml=True imagem=True categoria_mapeada=Sobremesas
+- `csc8101`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `cvs5147`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `dcp7446`: status=confirmado yaml=True imagem=True categoria_mapeada=Sobremesas
+- `ebu2976`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `edf4391`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `eol7652`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `eqs4668`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `flx1079`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `fwi4240`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `fzc2521`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+- `gcq7124`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `gmm7059`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `hkz1214`: status=confirmado yaml=True imagem=True categoria_mapeada=Sobremesas
+- `hvh5052`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `hxm9327`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `imc8197`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `jgj3794`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `jmm6051`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `ktz5206`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `lem9922`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `lhf1740`: status=confirmado yaml=True imagem=True categoria_mapeada=Sobremesas
+- `mgf8782`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `mmq9843`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `mmz3801`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `mqi1439`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `mrv6349`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `mso1177`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `nca1964`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `njb4147`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `oah1169`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `ppb8058`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+- `qdg3150`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `qua0288`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `rfo8796`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `rkg5140`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `rkj7602`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `rrr1361`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `scs4375`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `sel3235`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `svm2582`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `tjc6926`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `uet3576`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `uxw8612`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+- `vxt5547`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `wdq1724`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `wfu5561`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `xdk1634`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `xpz2112`: status=confirmado yaml=True imagem=True categoria_mapeada=Bebidas
+- `xyc7659`: status=confirmado yaml=True imagem=True categoria_mapeada=Pratos
+- `ymn1370`: status=confirmado yaml=True imagem=True categoria_mapeada=Vinhos
+- `yoc2899`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+- `zfe0573`: status=confirmado yaml=True imagem=True categoria_mapeada=Entradas
+
+## Categorias encontradas
+- Bebidas: 20
+- Entradas: 6
+- Pratos: 11
+- Sobremesas: 3
+- Vinhos: 18

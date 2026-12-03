@@ -1,0 +1,21 @@
+id: ktz5206
+slug: ktz5206-suco-le-verger-integral-290ml
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/ktz5206-suco-le-verger-integral-290ml
+titulo: Suco Integral Uva Panizzon 300ml
+descricao: Suco integral sem adição de açúcar e sem conservantes da serra gaúcha.
+preco_brl: 12.0
+preco_texto_fonte: R$ 12,00
+categoria: Bebidas
+subcategoria: "Sucos"
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F7608fbb2-a689-4688-ac0c-e54f16a889c4%3Fv%3D2026-09-12T22%3A20%3A19%2B00%3A00
+imagem_arquivo: input\products\images\ktz5206.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.

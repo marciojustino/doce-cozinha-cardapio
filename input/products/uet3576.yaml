@@ -1,0 +1,21 @@
+id: uet3576
+slug: uet3576-sprite-limao-zero-acucar-350ml
+url: https://loja.infinitepay.io/docecozinhaliviacorrea/uet3576-sprite-limao-zero-acucar-350ml
+titulo: Sprite Limão Zero Açúcar 350ml
+descricao: null
+preco_brl: 9.0
+preco_texto_fonte: R$ 9,00
+categoria: Bebidas
+subcategoria: "Refrigerantes"
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4f3f24f3-d6af-4fad-b17f-c20d46051b18%3Fv%3D2026-09-12T22%3A10%3A07%2B00%3A00
+imagem_arquivo: input\products\images\uet3576.webp
+seletores_html:
+  titulo: h1[data-testid="product-name-txt"]
+  preco: p[data-testid="product-amount-txt"]
+  descricao: p[data-testid="accordion-item-content"]
+  imagem: img[alt="image-product"]
+status_extracao: confirmado
+erros_extracao: []
+avisos_extracao: []
+observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
