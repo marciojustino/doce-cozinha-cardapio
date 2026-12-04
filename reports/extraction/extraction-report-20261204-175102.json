@@ -1,0 +1,2332 @@
+{
+  "generated_at": "2026-12-04T17:51:02.578172",
+  "inventory_file": "lista-links-produtos.txt",
+  "inventory_sync": {
+    "attempted": true,
+    "ok": true,
+    "store_url": "https://loja.infinitepay.io/docecozinhaliviacorrea",
+    "selected_todos": true,
+    "store_urls_count": 57,
+    "added_urls": [],
+    "removed_urls": [
+      "https://loja.infinitepay.io/docecozinhaliviacorrea/dzb3999-cerveja-corona-extra-long-neck"
+    ],
+    "changed": true,
+    "backup_file": "reports\\lista-links-produtos.backup-20261204-175101.txt",
+    "error": null,
+    "inventory_file": "lista-links-produtos.txt",
+    "existing_urls_count": 58,
+    "removed_artifacts": [
+      {
+        "id": "dzb3999",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/dzb3999-cerveja-corona-extra-long-neck",
+        "yaml_removed": true,
+        "image_removed": true,
+        "definition_removed": true
+      }
+    ],
+    "final_urls_count": 57
+  },
+  "total_inventory_initial": 57,
+  "total_inventory_final": 57,
+  "extracted_confirmed": 57,
+  "skipped_confirmed": 57,
+  "products_with_errors": 0,
+  "total_errors": 0,
+  "out_of_stock_removed_count": 0,
+  "out_of_stock_removed": [],
+  "reclassified_count": 0,
+  "reclassified_products": [],
+  "extracted_products": [
+    {
+      "id": "fzc2521",
+      "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\fzc2521.webp",
+      "product_data": {
+        "id": "fzc2521",
+        "slug": "fzc2521-bruschetta-de-tomate-fresco-gratinada-com-",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fzc2521-bruschetta-de-tomate-fresco-gratinada-com-",
+        "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+        "descricao": "Pão de fermentação natural, tomate fresco, queijo parmesão",
+        "preco_brl": 34.0,
+        "preco_texto_fonte": "R$ 34,00",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff46affb-67bf-47e1-a7b0-1b6ed34a312f%3Fv%3D2026-11-14T21%3A49%3A37%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\fzc2521.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria mapeada em definitions.yaml: Entradas."
+      }
+    },
+    {
+      "id": "uet3576",
+      "titulo": "Sprite Limão Zero Açúcar 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uet3576-sprite-limao-zero-acucar-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\uet3576.webp",
+      "product_data": {
+        "id": "uet3576",
+        "slug": "uet3576-sprite-limao-zero-acucar-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uet3576-sprite-limao-zero-acucar-350ml",
+        "titulo": "Sprite Limão Zero Açúcar 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4f3f24f3-d6af-4fad-b17f-c20d46051b18%3Fv%3D2026-09-12T22%3A10%3A07%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\uet3576.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "lem9922",
+      "titulo": "Prato Infantil",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lem9922-prato-infantil",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\lem9922.webp",
+      "product_data": {
+        "id": "lem9922",
+        "slug": "lem9922-prato-infantil",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lem9922-prato-infantil",
+        "titulo": "Prato Infantil",
+        "descricao": "Disponível somente para crianças até 12 anos.\nArroz, batata frita, picadinho de filé mignon.",
+        "preco_brl": 45.0,
+        "preco_texto_fonte": "R$ 45,00",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fdd1408cb-21b1-4aed-b38c-e13ab22d4e85%3Fv%3D2026-09-12T22%3A04%3A02%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\lem9922.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "vxt5547",
+      "titulo": "Suco Del Valle Limão Classic Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/vxt5547-suco-del-valle-limao-classic-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\vxt5547.webp",
+      "product_data": {
+        "id": "vxt5547",
+        "slug": "vxt5547-suco-del-valle-limao-classic-lata-290ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/vxt5547-suco-del-valle-limao-classic-lata-290ml",
+        "titulo": "Suco Del Valle Limão Classic Lata 290ml",
+        "descricao": null,
+        "preco_brl": 8.0,
+        "preco_texto_fonte": "R$ 8,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F92b6739f-75a6-4103-938c-44a52b48ab67%3Fv%3D2026-09-02T23%3A54%3A00%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\vxt5547.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "aks4688",
+      "titulo": "Bruschetta Mineirinha",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\aks4688.webp",
+      "product_data": {
+        "id": "aks4688",
+        "slug": "aks4688-bruschetta-mineirinha",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/aks4688-bruschetta-mineirinha",
+        "titulo": "Bruschetta Mineirinha",
+        "descricao": "Pão italiano de fermentação natural tostado, carne de lata, queijo canastra e pimenta biquinho.",
+        "preco_brl": 40.0,
+        "preco_texto_fonte": "R$ 40,00",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc1801802-c3b4-4fff-95db-266f798045b1%3Fv%3D2026-11-12T22%3A11%3A50%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\aks4688.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria mapeada em definitions.yaml: Entradas."
+      }
+    },
+    {
+      "id": "ata9993",
+      "titulo": "Fettuccine Gambari (camarão) Al Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ata9993-fettuccine-gambari-camarao-al-pomodoro",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\ata9993.webp",
+      "product_data": {
+        "id": "ata9993",
+        "slug": "ata9993-fettuccine-gambari-camarao-al-pomodoro",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ata9993-fettuccine-gambari-camarao-al-pomodoro",
+        "titulo": "Fettuccine Gambari (camarão) Al Pomodoro",
+        "descricao": null,
+        "preco_brl": 75.9,
+        "preco_texto_fonte": "R$ 75,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F97ec4fff-20e6-4cd3-8c4e-26c1a6503433%3Fv%3D2026-09-02T23%3A43%3A10%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\ata9993.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "xpz2112",
+      "titulo": "H2O Limoneto 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xpz2112-h2o-limoneto-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\xpz2112.webp",
+      "product_data": {
+        "id": "xpz2112",
+        "slug": "xpz2112-h2o-limoneto-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xpz2112-h2o-limoneto-350ml",
+        "titulo": "H2O Limoneto 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F786aa009-f95d-4909-87d8-111716200615%3Fv%3D2026-08-25T23%3A02%3A16%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\xpz2112.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "mmq9843",
+      "titulo": "Sprite Limão 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmq9843-sprite-limao-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\mmq9843.webp",
+      "product_data": {
+        "id": "mmq9843",
+        "slug": "mmq9843-sprite-limao-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmq9843-sprite-limao-350ml",
+        "titulo": "Sprite Limão 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F808625ab-933e-40d3-999a-25be116683f0%3Fv%3D2026-08-25T22%3A59%3A53%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\mmq9843.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "bck0680",
+      "titulo": "Vinho Tinto Seco V9 Carménere Reserva",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bck0680-vinho-tinto-seco-v9-carmenere-reserva",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\bck0680.webp",
+      "product_data": {
+        "id": "bck0680",
+        "slug": "bck0680-vinho-tinto-seco-v9-carmenere-reserva",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bck0680-vinho-tinto-seco-v9-carmenere-reserva",
+        "titulo": "Vinho Tinto Seco V9 Carménere Reserva",
+        "descricao": "Uva: Carménère\nPaís - Região: Chile - Valle del Rapel\nClassificação: Seco\nSafra: 2024\nOlfativo: Frutas pretas, frutas vermelhas, tostado, especiarias e notas herbáceas.\nVisual: Rubi médio com reflexos violáceos.\nGustativo: Vinho jovem, corpo médio, frutado, taninos presentes e macios, acidez média, boa persistência.",
+        "preco_brl": 104.9,
+        "preco_texto_fonte": "R$ 104,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F8a876758-d27f-4d01-949a-6f3a3b4dd8ca%3Fv%3D2026-11-29T21%3A10%3A53%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\bck0680.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Vinhos / Tintos."
+      }
+    },
+    {
+      "id": "tjc6926",
+      "titulo": "Espumante Garibaldi Moscatel Rosé - 750ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/tjc6926-espumante-garibaldi-moscatel-rose",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Espumantes",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\tjc6926.webp",
+      "product_data": {
+        "id": "tjc6926",
+        "slug": "tjc6926-espumante-garibaldi-moscatel-rose",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/tjc6926-espumante-garibaldi-moscatel-rose",
+        "titulo": "Espumante Garibaldi Moscatel Rosé - 750ml",
+        "descricao": "Espumante Garibalde Moscatel Rosé - 750ml",
+        "preco_brl": 95.9,
+        "preco_texto_fonte": "R$ 95,90",
+        "categoria": "Espumantes",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F228cc4f9-3f7d-49bb-91fc-37c0d49644c5%3Fv%3D2026-11-14T21%3A12%3A47%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\tjc6926.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "dcp7446",
+      "titulo": "Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\dcp7446.webp",
+      "product_data": {
+        "id": "dcp7446",
+        "slug": "dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/dcp7446-petit-gateau-de-doce-de-leite-diet-com-sor",
+        "titulo": "Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar",
+        "descricao": "Zero Açúcar",
+        "preco_brl": 32.0,
+        "preco_texto_fonte": "R$ 32,00",
+        "categoria": "Sobremesas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fdbbd83e3-cb75-49c4-88fd-bd219593495e%3Fv%3D2026-08-01T13%3A51%3A46%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\dcp7446.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "flx1079",
+      "titulo": "Salmão ao Molho Cítrico com Tagliolini Artesanal",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/flx1079-salmao-ao-molho-citrico-com-tagliolini-art",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\flx1079.webp",
+      "product_data": {
+        "id": "flx1079",
+        "slug": "flx1079-salmao-ao-molho-citrico-com-tagliolini-art",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/flx1079-salmao-ao-molho-citrico-com-tagliolini-art",
+        "titulo": "Salmão ao Molho Cítrico com Tagliolini Artesanal",
+        "descricao": "Salmão ao molho cítrico com massa tipo tagliolini artesanal (da casa) ao molho branco e perfume de aneto",
+        "preco_brl": 89.9,
+        "preco_texto_fonte": "R$ 89,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F122fa3b4-0f30-4deb-ad22-3f2866b03c10%3Fv%3D2026-06-25T21%3A36%3A06%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\flx1079.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "nca1964",
+      "titulo": "Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/nca1964-contrafile-grelhado-ao-chimichurri-com-tag",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\nca1964.webp",
+      "product_data": {
+        "id": "nca1964",
+        "slug": "nca1964-contrafile-grelhado-ao-chimichurri-com-tag",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/nca1964-contrafile-grelhado-ao-chimichurri-com-tag",
+        "titulo": "Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal",
+        "descricao": "Contrafilé Grelhado ao Chimichurri com Tagliolini Artesanal ao Creme de Parmesão",
+        "preco_brl": 82.9,
+        "preco_texto_fonte": "R$ 82,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Faeb9a133-6ab3-4548-b8ad-a463657e8b72%3Fv%3D2026-06-25T21%3A32%3A38%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\nca1964.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "eol7652",
+      "titulo": "Namorico D.O.C. Vinho Verde",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eol7652-namorico-doc-vinho-verde",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Brancos",
+      "imagem_arquivo": "input\\products\\images\\eol7652.webp",
+      "product_data": {
+        "id": "eol7652",
+        "slug": "eol7652-namorico-doc-vinho-verde",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eol7652-namorico-doc-vinho-verde",
+        "titulo": "Namorico D.O.C. Vinho Verde",
+        "descricao": "Origem: Portugal\n\nCaracterística: Meio Seco\n\nUva: Loureiro, Azal\n\nHarmonização:  Pratos mais leves, e até mesmo frituras, pois a acidez ajuda a limpar o paladar. Dicas: coxinha de frango, peixe frito, empadão de palmito, saladas.",
+        "preco_brl": 120.9,
+        "preco_texto_fonte": "R$ 120,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Brancos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fff356e41-f621-4c15-be70-ec6041dc6476%3Fv%3D2026-11-14T21%3A15%3A14%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\eol7652.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "fwi4240",
+      "titulo": "La Grupa Gran Selección Malbec",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fwi4240-la-grupa-gran-seleccion-malbec",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\fwi4240.webp",
+      "product_data": {
+        "id": "fwi4240",
+        "slug": "fwi4240-la-grupa-gran-seleccion-malbec",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/fwi4240-la-grupa-gran-seleccion-malbec",
+        "titulo": "La Grupa Gran Selección Malbec",
+        "descricao": "Origem: Argentina - Mendoza.\n\nCaracterística: Meio Seco.\n\nUva: Malbec.\n\nHarmonização: Carnes vermelhas, Pizzas e massas de molho vermelho, Queijos.",
+        "preco_brl": 100.0,
+        "preco_texto_fonte": "R$ 100,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F415ba1a9-dfe2-4203-bc86-06d8f2cc1fe9%3Fv%3D2026-11-14T21%3A18%3A19%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\fwi4240.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "wdq1724",
+      "titulo": "Condor Peak Chardonnay 2025",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wdq1724-condor-peak-chardonnay-2025",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Brancos",
+      "imagem_arquivo": "input\\products\\images\\wdq1724.webp",
+      "product_data": {
+        "id": "wdq1724",
+        "slug": "wdq1724-condor-peak-chardonnay-2025",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wdq1724-condor-peak-chardonnay-2025",
+        "titulo": "Condor Peak Chardonnay 2025",
+        "descricao": "Origem: Argentina, Mendoza\n\nUva: Chardonnay\n\nClassificação: Seco\n\nHarmonização: Pratos leves, carnes brancas, frutos do mar, molhos cítricos ou à base de azeite, ervas frescas ou queijos cremosos. Dicas: peixe assado, pizza de palmito, espaguete com manteiga e sálvia.",
+        "preco_brl": 94.9,
+        "preco_texto_fonte": "R$ 94,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Brancos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F371b85a2-a33a-4e48-9413-8e751d692b70%3Fv%3D2026-11-14T21%3A19%3A50%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\wdq1724.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "qdg3150",
+      "titulo": "Taxa De Rolha",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qdg3150-taxa-de-rolha",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Serviço",
+      "imagem_arquivo": "input\\products\\images\\qdg3150.webp",
+      "product_data": {
+        "id": "qdg3150",
+        "slug": "qdg3150-taxa-de-rolha",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qdg3150-taxa-de-rolha",
+        "titulo": "Taxa De Rolha",
+        "descricao": null,
+        "preco_brl": 50.0,
+        "preco_texto_fonte": "R$ 50,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Serviço",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fbf74d674-aafc-4c14-9b29-aa18cb56bc75%3Fv%3D2026-04-25T22%3A37%3A10%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\qdg3150.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "qua0288",
+      "titulo": "Condor Peak Merlot 2025",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qua0288-condor-peak-merlot-2025",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\qua0288.webp",
+      "product_data": {
+        "id": "qua0288",
+        "slug": "qua0288-condor-peak-merlot-2025",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/qua0288-condor-peak-merlot-2025",
+        "titulo": "Condor Peak Merlot 2025",
+        "descricao": "Origem: Argentina, Mendoza\n\nUva: Merlot\n\nCaracterísticas: Frutas vermelhas e pretas como cereja e ameixa, sutis notas de especiarias doces.\n\nHarmonização: pratos mais leves, carnes vermelhas assadas ou cozidas, carnes brancas intensas, molhos à base de tomate, queijos ou especiarias. Dica: pizza de calabresa, macarrão à bolonhesa, caponata de berinjela.",
+        "preco_brl": 95.0,
+        "preco_texto_fonte": "R$ 95,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F72c6001f-5d67-4db7-8871-c33be0ba05b4%3Fv%3D2026-11-29T20%3A55%3A43%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\qua0288.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Vinhos / Tintos."
+      }
+    },
+    {
+      "id": "mqi1439",
+      "titulo": "Vinho Tinto Infinitum Sangiovese Rubicone",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mqi1439-vinho-tinto-infinitum-sangiovese-rubicone",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\mqi1439.webp",
+      "product_data": {
+        "id": "mqi1439",
+        "slug": "mqi1439-vinho-tinto-infinitum-sangiovese-rubicone",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mqi1439-vinho-tinto-infinitum-sangiovese-rubicone",
+        "titulo": "Vinho Tinto Infinitum Sangiovese Rubicone",
+        "descricao": "Origem: Itália, Emilia-Romagna.\nTipo: Tinto Seco.\nCaracterísticas: Agradável e frutado, de taninos macios, boa acidez e final encorpado.\nHarmonização: Carnes vermelhas, Pizzas e massas de molho vermelho, Queijos.\nUva: Sangiovese.",
+        "preco_brl": 134.9,
+        "preco_texto_fonte": "R$ 134,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fb00d5440-e78a-4f11-973e-4b174e2c7cfe%3Fv%3D2026-11-14T21%3A22%3A47%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\mqi1439.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "rfo8796",
+      "titulo": "Vinho Tinto Infinitum Montepulciano d'Abruzzo",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rfo8796-vinho-tinto-infinitum-montepulciano-dabruz",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\rfo8796.webp",
+      "product_data": {
+        "id": "rfo8796",
+        "slug": "rfo8796-vinho-tinto-infinitum-montepulciano-dabruz",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rfo8796-vinho-tinto-infinitum-montepulciano-dabruz",
+        "titulo": "Vinho Tinto Infinitum Montepulciano d'Abruzzo",
+        "descricao": "Origem: Itália, Abruzzo\nCaracterísticas: Notas de cerejas maduras e amoras, equilibrado e encorpado, com taninos macios.\nHarmonização: Carnes vermelhas, Pizzas e massas de molho vermelho, Queijos.\nUva: Montepulciano.",
+        "preco_brl": 134.9,
+        "preco_texto_fonte": "R$ 134,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F40e48f92-4b1b-451e-b44a-2a723d702036%3Fv%3D2026-11-14T21%3A27%3A58%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\rfo8796.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "hvh5052",
+      "titulo": "Vinho Tinto Infinitum Primitivo Puglia",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hvh5052-vinho-tinto-infinitum-primitivo-puglia",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\hvh5052.webp",
+      "product_data": {
+        "id": "hvh5052",
+        "slug": "hvh5052-vinho-tinto-infinitum-primitivo-puglia",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hvh5052-vinho-tinto-infinitum-primitivo-puglia",
+        "titulo": "Vinho Tinto Infinitum Primitivo Puglia",
+        "descricao": "Origem: Italia, de Puglia.\nTipo: Tinto.\nCaracterística: Notas de frutas pretas maduras, como ameixas e cerejas, aveludado, com taninos suaves e acidez refrescante\nHarmonização: Carnes vermelhas, pizzas e massas de molho vermelho, queijos.\nUva: Primitivo.",
+        "preco_brl": 134.9,
+        "preco_texto_fonte": "R$ 134,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc8a68838-9be0-4fe0-9d6f-db22f7d634e0%3Fv%3D2026-11-14T21%3A31%3A16%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\hvh5052.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "mgf8782",
+      "titulo": "Espumante U By Undurraga Demi Sec",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mgf8782-espumante-u-by-undurraga-demi-sec",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Espumantes",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\mgf8782.webp",
+      "product_data": {
+        "id": "mgf8782",
+        "slug": "mgf8782-espumante-u-by-undurraga-demi-sec",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mgf8782-espumante-u-by-undurraga-demi-sec",
+        "titulo": "Espumante U By Undurraga Demi Sec",
+        "descricao": null,
+        "preco_brl": 104.9,
+        "preco_texto_fonte": "R$ 104,90",
+        "categoria": "Espumantes",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F62a76565-f5aa-40eb-b0f2-d6aaf3bb37db%3Fv%3D2026-11-14T21%3A34%3A56%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\mgf8782.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "njb4147",
+      "titulo": "Mirablau Branco Brut",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/njb4147-mirablau-branco-brut",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Espumantes",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\njb4147.webp",
+      "product_data": {
+        "id": "njb4147",
+        "slug": "njb4147-mirablau-branco-brut",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/njb4147-mirablau-branco-brut",
+        "titulo": "Mirablau Branco Brut",
+        "descricao": "Origem: Espanhol\nCaracterística: Brut",
+        "preco_brl": 90.9,
+        "preco_texto_fonte": "R$ 90,90",
+        "categoria": "Espumantes",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fae7c7fe2-62d5-4d1a-b064-7542f431c5e2%3Fv%3D2026-11-14T21%3A41%3A41%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\njb4147.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "wfu5561",
+      "titulo": "Garibaldi Moscato Zero Álcool",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wfu5561-garibaldi-moscato-zero-alcool",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Espumantes",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\wfu5561.webp",
+      "product_data": {
+        "id": "wfu5561",
+        "slug": "wfu5561-garibaldi-moscato-zero-alcool",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/wfu5561-garibaldi-moscato-zero-alcool",
+        "titulo": "Garibaldi Moscato Zero Álcool",
+        "descricao": null,
+        "preco_brl": 95.9,
+        "preco_texto_fonte": "R$ 95,90",
+        "categoria": "Espumantes",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F3e6701d2-fd54-4a0a-9e77-1721f18817cf%3Fv%3D2026-11-29T20%3A58%3A18%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\wfu5561.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Espumantes."
+      }
+    },
+    {
+      "id": "hkz1214",
+      "titulo": "Semifreddo De Frutas Vermelhas",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hkz1214-semifreddo-de-frutas-vermelhas",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\hkz1214.webp",
+      "product_data": {
+        "id": "hkz1214",
+        "slug": "hkz1214-semifreddo-de-frutas-vermelhas",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hkz1214-semifreddo-de-frutas-vermelhas",
+        "titulo": "Semifreddo De Frutas Vermelhas",
+        "descricao": null,
+        "preco_brl": 24.9,
+        "preco_texto_fonte": "R$ 24,90",
+        "categoria": "Sobremesas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fd15ff7fc-e291-4ec5-ab62-8558933a5fdd%3Fv%3D2026-04-21T16%3A50%3A39%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\hkz1214.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "imc8197",
+      "titulo": "Coca Cola Zero Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/imc8197-coca-cola-zero-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\imc8197.webp",
+      "product_data": {
+        "id": "imc8197",
+        "slug": "imc8197-coca-cola-zero-lata-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/imc8197-coca-cola-zero-lata-350ml",
+        "titulo": "Coca Cola Zero Lata 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F7c05b4a4-0d38-436d-bef3-da421cea7ce6%3Fv%3D2026-11-14T21%3A43%3A52%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\imc8197.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "bzu1643",
+      "titulo": "Taça Vinho Branco Seco 180ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bzu1643-taca-finca-patagonia-expedicion-selection-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Taças",
+      "imagem_arquivo": "input\\products\\images\\bzu1643.webp",
+      "product_data": {
+        "id": "bzu1643",
+        "slug": "bzu1643-taca-finca-patagonia-expedicion-selection-",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bzu1643-taca-finca-patagonia-expedicion-selection-",
+        "titulo": "Taça Vinho Branco Seco 180ml",
+        "descricao": "Aproximadamente meia taça de vinho branco seco (cabernet savignon blanc ou branco a depender do estoque).",
+        "preco_brl": 30.0,
+        "preco_texto_fonte": "R$ 30,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Taças",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F78459b38-5a39-457e-9fc4-6e427b87dcbf%3Fv%3D2026-11-14T21%3A45%3A30%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\bzu1643.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Vinhos / Taças."
+      }
+    },
+    {
+      "id": "edf4391",
+      "titulo": "Chardonnay V9 Reserva 2024",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/edf4391-chardonnay-v9-reserva-2024",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Brancos",
+      "imagem_arquivo": "input\\products\\images\\edf4391.webp",
+      "product_data": {
+        "id": "edf4391",
+        "slug": "edf4391-chardonnay-v9-reserva-2024",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/edf4391-chardonnay-v9-reserva-2024",
+        "titulo": "Chardonnay V9 Reserva 2024",
+        "descricao": null,
+        "preco_brl": 110.9,
+        "preco_texto_fonte": "R$ 110,90",
+        "categoria": "Vinhos",
+        "subcategoria": "Brancos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fe6e88954-ab31-4247-b379-f218a8eb9c52%3Fv%3D2026-11-14T21%3A47%3A53%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\edf4391.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "mso1177",
+      "titulo": "Taça Vinho Tinto Seco 180ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mso1177-taca-selection-92-reserva-cabernet-sauvign",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Taças",
+      "imagem_arquivo": "input\\products\\images\\mso1177.webp",
+      "product_data": {
+        "id": "mso1177",
+        "slug": "mso1177-taca-selection-92-reserva-cabernet-sauvign",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mso1177-taca-selection-92-reserva-cabernet-sauvign",
+        "titulo": "Taça Vinho Tinto Seco 180ml",
+        "descricao": "Aproximadamente meia taça. Vinho tinto seco (cabernet savignon ou merlot, a depender do estoque).",
+        "preco_brl": 30.0,
+        "preco_texto_fonte": "R$ 30,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Taças",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4dc1da48-e202-4d75-8c97-5fa23e398cd7%3Fv%3D2026-11-14T21%3A52%3A28%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\mso1177.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Vinhos / Taças."
+      }
+    },
+    {
+      "id": "ymn1370",
+      "titulo": "Root: 1 D.O. Valle De Casablanca Pinot Noir 2022",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ymn1370-root-1-do-valle-de-casablanca-pinot-noir-2",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\ymn1370.webp",
+      "product_data": {
+        "id": "ymn1370",
+        "slug": "ymn1370-root-1-do-valle-de-casablanca-pinot-noir-2",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ymn1370-root-1-do-valle-de-casablanca-pinot-noir-2",
+        "titulo": "Root: 1 D.O. Valle De Casablanca Pinot Noir 2022",
+        "descricao": null,
+        "preco_brl": 130.0,
+        "preco_texto_fonte": "R$ 130,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F56bcaa42-f164-479b-9bda-ac9bbdd167d4%3Fv%3D2026-11-14T21%3A54%3A54%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\ymn1370.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "gmm7059",
+      "titulo": "Partridge Reserva Pinot Noir 2023",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gmm7059-partridge-reserva-pinot-noir-2023-garrafa",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Vinhos",
+      "subgrupo_mapeado": "Tintos",
+      "imagem_arquivo": "input\\products\\images\\gmm7059.webp",
+      "product_data": {
+        "id": "gmm7059",
+        "slug": "gmm7059-partridge-reserva-pinot-noir-2023-garrafa",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gmm7059-partridge-reserva-pinot-noir-2023-garrafa",
+        "titulo": "Partridge Reserva Pinot Noir 2023",
+        "descricao": null,
+        "preco_brl": 130.0,
+        "preco_texto_fonte": "R$ 130,00",
+        "categoria": "Vinhos",
+        "subcategoria": "Tintos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F2eb0f4cb-a04e-4fb0-88ff-5f8c207912bf%3Fv%3D2026-11-14T21%3A56%3A34%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\gmm7059.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "bbf0650",
+      "titulo": "Limão Taiti Espremido Shot 25ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bbf0650-shot-de-limao-dose-25ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\bbf0650.webp",
+      "product_data": {
+        "id": "bbf0650",
+        "slug": "bbf0650-shot-de-limao-dose-25ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/bbf0650-shot-de-limao-dose-25ml",
+        "titulo": "Limão Taiti Espremido Shot 25ml",
+        "descricao": null,
+        "preco_brl": 3.0,
+        "preco_texto_fonte": "R$ 3,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F62e17b93-8316-4465-9481-9e218637d448%3Fv%3D2026-04-20T22%3A29%3A57%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\bbf0650.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "jgj3794",
+      "titulo": "Suco Del Valle Maracujá Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jgj3794-suco-del-valle-maracuja-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\jgj3794.webp",
+      "product_data": {
+        "id": "jgj3794",
+        "slug": "jgj3794-suco-del-valle-maracuja-lata-290ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jgj3794-suco-del-valle-maracuja-lata-290ml",
+        "titulo": "Suco Del Valle Maracujá Lata 290ml",
+        "descricao": null,
+        "preco_brl": 8.0,
+        "preco_texto_fonte": "R$ 8,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F9ec65777-994f-4930-8622-6f3aa547155d%3Fv%3D2026-11-15T18%3A52%3A24%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\jgj3794.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "hxm9327",
+      "titulo": "Guaraná Antartica Zero Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hxm9327-guarana-antartica-zero-lata-250ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\hxm9327.webp",
+      "product_data": {
+        "id": "hxm9327",
+        "slug": "hxm9327-guarana-antartica-zero-lata-250ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/hxm9327-guarana-antartica-zero-lata-250ml",
+        "titulo": "Guaraná Antartica Zero Lata 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fea2505c0-7fac-46ec-9ffa-042d31566d54%3Fv%3D2026-11-15T18%3A55%3A08%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\hxm9327.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Refrigerantes."
+      }
+    },
+    {
+      "id": "svm2582",
+      "titulo": "Guaraná Antartica Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/svm2582-guarana-antartica-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\svm2582.webp",
+      "product_data": {
+        "id": "svm2582",
+        "slug": "svm2582-guarana-antartica-lata-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/svm2582-guarana-antartica-lata-350ml",
+        "titulo": "Guaraná Antartica Lata 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F7a824ecf-ab0b-4d44-bf51-b674bbf0a7bb%3Fv%3D2026-11-29T20%3A20%3A31%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\svm2582.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Refrigerantes."
+      }
+    },
+    {
+      "id": "xdk1634",
+      "titulo": "Stella Pure Gold Long Neck",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xdk1634-stella-pure-gold-long-neck",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Cervejas",
+      "imagem_arquivo": "input\\products\\images\\xdk1634.webp",
+      "product_data": {
+        "id": "xdk1634",
+        "slug": "xdk1634-stella-pure-gold-long-neck",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xdk1634-stella-pure-gold-long-neck",
+        "titulo": "Stella Pure Gold Long Neck",
+        "descricao": null,
+        "preco_brl": 13.5,
+        "preco_texto_fonte": "R$ 13,50",
+        "categoria": "Bebidas",
+        "subcategoria": "Cervejas",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fb358fffa-df88-4173-be68-34bfc8f1244b%3Fv%3D2026-11-29T20%3A22%3A48%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\xdk1634.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Cervejas."
+      }
+    },
+    {
+      "id": "csc8101",
+      "titulo": "Água Tônica Antarctica Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/csc8101-agua-tonica-antarctica",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\csc8101.webp",
+      "product_data": {
+        "id": "csc8101",
+        "slug": "csc8101-agua-tonica-antarctica",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/csc8101-agua-tonica-antarctica",
+        "titulo": "Água Tônica Antarctica Lata 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4e3333f8-34e3-4adb-97c3-513d1a65a863%3Fv%3D2026-11-29T20%3A25%3A08%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\csc8101.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Refrigerantes."
+      }
+    },
+    {
+      "id": "gcq7124",
+      "titulo": "Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gcq7124-file-de-frango-empanado-ao-molho-de-queijo",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\gcq7124.webp",
+      "product_data": {
+        "id": "gcq7124",
+        "slug": "gcq7124-file-de-frango-empanado-ao-molho-de-queijo",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/gcq7124-file-de-frango-empanado-ao-molho-de-queijo",
+        "titulo": "Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro",
+        "descricao": null,
+        "preco_brl": 71.9,
+        "preco_texto_fonte": "R$ 71,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F626a6068-47bd-4524-9bd3-a6355e1383a1%3Fv%3D2026-11-12T22%3A30%3A09%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\gcq7124.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "rkj7602",
+      "titulo": "Escalope De Filé Mignon Com Farofa De Castanhas",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkj7602-escalope-de-file-mignon-com-farofa-de-cast",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\rkj7602.webp",
+      "product_data": {
+        "id": "rkj7602",
+        "slug": "rkj7602-escalope-de-file-mignon-com-farofa-de-cast",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkj7602-escalope-de-file-mignon-com-farofa-de-cast",
+        "titulo": "Escalope De Filé Mignon Com Farofa De Castanhas",
+        "descricao": "Escalopes de Filé Mignon Ao Molho De Vinho Com Purê De Batatas Trufado E Um Toque De Farofa De Castanhas",
+        "preco_brl": 77.9,
+        "preco_texto_fonte": "R$ 77,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fd9afd766-13a8-4270-88f3-e90981bb9da7%3Fv%3D2026-11-12T22%3A38%3A49%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\rkj7602.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "yoc2899",
+      "titulo": "Tirinhas de Frango Ao Molho de Requeijão",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/yoc2899-tirinhas-de-frango-ao-molho-de-requeijao",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\yoc2899.webp",
+      "product_data": {
+        "id": "yoc2899",
+        "slug": "yoc2899-tirinhas-de-frango-ao-molho-de-requeijao",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/yoc2899-tirinhas-de-frango-ao-molho-de-requeijao",
+        "titulo": "Tirinhas de Frango Ao Molho de Requeijão",
+        "descricao": null,
+        "preco_brl": 49.9,
+        "preco_texto_fonte": "R$ 49,90",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F61f65b99-82f3-47de-a561-6ef86ef48547%3Fv%3D2026-11-12T22%3A17%3A46%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\yoc2899.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "zfe0573",
+      "titulo": "Palitos De Queijo Canastra Com Geleia de Pimenta",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/zfe0573-cubos-de-queijo-canastra-com-geleia-de-pim",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\zfe0573.webp",
+      "product_data": {
+        "id": "zfe0573",
+        "slug": "zfe0573-cubos-de-queijo-canastra-com-geleia-de-pim",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/zfe0573-cubos-de-queijo-canastra-com-geleia-de-pim",
+        "titulo": "Palitos De Queijo Canastra Com Geleia de Pimenta",
+        "descricao": null,
+        "preco_brl": 48.9,
+        "preco_texto_fonte": "R$ 48,90",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Faec950c7-1f51-4981-97bc-c1a6e75d445b%3Fv%3D2026-11-12T22%3A20%3A46%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\zfe0573.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "xyc7659",
+      "titulo": "Risoto de Funchi Chileno com Iscas de Filé Mignon",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xyc7659-risoto-de-funchi-chileno-com-iscas-de-file",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\xyc7659.webp",
+      "product_data": {
+        "id": "xyc7659",
+        "slug": "xyc7659-risoto-de-funchi-chileno-com-iscas-de-file",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/xyc7659-risoto-de-funchi-chileno-com-iscas-de-file",
+        "titulo": "Risoto de Funchi Chileno com Iscas de Filé Mignon",
+        "descricao": null,
+        "preco_brl": 70.0,
+        "preco_texto_fonte": "R$ 70,00",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F50ff0a11-99dd-434a-98dd-38b5001af5bd%3Fv%3D2026-04-19T15%3A00%3A58%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\xyc7659.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "oah1169",
+      "titulo": "Suco Del Valle Goiaba Zero Açúcar Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/oah1169-suco-del-valle-goiaba-zero-acucar-lata-290",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\oah1169.webp",
+      "product_data": {
+        "id": "oah1169",
+        "slug": "oah1169-suco-del-valle-goiaba-zero-acucar-lata-290",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/oah1169-suco-del-valle-goiaba-zero-acucar-lata-290",
+        "titulo": "Suco Del Valle Goiaba Zero Açúcar Lata 290ml",
+        "descricao": null,
+        "preco_brl": 8.0,
+        "preco_texto_fonte": "R$ 8,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F2d70c50c-99d2-4cd3-9fba-63b8e91ddb7b%3Fv%3D2026-11-29T20%3A26%3A58%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\oah1169.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Sucos."
+      }
+    },
+    {
+      "id": "scs4375",
+      "titulo": "Suco Del Valle Pessego Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/scs4375-suco-del-valle-pessego-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\scs4375.webp",
+      "product_data": {
+        "id": "scs4375",
+        "slug": "scs4375-suco-del-valle-pessego-lata-290ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/scs4375-suco-del-valle-pessego-lata-290ml",
+        "titulo": "Suco Del Valle Pessego Lata 290ml",
+        "descricao": null,
+        "preco_brl": 8.0,
+        "preco_texto_fonte": "R$ 8,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F2fa18615-dcaa-4015-ae0a-f65fc818ceb3%3Fv%3D2026-11-29T20%3A29%3A27%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\scs4375.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Sucos."
+      }
+    },
+    {
+      "id": "rrr1361",
+      "titulo": "Heineken Long Neck 330ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rrr1361-heineken-long-neck-330ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Cervejas",
+      "imagem_arquivo": "input\\products\\images\\rrr1361.webp",
+      "product_data": {
+        "id": "rrr1361",
+        "slug": "rrr1361-heineken-long-neck-330ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rrr1361-heineken-long-neck-330ml",
+        "titulo": "Heineken Long Neck 330ml",
+        "descricao": null,
+        "preco_brl": 12.0,
+        "preco_texto_fonte": "R$ 12,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Cervejas",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F190f7cc6-1991-4183-9020-ffa946eb75ad%3Fv%3D2026-11-29T20%3A32%3A44%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\rrr1361.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Cervejas."
+      }
+    },
+    {
+      "id": "cvs5147",
+      "titulo": "Água Mineral Sem Gás São Lourenço 330ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Água",
+      "imagem_arquivo": "input\\products\\images\\cvs5147.webp",
+      "product_data": {
+        "id": "cvs5147",
+        "slug": "cvs5147-agua-mineral-com-limao-300ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml",
+        "titulo": "Água Mineral Sem Gás São Lourenço 330ml",
+        "descricao": "Água mineral São Lourenço sem gás, 330ml",
+        "preco_brl": 6.5,
+        "preco_texto_fonte": "R$ 6,50",
+        "categoria": "Bebidas",
+        "subcategoria": "Água",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fd2cb4412-9dab-4257-9924-3f476c30a274%3Fv%3D2026-11-29T20%3A36%3A57%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\cvs5147.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Água."
+      }
+    },
+    {
+      "id": "sel3235",
+      "titulo": "Água Mineral com Gás São Lourenço 300ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/sel3235-agua-mineral-com-gas-300ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Água",
+      "imagem_arquivo": "input\\products\\images\\sel3235.webp",
+      "product_data": {
+        "id": "sel3235",
+        "slug": "sel3235-agua-mineral-com-gas-300ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/sel3235-agua-mineral-com-gas-300ml",
+        "titulo": "Água Mineral com Gás São Lourenço 300ml",
+        "descricao": null,
+        "preco_brl": 6.5,
+        "preco_texto_fonte": "R$ 6,50",
+        "categoria": "Bebidas",
+        "subcategoria": "Água",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Febda5f66-03d6-4c45-91c9-7c7aa0b1af78%3Fv%3D2026-11-29T20%3A39%3A35%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\sel3235.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Água."
+      }
+    },
+    {
+      "id": "ktz5206",
+      "titulo": "Suco Integral Uva Panizzon 300ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ktz5206-suco-le-verger-integral-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\ktz5206.webp",
+      "product_data": {
+        "id": "ktz5206",
+        "slug": "ktz5206-suco-le-verger-integral-290ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ktz5206-suco-le-verger-integral-290ml",
+        "titulo": "Suco Integral Uva Panizzon 300ml",
+        "descricao": "Suco integral sem adição de açúcar e sem conservantes da serra gaúcha.",
+        "preco_brl": 12.0,
+        "preco_texto_fonte": "R$ 12,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F7608fbb2-a689-4688-ac0c-e54f16a889c4%3Fv%3D2026-09-12T22%3A20%3A19%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\ktz5206.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Sucos."
+      }
+    },
+    {
+      "id": "eqs4668",
+      "titulo": "Suco Del Valle Uva Lata 290ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eqs4668-suco-del-valle-lata-290ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Sucos",
+      "imagem_arquivo": "input\\products\\images\\eqs4668.webp",
+      "product_data": {
+        "id": "eqs4668",
+        "slug": "eqs4668-suco-del-valle-lata-290ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/eqs4668-suco-del-valle-lata-290ml",
+        "titulo": "Suco Del Valle Uva Lata 290ml",
+        "descricao": null,
+        "preco_brl": 8.0,
+        "preco_texto_fonte": "R$ 8,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Sucos",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fb66a2185-831d-4076-b459-d406a7b93bee%3Fv%3D2026-11-29T20%3A43%3A41%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\eqs4668.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Sucos."
+      }
+    },
+    {
+      "id": "jmm6051",
+      "titulo": "Coca Cola Lata 350ml",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jmm6051-refrigerante-lata-350ml",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Bebidas",
+      "subgrupo_mapeado": "Refrigerantes",
+      "imagem_arquivo": "input\\products\\images\\jmm6051.webp",
+      "product_data": {
+        "id": "jmm6051",
+        "slug": "jmm6051-refrigerante-lata-350ml",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/jmm6051-refrigerante-lata-350ml",
+        "titulo": "Coca Cola Lata 350ml",
+        "descricao": null,
+        "preco_brl": 9.0,
+        "preco_texto_fonte": "R$ 9,00",
+        "categoria": "Bebidas",
+        "subcategoria": "Refrigerantes",
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F72820d9c-119b-4f8d-91be-bc6418c34cd7%3Fv%3D2026-11-29T20%3A45%3A43%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\jmm6051.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Refrigerantes."
+      }
+    },
+    {
+      "id": "lhf1740",
+      "titulo": "Brownie De Café Com Sorvete De Creme",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lhf1740-brownie-de-cafe-com-sorvete-de-creme",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Sobremesas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\lhf1740.webp",
+      "product_data": {
+        "id": "lhf1740",
+        "slug": "lhf1740-brownie-de-cafe-com-sorvete-de-creme",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/lhf1740-brownie-de-cafe-com-sorvete-de-creme",
+        "titulo": "Brownie De Café Com Sorvete De Creme",
+        "descricao": null,
+        "preco_brl": 27.9,
+        "preco_texto_fonte": "R$ 27,90",
+        "categoria": "Sobremesas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F1b13a512-0e6b-4ba7-8351-bbdd2322890f%3Fv%3D2026-11-12T23%3A02%3A24%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\lhf1740.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "ebu2976",
+      "titulo": "Tornedor De Filé Mignon Com Arroz Piamontese",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ebu2976-tornedor-de-file-mignon-com-arroz-piamonte",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\ebu2976.webp",
+      "product_data": {
+        "id": "ebu2976",
+        "slug": "ebu2976-tornedor-de-file-mignon-com-arroz-piamonte",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ebu2976-tornedor-de-file-mignon-com-arroz-piamonte",
+        "titulo": "Tornedor De Filé Mignon Com Arroz Piamontese",
+        "descricao": null,
+        "preco_brl": 81.9,
+        "preco_texto_fonte": "R$ 81,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F87d02199-f67c-4f69-984e-68f7b87e10b4%3Fv%3D2026-11-12T22%3A47%3A56%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\ebu2976.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "mmz3801",
+      "titulo": "Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmz3801-gnocchi-de-batata-com-iscas-de-file-mignon",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\mmz3801.webp",
+      "product_data": {
+        "id": "mmz3801",
+        "slug": "mmz3801-gnocchi-de-batata-com-iscas-de-file-mignon",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/mmz3801-gnocchi-de-batata-com-iscas-de-file-mignon",
+        "titulo": "Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro",
+        "descricao": null,
+        "preco_brl": 68.9,
+        "preco_texto_fonte": "R$ 68,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F5faf96a9-c5c0-460e-af33-b3abe1941054%3Fv%3D2026-11-12T22%3A41%3A11%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\mmz3801.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "rkg5140",
+      "titulo": "Gnocchi De Camarão Ao Molho De Limão Siciliano",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkg5140-gnocchi-de-batata-com-camarao-ao-molho-de-",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\rkg5140.webp",
+      "product_data": {
+        "id": "rkg5140",
+        "slug": "rkg5140-gnocchi-de-batata-com-camarao-ao-molho-de-",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/rkg5140-gnocchi-de-batata-com-camarao-ao-molho-de-",
+        "titulo": "Gnocchi De Camarão Ao Molho De Limão Siciliano",
+        "descricao": null,
+        "preco_brl": 75.9,
+        "preco_texto_fonte": "R$ 75,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F9dc913bc-8f44-4a93-9ec1-f9ba0c3c4eab%3Fv%3D2026-11-29T21%3A06%3A43%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\rkg5140.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Pratos."
+      }
+    },
+    {
+      "id": "cia9644",
+      "titulo": "Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cia9644-risoto-de-abobora-com-costela-de-boi-brase",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Pratos",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\cia9644.webp",
+      "product_data": {
+        "id": "cia9644",
+        "slug": "cia9644-risoto-de-abobora-com-costela-de-boi-brase",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/cia9644-risoto-de-abobora-com-costela-de-boi-brase",
+        "titulo": "Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve",
+        "descricao": null,
+        "preco_brl": 64.9,
+        "preco_texto_fonte": "R$ 64,90",
+        "categoria": "Pratos",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Ff428a49d-e0f8-4972-aafa-8d95cc34f663%3Fv%3D2026-04-19T14%3A59%3A01%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\cia9644.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "uxw8612",
+      "titulo": "Cesta de Pães Artesanal de Fermentação Natural",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uxw8612-cesta-de-pao-artesanal-de-fermentacao-natu",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\uxw8612.webp",
+      "product_data": {
+        "id": "uxw8612",
+        "slug": "uxw8612-cesta-de-pao-artesanal-de-fermentacao-natu",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/uxw8612-cesta-de-pao-artesanal-de-fermentacao-natu",
+        "titulo": "Cesta de Pães Artesanal de Fermentação Natural",
+        "descricao": "6 unidades",
+        "preco_brl": 15.0,
+        "preco_texto_fonte": "R$ 15,00",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F9101df25-e3ea-4af9-a96d-07d7112c73e3%3Fv%3D2026-04-21T17%3A09%3A36%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\uxw8612.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    },
+    {
+      "id": "ppb8058",
+      "titulo": "Tilápia Crocante Com Molho Especial",
+      "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ppb8058-tilapia-crocante-com-molho-especial",
+      "status_extracao": "confirmado",
+      "categoria_mapeada": "Entradas",
+      "subgrupo_mapeado": null,
+      "imagem_arquivo": "input\\products\\images\\ppb8058.webp",
+      "product_data": {
+        "id": "ppb8058",
+        "slug": "ppb8058-tilapia-crocante-com-molho-especial",
+        "url": "https://loja.infinitepay.io/docecozinhaliviacorrea/ppb8058-tilapia-crocante-com-molho-especial",
+        "titulo": "Tilápia Crocante Com Molho Especial",
+        "descricao": null,
+        "preco_brl": 54.9,
+        "preco_texto_fonte": "R$ 54,90",
+        "categoria": "Entradas",
+        "subcategoria": null,
+        "imagem_url": "https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F74533f9c-aedd-4f68-b936-1b2348034731%3Fv%3D2026-11-12T22%3A23%3A20%2B00%3A00",
+        "imagem_arquivo": "input\\products\\images\\ppb8058.webp",
+        "seletores_html": {
+          "titulo": "h1[data-testid=\"product-name-txt\"]",
+          "preco": "p[data-testid=\"product-amount-txt\"]",
+          "descricao": "p[data-testid=\"accordion-item-content\"]",
+          "imagem": "img[alt=\"image-product\"]"
+        },
+        "status_extracao": "confirmado",
+        "erros_extracao": [],
+        "avisos_extracao": [],
+        "observacoes": "A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto."
+      }
+    }
+  ],
+  "categories_found": {
+    "Bebidas": 19,
+    "Entradas": 6,
+    "Espumantes": 4,
+    "Pratos": 11,
+    "Sobremesas": 3,
+    "Vinhos": 14
+  },
+  "file_base_status": [
+    {
+      "id": "aks4688",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bruschetta Mineirinha",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "ata9993",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Fettuccine Gambari (camarão) Al Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "bbf0650",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Limão Taiti Espremido Shot 25ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "bck0680",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Seco V9 Carménere Reserva",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "bzu1643",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taça Vinho Branco Seco 180ml",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "cia9644",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "csc8101",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Tônica Antarctica Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "cvs5147",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Mineral Sem Gás São Lourenço 330ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "dcp7446",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "ebu2976",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tornedor De Filé Mignon Com Arroz Piamontese",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "edf4391",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Chardonnay V9 Reserva 2024",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "eol7652",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Namorico D.O.C. Vinho Verde",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "eqs4668",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Uva Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "flx1079",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Salmão ao Molho Cítrico com Tagliolini Artesanal",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "fwi4240",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "La Grupa Gran Selección Malbec",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "fzc2521",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bruschetta de tomate fresco gratinada com parmesão",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "gcq7124",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "gmm7059",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Partridge Reserva Pinot Noir 2023",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "hkz1214",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Semifreddo De Frutas Vermelhas",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "hvh5052",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Primitivo Puglia",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "hxm9327",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Guaraná Antartica Zero Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "imc8197",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Coca Cola Zero Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "jgj3794",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Maracujá Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "jmm6051",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Coca Cola Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "ktz5206",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Integral Uva Panizzon 300ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "lem9922",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Prato Infantil",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "lhf1740",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Brownie De Café Com Sorvete De Creme",
+      "categoria_mapeada": "Sobremesas"
+    },
+    {
+      "id": "mgf8782",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Espumante U By Undurraga Demi Sec",
+      "categoria_mapeada": "Espumantes"
+    },
+    {
+      "id": "mmq9843",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Sprite Limão 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "mmz3801",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "mqi1439",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Sangiovese Rubicone",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "mso1177",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taça Vinho Tinto Seco 180ml",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "nca1964",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "njb4147",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Mirablau Branco Brut",
+      "categoria_mapeada": "Espumantes"
+    },
+    {
+      "id": "oah1169",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Goiaba Zero Açúcar Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "ppb8058",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tilápia Crocante Com Molho Especial",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "qdg3150",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Taxa De Rolha",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "qua0288",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Condor Peak Merlot 2025",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "rfo8796",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Vinho Tinto Infinitum Montepulciano d'Abruzzo",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "rkg5140",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Gnocchi De Camarão Ao Molho De Limão Siciliano",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "rkj7602",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Escalope De Filé Mignon Com Farofa De Castanhas",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "rrr1361",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Heineken Long Neck 330ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "scs4375",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Pessego Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "sel3235",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Água Mineral com Gás São Lourenço 300ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "svm2582",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Guaraná Antartica Lata 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "tjc6926",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Espumante Garibaldi Moscatel Rosé - 750ml",
+      "categoria_mapeada": "Espumantes"
+    },
+    {
+      "id": "uet3576",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Sprite Limão Zero Açúcar 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "uxw8612",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Cesta de Pães Artesanal de Fermentação Natural",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "vxt5547",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Suco Del Valle Limão Classic Lata 290ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "wdq1724",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Condor Peak Chardonnay 2025",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "wfu5561",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Garibaldi Moscato Zero Álcool",
+      "categoria_mapeada": "Espumantes"
+    },
+    {
+      "id": "xdk1634",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Stella Pure Gold Long Neck",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "xpz2112",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "H2O Limoneto 350ml",
+      "categoria_mapeada": "Bebidas"
+    },
+    {
+      "id": "xyc7659",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Risoto de Funchi Chileno com Iscas de Filé Mignon",
+      "categoria_mapeada": "Pratos"
+    },
+    {
+      "id": "ymn1370",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Root: 1 D.O. Valle De Casablanca Pinot Noir 2022",
+      "categoria_mapeada": "Vinhos"
+    },
+    {
+      "id": "yoc2899",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Tirinhas de Frango Ao Molho de Requeijão",
+      "categoria_mapeada": "Entradas"
+    },
+    {
+      "id": "zfe0573",
+      "yaml_exists": true,
+      "image_exists": true,
+      "status_extracao": "confirmado",
+      "titulo": "Palitos De Queijo Canastra Com Geleia de Pimenta",
+      "categoria_mapeada": "Entradas"
+    }
+  ]
+}

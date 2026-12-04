@@ -20,39 +20,81 @@ color:
     ink: "#36372F"          # texto escuro de apoio
     muted: "#77756B"        # texto secundário
   semantic:
-    background: "#F7F2E9"
-    background_alt: "#EAE2D4"
-    primary: "#384438"      # verde-oliva profundo (elegância, contraste com quente)
-    primary_mid: "#596B56"
-    accent: "#A96655"       # terracota/ferrugem para preços e destaques
-    accent_warm: "#B49A70"  # dourado discreto para linhas/regras
-    text: "#36372F"
-    text_muted: "#77756B"
-    rule: "#D8CEBD"
+    background: "#FFFFFF"
+    background_alt: "#F7F2E9"
+    primary: "#30745B"      # verde botânico para títulos e filetes
+    primary_mid: "#398363"
+    accent: "#A66A79"       # rosa queimado para nomes de produtos
+    section_rule: "#8E4C4B" # vinho/terracota para linhas dos títulos
+    accent_warm: "#F7B560"  # âmbar suave para o ponto ao lado do título
+    price: "#D9B875"        # champagne para preços
+    text: "#35332F"
+    text_muted: "#929292"
+    rule: "#30745B"
     on_dark: "#FFFDF7"
 
 typography:
   families:
-    display: "Montserrat" # títulos de itens, categorias e subgrupos
-    section: "Playfair Display" # títulos editoriais de seção
-    heading: "Montserrat" # títulos de itens e categorias
+    display: "Lato Light" # nomes e preços em peso fino
+    section: "Lato Light" # títulos de seção em sans-serif leve
+    heading: "Lato Light" # títulos, subgrupos e itens em caixa alta
     body: "Open Sans"     # descrições
-    ui: "Open Sans"       # valores, rótulos e textos de apoio
-    header: "Olivia" # título e cabeçalho recorrente; assinaturas da capa preservam Playfair Display
+    ui: "Open Sans"       # rótulos e textos de apoio
+    header: "Lato Light"  # Doce Menu e cabeçalho recorrente
+  sizes:
+    section: "22pt"
+    product: "9pt"
+    description: "8.2pt"
+    price: "11pt"
+    cover_title: "25pt"
+    cover_detail: "7pt"
+    running_header: "7pt"
+    section_group: "7pt"
+    section_intro: "8pt"
+    subsection: "8pt"
+    footer: "6pt"
+  weights:
+    section: 300
+    product: 300
+    description: 400
+    price: 300
+    cover_title: 300
+    cover_detail: 400
+    running_header: 300
+    section_group: 400
+    section_intro: 400
+    subsection: 300
+    footer: 400
+  letter_spacing:
+    section: "0.12em"
+    product: "0.04em"
+    cover_title: "0.04em"
+    cover_detail: "0.08em"
+    running_header: "0.08em"
+    section_group: "0.12em"
+    subsection: "0.12em"
+    footer: "0.08em"
+  line_heights:
+    cover_title: "0.95"
+    running_title: "1"
+    section: "1.05"
+    product: "1.25"
+    description: "1.45"
+    section_intro: "1.45"
   intent:
-    display: "Nomes de itens, categorias e subgrupos com leitura clara."
-    section: "Títulos de seção com acabamento editorial e contraste com o corpo sans-serif."
-    heading: "Nomes de itens e categorias em Montserrat."
-    body: "Descrições em Open Sans para leitura confortável na impressão."
-    ui: "Valores, rótulos e metadados em Open Sans."
-    header: "Título Doce Menu e cabeçalho recorrente usam Olivia; assinaturas da capa mantêm Playfair Display."
+    display: "Nomes dos itens e preços em Lato Light, caixa alta e espaçamento discreto."
+    section: "Títulos de categoria em Lato Light, verde, com ponto âmbar e filete vinho."
+    heading: "Títulos e nomes em sans-serif fina, com hierarquia editorial."
+    body: "Descrições em Open Sans regular e cinza médio, com entrelinha confortável."
+    ui: "Rótulos e textos de apoio em Open Sans."
+    header: "Doce Menu e cabeçalho recorrente usam Lato Light; a logomarca original Doce Cozinha permanece."
   fallbacks:
     display: ["Arial", "Helvetica", "sans-serif"]
-    section: ["Georgia", "Times New Roman", "serif"]
+    section: ["Arial", "Helvetica", "sans-serif"]
     heading: ["Arial", "Helvetica", "sans-serif"]
     body: ["Arial", "Helvetica", "sans-serif"]
     ui: ["Arial", "Helvetica", "sans-serif"]
-    header: ["Georgia", "Times New Roman", "serif"]
+    header: ["Arial", "Helvetica", "sans-serif"]
 
 spacing:
   page_margin_mm:
@@ -61,29 +103,50 @@ spacing:
     bottom: 9
     left: 14
   rhythm_mm:
-    section_gap: 3
+    section_gap: 2
     item_gap: 2
     text_row_padding_v: 1
 
 components:
   header:
-    style: "imagem intimista com gradiente vertical esmaecendo para legibilidade"
+    style: "abertura branca e editorial com logomarca original centralizada"
     title: "Doce Menu"
-    logo_position: "ao lado do título"
-    gradient: "vertical (fade suave para garantir contraste do título e da logomarca)"
+    logo_position: "centralizada acima do título"
+    gradient: "nenhum"
   food_image:
-    border_width_mm: 0.25
-    border_radius_mm: 1
-    border_color_token: "color.semantic.rule"
+    border_width_mm: 0.15
+    border_radius_mm: 12
+    border_color_token: "color.semantic.background_alt"
+  section_heading:
+    title_case: "uppercase"
+    title_size_pt: 22
+    title_weight: 300
+    title_color_token: "color.semantic.primary"
+    point_color_token: "color.semantic.accent_warm"
+    point_diameter_mm: 1.5
+    rule_color_token: "color.semantic.section_rule"
+    rule_width_mm: 0.25
+    gap_after_divider_mm: 2
+  product_title:
+    size_pt: 9
+    weight: 300
+    color_token: "color.semantic.accent"
+    letter_spacing: "0.04em"
+  price:
+    size_pt: 11
+    weight: 300
+    color_token: "color.semantic.price"
+    alignment: "right"
+  item_divider:
+    color_token: "color.semantic.rule"
+    width_mm: 0.25
+    food_start_offset_mm: 29
   text_only_row:
     min_height_mm: 14
     vertical_padding_mm: 1
-  price:
-    emphasis: "accent"
-    alignment: "direita"
 
 imagery:
   tone: "fotografia acolhedora, luz quente, enquadramento limpo"
-  treatment: "recorte consistente, sem distorção; borda sutil e raio discreto"
+  treatment: "recorte circular consistente, sem distorção; contorno sutil"
   categories_with_image: ["Entradas", "Pratos", "Sobremesas"]
-  categories_text_only: ["Bebidas", "Vinhos"]
+  categories_text_only: ["Bebidas", "Vinhos", "Espumantes"]

@@ -6,7 +6,7 @@ descricao: null
 preco_brl: 130.0
 preco_texto_fonte: R$ 130,00
 categoria: Vinhos
-subcategoria: null
+subcategoria: Tintos
 imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F56bcaa42-f164-479b-9bda-ac9bbdd167d4%3Fv%3D2026-11-14T21%3A54%3A54%2B00%3A00
 imagem_arquivo: input\products\images\ymn1370.webp
 seletores_html:

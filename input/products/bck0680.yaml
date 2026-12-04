@@ -19,8 +19,8 @@ descricao: 'Uva: Carménère
 preco_brl: 104.9
 preco_texto_fonte: R$ 104,90
 categoria: Vinhos
-subcategoria: null
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fae69724f-be90-4fe7-881c-b984aed6784d%3Fv%3D2026-11-12T22%3A51%3A42%2B00%3A00
+subcategoria: Tintos
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F8a876758-d27f-4d01-949a-6f3a3b4dd8ca%3Fv%3D2026-11-29T21%3A10%3A53%2B00%3A00
 imagem_arquivo: input\products\images\bck0680.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -30,5 +30,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Vinhos / Tintos.'

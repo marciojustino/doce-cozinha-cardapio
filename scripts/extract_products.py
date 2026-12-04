@@ -8,6 +8,7 @@ Run from this directory's project root:
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 import re
+import argparse
 import time
 import logging
 import traceback
@@ -377,9 +378,21 @@ def infer_category(product: dict) -> tuple[str, str | None, str]:
     if has(r"\btaxa\b.*\brolha\b", r"\brolha\b"):
         return "Vinhos", "Serviço", "palavra-chave: rolha/serviço"
     if has(r"\bespumante\b", r"\bgaribaldi moscato\b", r"\bbrut\b", r"\bdemi sec\b", r"\bprosecco\b"):
-        return "Vinhos", "Espumantes", "palavra-chave: espumante"
-    if has(r"\bvinho\b", r"\bmalbec\b", r"\bchardonnay\b", r"\bpinot\b", r"\bmerlot\b", r"\bcarm[eé]n[eè]re\b", r"\bsauvignon\b", r"\bmoscat(?:o|el)\b", r"\bros[eé]\b"):
-        return "Vinhos", "Vinhos", "palavra-chave: vinho/uva"
+        return "Espumantes", None, "palavra-chave: espumante"
+    if has(r"\bta[cç]a\b"):
+        return "Vinhos", "Taças", "palavra-chave: vinho servido em taça"
+    if has(r"\bros[eé]\b"):
+        return "Vinhos", "Rosés", "palavra-chave: rosé"
+    if has(r"\bbranco\b", r"\bchardonnay\b", r"\bsauvignon blanc\b", r"\bloureiro\b", r"\bazal\b"):
+        return "Vinhos", "Brancos", "palavra-chave: vinho branco/uva"
+    if has(
+        r"\btinto\b", r"\bcarm[eé]n[eè]re\b", r"\bmalbec\b", r"\bpinot noir\b",
+        r"\bmerlot\b", r"\bsangiovese\b", r"\bprimitivo\b", r"\bmontepulciano\b",
+        r"\bcabernet sauvignon\b",
+    ):
+        return "Vinhos", "Tintos", "palavra-chave: vinho tinto/uva"
+    if has(r"\bvinho\b", r"\bpinot\b", r"\bmoscat(?:o|el)\b"):
+        return "Vinhos", "Outros", "palavra-chave: vinho sem tipo explícito"
     if has(r"\bcerveja\b", r"\blong neck\b", r"\bheineken\b", r"\bstella\b", r"\bbudweiser\b", r"\bchopp\b"):
         return "Bebidas", "Cervejas", "palavra-chave: cerveja/long neck"
     if has(r"\b[áa]gua\b", r"\bcom g[áa]s\b", r"\bsem g[áa]s\b"):
@@ -933,7 +946,16 @@ def sync_inventory_from_store(
     }
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Extrai o catálogo da loja ou um único produto pelo ID.")
+    parser.add_argument(
+        "--product-id",
+        help="Reextrai somente este ID e não sincroniza o inventário completo.",
+    )
+    args = parser.parse_args(argv)
+    targeted_product_id = args.product_id.strip().lower() if args.product_id else None
+
     products_dir = ROOT / "input" / "products"
     images_dir = ROOT / "input" / "products" / "images"
     reports_dir = ROOT / "reports"
@@ -970,27 +992,36 @@ def main():
         "backup_file": None,
         "error": None,
     }
-    try:
-        crawl = crawl_store_product_urls(STORE_URL, logger)
-        inventory_sync_report["ok"] = crawl.get("ok", False)
-        inventory_sync_report["selected_todos"] = crawl.get("selected_todos", False)
-        inventory_sync_report["store_urls_count"] = len(crawl.get("urls", []))
-        inventory_sync_report["error"] = crawl.get("error")
-        if crawl.get("ok") and crawl.get("urls"):
-            sync = sync_inventory_from_store(
-                list_path, reports_dir, crawl["urls"], logger,
-                definitions_path=definitions_path, products_dir=products_dir, images_dir=images_dir,
-            )
-            inventory_sync_report.update(sync)
-        elif crawl.get("ok") and not crawl.get("urls"):
-            inventory_sync_report["ok"] = False
-            inventory_sync_report["error"] = "Crawl da loja retornou 0 URLs; inventário local preservado por segurança."
-            logger.warning("INVENTÁRIO: %s", inventory_sync_report["error"])
-        else:
-            logger.warning("INVENTÁRIO: crawl da loja falhou; seguindo com %s existente. Erro: %s", list_path.name, crawl.get("error"))
-    except Exception as exc:
-        inventory_sync_report["error"] = f"{type(exc).__name__}: {exc}"
-        logger.error("INVENTÁRIO: falha inesperada ao sincronizar loja: %s", inventory_sync_report["error"])
+    if targeted_product_id:
+        inventory_sync_report["attempted"] = False
+        inventory_sync_report["error"] = (
+            "Modo pontual: crawl e sincronização integral não executados.")
+        logger.info(
+            "MODO PONTUAL: reextração limitada ao produto %s.",
+            targeted_product_id,
+        )
+    else:
+        try:
+            crawl = crawl_store_product_urls(STORE_URL, logger)
+            inventory_sync_report["ok"] = crawl.get("ok", False)
+            inventory_sync_report["selected_todos"] = crawl.get("selected_todos", False)
+            inventory_sync_report["store_urls_count"] = len(crawl.get("urls", []))
+            inventory_sync_report["error"] = crawl.get("error")
+            if crawl.get("ok") and crawl.get("urls"):
+                sync = sync_inventory_from_store(
+                    list_path, reports_dir, crawl["urls"], logger,
+                    definitions_path=definitions_path, products_dir=products_dir, images_dir=images_dir,
+                )
+                inventory_sync_report.update(sync)
+            elif crawl.get("ok") and not crawl.get("urls"):
+                inventory_sync_report["ok"] = False
+                inventory_sync_report["error"] = "Crawl da loja retornou 0 URLs; inventário local preservado por segurança."
+                logger.warning("INVENTÁRIO: %s", inventory_sync_report["error"])
+            else:
+                logger.warning("INVENTÁRIO: crawl da loja falhou; seguindo com %s existente. Erro: %s", list_path.name, crawl.get("error"))
+        except Exception as exc:
+            inventory_sync_report["error"] = f"{type(exc).__name__}: {exc}"
+            logger.error("INVENTÁRIO: falha inesperada ao sincronizar loja: %s", inventory_sync_report["error"])
 
     try:
         product_urls = load_product_urls(list_path, logger)
@@ -1020,9 +1051,23 @@ def main():
         ids_seen[product_id] = url
         identities.append((product_id, slug, url))
 
+    if targeted_product_id:
+        identities = [
+            identity for identity in identities
+            if identity[0] == targeted_product_id
+        ]
+        if not identities:
+            logger.error(
+                "MODO PONTUAL: produto %s não consta em lista-links-produtos.txt.",
+                targeted_product_id,
+            )
+            raise SystemExit(1)
+
     source_ids = {product_id for product_id, _, _ in identities}
-    stale_yaml_files = [p for p in products_dir.glob(
-        "*.yaml") if p.stem not in source_ids]
+    stale_yaml_files = [] if targeted_product_id else [
+        p for p in products_dir.glob("*.yaml")
+        if p.stem not in source_ids
+    ]
     if stale_yaml_files:
         logger.warning(
             "Existem %d YAML(s) que não constam em lista-links-produtos.txt; serão ignorados e não serão extraídos: %s",
@@ -1042,7 +1087,10 @@ def main():
     for product_index, (product_id, slug, product_url) in enumerate(identities, start=1):
         product_file = products_dir / f"{product_id}.yaml"
         progress_prefix = f"[{product_index}/{total_products} | {product_index / total_products:.0%}] [PRODUTO {product_id}]"
-        if has_valid_successful_output(product_file, product_id, product_url):
+        if (
+            not targeted_product_id
+            and has_valid_successful_output(product_file, product_id, product_url)
+        ):
             skipped_successfully += 1
             existing = yaml.safe_load(product_file.read_text(encoding="utf-8")) or {}
             mapped = category_map.get(product_id)
@@ -1206,6 +1254,29 @@ def main():
 
             logger.info("%s EXTRAINDO: HTML renderizado obtido; HTTP %s; URL final: %s; %d bytes de HTML",
                         progress_prefix, status_code if status_code is not None else "não informado", final_url, len(html))
+            if targeted_product_id:
+                canonical_id, canonical_slug = product_identity_from_url(final_url)
+                if canonical_id == product_id and final_url != product_url:
+                    inventory_text = list_path.read_text(encoding="utf-8-sig")
+                    updated_inventory = inventory_text.replace(
+                        product_url,
+                        final_url,
+                        1,
+                    )
+                    list_path.write_text(
+                        updated_inventory,
+                        encoding="utf-8",
+                        newline="",
+                    )
+                    product_url = final_url
+                    slug = canonical_slug
+                    product["slug"] = canonical_slug
+                    product["url"] = final_url
+                    logger.info(
+                        "%s URL CANÔNICA: inventário e YAML serão atualizados para %s",
+                        progress_prefix,
+                        final_url,
+                    )
             soup = BeautifulSoup(html, "html.parser")
             page_text = soup.get_text(" ", strip=True)
             unavailable_reason = detect_unavailable(page_text)

@@ -18,8 +18,8 @@ descricao: 'Origem: Argentina, Mendoza
 preco_brl: 95.0
 preco_texto_fonte: R$ 95,00
 categoria: Vinhos
-subcategoria: null
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fc4a6db88-92d2-4fcd-bdc2-0ae94aa36f96%3Fv%3D2026-04-21T20%3A00%3A33%2B00%3A00
+subcategoria: Tintos
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F72c6001f-5d67-4db7-8871-c33be0ba05b4%3Fv%3D2026-11-29T20%3A55%3A43%2B00%3A00
 imagem_arquivo: input\products\images\qua0288.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -29,5 +29,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Vinhos / Tintos.'

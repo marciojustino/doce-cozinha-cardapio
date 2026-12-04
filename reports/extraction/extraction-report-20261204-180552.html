@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Relatório de extração · Doce Cozinha</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--ink:#1f2923;--muted:#66736b;--cream:#f6f5ef;--paper:#fff;--line:#e4e8e1;--green:#285b43;--mint:#e7f2e9;--gold:#bd8e42;}
+    *{box-sizing:border-box} body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--green)} .container{width:min(1180px,calc(100% - 32px));margin:0 auto}
+    .hero{background:radial-gradient(ellipse at 85% 15%,#4a765d 0,transparent 38%),linear-gradient(125deg,#183a2a,#285b43);color:#fff;padding:42px 0 34px}
+    .eyebrow{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.78;font-weight:700} h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:.55rem 0;font-weight:750;letter-spacing:-.04em}
+    .hero-subtitle{color:#e2eee5;margin:.65rem 0 0} .hero-meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+    .meta-chip,.status-pill{border:1px solid #ffffff3b;background:#ffffff16;padding:5px 10px;border-radius:999px;font-size:.78rem}
+    main{padding:28px 0 56px} .section{margin:26px 0} .section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:12px}
+    h2{font-size:1.3rem;letter-spacing:-.02em;margin:0;font-weight:750} h3{font-size:1.04rem;line-height:1.3;margin:3px 0 6px;font-weight:700;overflow-wrap:anywhere}
+    .muted{color:var(--muted)} .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}
+    .metric,.panel,.product-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 22px #263b2b08}
+    .metric{padding:17px} .metric-label{color:var(--muted);font-size:.8rem} .metric-value{font-size:1.75rem;font-weight:760;letter-spacing:-.04em;margin-top:3px}
+    .panel{padding:18px} .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .detail-row{display:grid;grid-template-columns:minmax(140px, .7fr) minmax(0,1.3fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+    .detail-row:last-child{border-bottom:0} dt{font-weight:650;color:#445249;overflow-wrap:anywhere} dd{margin:0;min-width:0;overflow-wrap:anywhere}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f4;padding:10px;border-radius:8px;font-size:.78rem;margin:0}
+    .toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0} input,select,button{font:inherit;border:1px solid #d5ddd5;border-radius:10px;background:#fff;padding:9px 12px;color:var(--ink)}
+    input{flex:1;min-width:220px} button{cursor:pointer;font-weight:650} button:hover{background:var(--mint)}
+    .product-list{display:grid;gap:11px} .product-card{overflow:hidden} .product-main{padding:16px;display:flex;gap:14px;align-items:flex-start}
+    .product-image{width:78px;height:78px;object-fit:cover;background:#eef2ed;border-radius:12px;flex:none} .image-placeholder{display:grid;place-items:center;color:var(--green);font-weight:800}
+    .product-heading{min-width:0;flex:1} .product-kicker{font-size:.8rem;color:var(--muted);font-weight:650;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .status-pill{border-color:#d7e8d9;background:var(--mint);color:#285b43;font-weight:650;padding:2px 8px} .classification{margin:0;color:var(--green);font-weight:650;font-size:.88rem}
+    .product-description{margin:8px 0 0;color:#58665d} .product-price{font-weight:750;margin:8px 0 0} .source-link{display:inline-block;margin-top:6px;font-size:.84rem;font-weight:650;text-decoration:none}
+    .product-details{border-top:1px solid var(--line);padding:0 16px} summary{cursor:pointer;font-weight:650;color:var(--green);padding:11px 0} .product-details dl{margin:0 0 14px}
+    .category-row{margin:15px 0} .category-row>div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:.9rem} .bar-track{height:8px;background:#edf0eb;border-radius:99px;margin-top:6px;overflow:hidden}
+    .bar-track span{display:block;height:100%;background:linear-gradient(90deg,#285b43,#8bb18f);border-radius:99px}
+    .table-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:14px} table{width:100%;border-collapse:collapse;min-width:650px}
+    th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere} th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#526159;background:#f6f8f5}
+    tbody tr:last-child td{border-bottom:0} ul{padding-left:22px;margin:8px 0} li{padding:3px 0;overflow-wrap:anywhere}
+    .actions{display:flex;gap:8px;flex-wrap:wrap} .empty{padding:24px;text-align:center;background:#fff;border:1px dashed #cbd6cc;border-radius:14px;color:var(--muted)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    footer{color:var(--muted);font-size:.82rem;padding:16px 0 0;border-top:1px solid var(--line)} .hidden{display:none!important}
+    @media(max-width:720px){.two-col{grid-template-columns:1fr}.detail-row{grid-template-columns:1fr;gap:3px}.hero{padding:32px 0 26px}.product-image{width:60px;height:60px}}
+    @media print{body{background:#fff}.hero{background:#285b43!important;print-color-adjust:exact}.toolbar,.actions{display:none!important}.product-card,.panel,.metric{box-shadow:none;break-inside:avoid}.product-details{display:block}.product-details summary{display:none}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="container mx-auto">
+    <div class="eyebrow">Doce Cozinha · Operações de catálogo</div>
+    <h1>Relatório de extração</h1>
+    <p class="hero-subtitle">Visão detalhada da sincronização, dos produtos processados e do estado dos arquivos locais.</p>
+    <div class="hero-meta"><span class="meta-chip">Gerado: 2026-12-04T18:05:52.683577</span><span class="meta-chip">Inventário: lista-links-produtos.txt</span><span class="meta-chip">1 item(ns) no relatório</span></div>
+  </div></header>
+  <main class="container mx-auto">
+    <section class="section" aria-label="Resumo">
+      <div class="metrics">
+        <div class="metric transition-shadow hover:shadow-lg"><div class="metric-label">Inventário inicial → final</div><div class="metric-value">57 → 57</div></div>
+        <div class="metric"><div class="metric-label">Extraídos / confirmados</div><div class="metric-value">1</div></div>
+        <div class="metric"><div class="metric-label">Ignorados já confirmados</div><div class="metric-value">0</div></div>
+        <div class="metric"><div class="metric-label">Erros / produtos parciais</div><div class="metric-value">0 / 0</div></div>
+        <div class="metric"><div class="metric-label">Removidos por indisponibilidade</div><div class="metric-value">0</div></div>
+        <div class="metric"><div class="metric-label">Reclassificados</div><div class="metric-value">0</div></div>
+      </div>
+    </section>
+    <section class="section"><div class="section-head"><h2>Sincronização do inventário</h2><span class="status-pill">Não executada</span></div>
+      <div class="two-col"><div class="panel"><dl><div class="detail-row"><dt>Status</dt><dd>Não executada</dd></div><div class="detail-row"><dt>URL da loja</dt><dd>https://loja.infinitepay.io/docecozinhaliviacorrea</dd></div><div class="detail-row"><dt>Tentativa realizada</dt><dd>Não</dd></div><div class="detail-row"><dt>Categoria Todos selecionada</dt><dd>Não</dd></div><div class="detail-row"><dt>URLs encontradas na loja</dt><dd>0</dd></div><div class="detail-row"><dt>Inventário alterado</dt><dd>Não</dd></div><div class="detail-row"><dt>Arquivo de inventário</dt><dd>lista-links-produtos.txt</dd></div><div class="detail-row"><dt>Backup criado</dt><dd>Não necessário</dd></div><div class="detail-row"><dt>Erro de sincronização</dt><dd>Modo pontual: crawl e sincronização integral não executados.</dd></div></dl></div><div class="panel">
+        <h3>URLs adicionadas</h3><p class="muted">Nenhuma URL adicionada.</p>
+        <h3>URLs removidas na sincronização</h3><p class="muted">Nenhuma URL removida.</p>
+      </div></div>
+    </section>
+    <section class="section"><div class="section-head"><h2>Produtos extraídos e confirmados</h2><span id="visible-count" class="muted">1 produto(s)</span></div>
+      <div class="toolbar" role="search">
+        <label class="sr-only" for="search">Buscar produtos</label><input id="search" type="search" placeholder="Buscar por nome, ID, categoria, preço ou URL…" autocomplete="off">
+        <label class="sr-only" for="category-filter">Filtrar por categoria</label><select id="category-filter"><option value="">Todas as categorias</option><option value="Bebidas">Bebidas</option></select>
+        <label class="sr-only" for="status-filter">Filtrar por status</label><select id="status-filter"><option value="">Todos os status</option><option value="confirmado">confirmado</option></select>
+        <button class="transition-colors hover:bg-emerald-50 focus:ring-2 focus:ring-emerald-700" id="expand-all" type="button">Expandir detalhes</button><button class="transition-colors hover:bg-emerald-50 focus:ring-2 focus:ring-emerald-700" id="collapse-all" type="button">Recolher detalhes</button>
+      </div>
+      <div id="product-list" class="product-list"><article class="product-card" data-product-card data-category="Bebidas" data-status="confirmado" data-search="cvs5147 água mineral sem gás são lourenço 300ml bebidas água confirmado https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml  r$ 6,50"><div class="product-main"><img class="product-image" src="../../input/products/images/cvs5147.webp" alt="" loading="lazy"><div class="product-heading"><div class="product-kicker">cvs5147 <span class="status-pill">confirmado</span></div><h3>Água Mineral Sem Gás São Lourenço 300ml</h3><p class="classification">Bebidas · Água</p><p class="product-price">R$ 6,50</p><a class="source-link" href="https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml" target="_blank" rel="noopener noreferrer">Abrir página da loja ↗</a></div></div><details class="product-details"><summary>Ver todos os campos do produto</summary><dl><div class="detail-row"><dt>id</dt><dd>cvs5147</dd></div><div class="detail-row"><dt>slug</dt><dd>cvs5147-agua-mineral-com-limao-300ml</dd></div><div class="detail-row"><dt>url</dt><dd>https://loja.infinitepay.io/docecozinhaliviacorrea/cvs5147-agua-mineral-com-limao-300ml</dd></div><div class="detail-row"><dt>titulo</dt><dd>Água Mineral Sem Gás São Lourenço 300ml</dd></div><div class="detail-row"><dt>descricao</dt><dd><span class="muted">Não informado</span></dd></div><div class="detail-row"><dt>preco_brl</dt><dd>6.5</dd></div><div class="detail-row"><dt>preco_texto_fonte</dt><dd>R$ 6,50</dd></div><div class="detail-row"><dt>categoria</dt><dd>Bebidas</dd></div><div class="detail-row"><dt>subcategoria</dt><dd>Água</dd></div><div class="detail-row"><dt>imagem_url</dt><dd>https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fd2cb4412-9dab-4257-9924-3f476c30a274%3Fv%3D2026-11-29T20%3A36%3A57%2B00%3A00</dd></div><div class="detail-row"><dt>imagem_arquivo</dt><dd>input\products\images\cvs5147.webp</dd></div><div class="detail-row"><dt>seletores_html</dt><dd><pre>{
+  &quot;titulo&quot;: &quot;h1[data-testid=\&quot;product-name-txt\&quot;]&quot;,
+  &quot;preco&quot;: &quot;p[data-testid=\&quot;product-amount-txt\&quot;]&quot;,
+  &quot;descricao&quot;: &quot;p[data-testid=\&quot;accordion-item-content\&quot;]&quot;,
+  &quot;imagem&quot;: &quot;img[alt=\&quot;image-product\&quot;]&quot;
+}</pre></dd></div><div class="detail-row"><dt>status_extracao</dt><dd>confirmado</dd></div><div class="detail-row"><dt>erros_extracao</dt><dd><pre>[]</pre></dd></div><div class="detail-row"><dt>avisos_extracao</dt><dd><pre>[]</pre></dd></div><div class="detail-row"><dt>observacoes</dt><dd>A URL de origem veio exclusivamente de lista-links-produtos.txt. Título, preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria mapeadas em definitions.yaml: Bebidas / Água.</dd></div></dl></details></article></div>
+      <div id="no-results" class="empty hidden">Nenhum produto corresponde aos filtros.</div>
+    </section>
+    <section class="section"><div class="two-col">
+      <div><div class="section-head"><h2>Distribuição por categoria</h2></div><div class="panel"><div class="category-row"><div><strong>Bebidas</strong><span>19 produto(s)</span></div><div class="bar-track"><span style="width:33.3%"></span></div></div><div class="category-row"><div><strong>Entradas</strong><span>6 produto(s)</span></div><div class="bar-track"><span style="width:10.5%"></span></div></div><div class="category-row"><div><strong>Espumantes</strong><span>4 produto(s)</span></div><div class="bar-track"><span style="width:7.0%"></span></div></div><div class="category-row"><div><strong>Pratos</strong><span>11 produto(s)</span></div><div class="bar-track"><span style="width:19.3%"></span></div></div><div class="category-row"><div><strong>Sobremesas</strong><span>3 produto(s)</span></div><div class="bar-track"><span style="width:5.3%"></span></div></div><div class="category-row"><div><strong>Vinhos</strong><span>14 produto(s)</span></div><div class="bar-track"><span style="width:24.6%"></span></div></div></div></div>
+      <div><div class="section-head"><h2>Produtos reclassificados</h2></div><p class="muted">Nenhum registro.</p></div>
+    </div></section>
+    <section class="section"><div class="section-head"><h2>Indisponíveis removidos</h2></div>
+      <p class="muted">Nenhum registro.</p>
+    </section>
+    <section class="section"><div class="section-head"><h2>Estado da base de arquivos</h2><span class="muted">57 registro(s)</span></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">ID</th><th scope="col">Produto</th><th scope="col">Status</th><th scope="col">YAML</th><th scope="col">Imagem</th><th scope="col">Categoria</th></tr></thead><tbody><tr><td>aks4688</td><td>Bruschetta Mineirinha</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr><tr><td>ata9993</td><td>Fettuccine Gambari (camarão) Al Pomodoro</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>bbf0650</td><td>Limão Taiti Espremido Shot 25ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>bck0680</td><td>Vinho Tinto Seco V9 Carménere Reserva</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>bzu1643</td><td>Taça Vinho Branco Seco 180ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>cia9644</td><td>Risoto de Abóbora Com Costela de Boi Braseada E Crispy De Couve</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>csc8101</td><td>Água Tônica Antarctica Lata 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>cvs5147</td><td>Água Mineral Sem Gás São Lourenço 300ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>dcp7446</td><td>Petit Gâteau De Doce De Leite Diet Com Sorvete Zero Açúcar</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Sobremesas</td></tr><tr><td>ebu2976</td><td>Tornedor De Filé Mignon Com Arroz Piamontese</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>edf4391</td><td>Chardonnay V9 Reserva 2024</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>eol7652</td><td>Namorico D.O.C. Vinho Verde</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>eqs4668</td><td>Suco Del Valle Uva Lata 290ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>flx1079</td><td>Salmão ao Molho Cítrico com Tagliolini Artesanal</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>fwi4240</td><td>La Grupa Gran Selección Malbec</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>fzc2521</td><td>Bruschetta de tomate fresco gratinada com parmesão</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr><tr><td>gcq7124</td><td>Filé de Frango Empanado Ao Molho de Queijo Com Risoto Pomodoro</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>gmm7059</td><td>Partridge Reserva Pinot Noir 2023</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>hkz1214</td><td>Semifreddo De Frutas Vermelhas</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Sobremesas</td></tr><tr><td>hvh5052</td><td>Vinho Tinto Infinitum Primitivo Puglia</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>hxm9327</td><td>Guaraná Antartica Zero Lata 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>imc8197</td><td>Coca Cola Zero Lata 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>jgj3794</td><td>Suco Del Valle Maracujá Lata 290ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>jmm6051</td><td>Coca Cola Lata 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>ktz5206</td><td>Suco Integral Uva Panizzon 300ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>lem9922</td><td>Prato Infantil</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>lhf1740</td><td>Brownie De Café Com Sorvete De Creme</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Sobremesas</td></tr><tr><td>mgf8782</td><td>Espumante U By Undurraga Demi Sec</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Espumantes</td></tr><tr><td>mmq9843</td><td>Sprite Limão 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>mmz3801</td><td>Gnocchi De Batata Com Iscas de Filé Mignon ao Pomodoro</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>mqi1439</td><td>Vinho Tinto Infinitum Sangiovese Rubicone</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>mso1177</td><td>Taça Vinho Tinto Seco 180ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>nca1964</td><td>Bife de Chorizo Grelhado ao Chimichurri com Tagliolini Artesanal</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>njb4147</td><td>Mirablau Branco Brut</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Espumantes</td></tr><tr><td>oah1169</td><td>Suco Del Valle Goiaba Zero Açúcar Lata 290ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>ppb8058</td><td>Tilápia Crocante Com Molho Especial</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr><tr><td>qdg3150</td><td>Taxa De Rolha</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>qua0288</td><td>Condor Peak Merlot 2025</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>rfo8796</td><td>Vinho Tinto Infinitum Montepulciano d&#x27;Abruzzo</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>rkg5140</td><td>Gnocchi De Camarão Ao Molho De Limão Siciliano</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>rkj7602</td><td>Escalope De Filé Mignon Com Farofa De Castanhas</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>rrr1361</td><td>Heineken Long Neck 330ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>scs4375</td><td>Suco Del Valle Pessego Lata 290ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>sel3235</td><td>Água Mineral com Gás São Lourenço 300ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>svm2582</td><td>Guaraná Antartica Lata 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>tjc6926</td><td>Espumante Garibaldi Moscatel Rosé - 750ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Espumantes</td></tr><tr><td>uet3576</td><td>Sprite Limão Zero Açúcar 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>uxw8612</td><td>Cesta de Pães Artesanal de Fermentação Natural</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr><tr><td>vxt5547</td><td>Suco Del Valle Limão Classic Lata 290ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>wdq1724</td><td>Condor Peak Chardonnay 2025</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>wfu5561</td><td>Garibaldi Moscato Zero Álcool</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Espumantes</td></tr><tr><td>xdk1634</td><td>Stella Pure Gold Long Neck</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>xpz2112</td><td>H2O Limoneto 350ml</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Bebidas</td></tr><tr><td>xyc7659</td><td>Risoto de Funchi Chileno com Iscas de Filé Mignon</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Pratos</td></tr><tr><td>ymn1370</td><td>Root: 1 D.O. Valle De Casablanca Pinot Noir 2022</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Vinhos</td></tr><tr><td>yoc2899</td><td>Tirinhas de Frango Ao Molho de Requeijão</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr><tr><td>zfe0573</td><td>Palitos De Queijo Canastra Com Geleia de Pimenta</td><td>confirmado</td><td>Sim</td><td>Sim</td><td>Entradas</td></tr></tbody></table></div>
+    </section>
+    <section class="section"><div class="section-head"><h2>Arquivos do relatório</h2></div>
+      <div class="panel actions"><a class="source-link" href="extraction-report-20261204-180552.json" download>Baixar dados completos (JSON)</a><a class="source-link" href="extraction-report-20261204-180552.md">Abrir versão Markdown</a><button class="transition-colors hover:bg-emerald-50" type="button" onclick="window.print()">Imprimir / salvar PDF</button></div>
+    </section>
+    <footer>Relatório gerado automaticamente pelo fluxo de extração da Doce Cozinha. O status de extração não substitui a revisão independente da loja.</footer>
+  </main>
+  <script>
+    const searchInput = document.getElementById("search");
+    const categoryFilter = document.getElementById("category-filter");
+    const statusFilter = document.getElementById("status-filter");
+    const productCards = Array.from(document.querySelectorAll("[data-product-card]"));
+    const visibleCount = document.getElementById("visible-count");
+    const noResults = document.getElementById("no-results");
+    function applyFilters() {
+      const query = searchInput.value.trim().toLocaleLowerCase("pt-BR");
+      const category = categoryFilter.value;
+      const status = statusFilter.value;
+      let visible = 0;
+      for (const card of productCards) {
+        const matches = (!query || card.dataset.search.includes(query))
+          && (!category || card.dataset.category === category)
+          && (!status || card.dataset.status === status);
+        card.classList.toggle("hidden", !matches);
+        if (matches) visible += 1;
+      }
+      visibleCount.textContent = `${visible} de ${productCards.length} produto(s)`;
+      noResults.classList.toggle("hidden", visible !== 0);
+    }
+    searchInput.addEventListener("input", applyFilters);
+    categoryFilter.addEventListener("change", applyFilters);
+    statusFilter.addEventListener("change", applyFilters);
+    document.getElementById("expand-all").addEventListener("click", () => productCards.forEach(card => { if (!card.classList.contains("hidden")) card.querySelector("details").open = true; }));
+    document.getElementById("collapse-all").addEventListener("click", () => productCards.forEach(card => card.querySelector("details").open = false));
+  </script>
+</body>
+</html>

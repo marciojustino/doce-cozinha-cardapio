@@ -6,37 +6,149 @@ document:
   language: pt-BR
 design:
   palette:
-    paper: '#F7F2E9'
-    paper-deep: '#EAE2D4'
-    olive: '#596B56'
-    olive-dark: '#384438'
-    gold: '#B49A70'
-    rust: '#A96655'
-    ink: '#36372F'
-    muted: '#77756B'
-    rule: '#D8CEBD'
+    paper: '#FFFFFF'
+    paper-deep: '#F7F2E9'
+    olive: '#30745B'
+    olive-dark: '#30745B'
+    gold: '#F7B560'
+    rust: '#A66A79'
+    ink: '#35332F'
+    muted: '#929292'
+    rule: '#30745B'
+    section-rule: '#8E4C4B'
+    price: '#D9B875'
   typography:
-    display: Montserrat
-    section: Playfair Display
+    display: Lato
+    section: Lato
     body: Open Sans
     interface: Open Sans
-    header: Olivia
+    header: Lato
+    sizes:
+      section: 22pt
+      product: 9pt
+      description: 8.2pt
+      price: 11pt
+      cover_title: 25pt
+      cover_detail: 7pt
+      running_header: 7pt
+      section_group: 7pt
+      section_intro: 8pt
+      subsection: 8pt
+      footer: 6pt
+    weights:
+      section: 300
+      product: 300
+      description: 400
+      price: 300
+      cover_title: 300
+      cover_detail: 400
+      running_header: 300
+      section_group: 400
+      section_intro: 400
+      subsection: 300
+      footer: 400
+    letter_spacing:
+      section: 0.12em
+      product: 0.04em
+      cover_title: 0.04em
+      cover_detail: 0.08em
+      running_header: 0.08em
+      section_group: 0.12em
+      subsection: 0.12em
+      footer: 0.08em
+    line_heights:
+      cover_title: '0.95'
+      running_title: '1'
+      section: '1.05'
+      product: '1.25'
+      description: '1.45'
+      section_intro: '1.45'
+    styles:
+      section_intro: italic
   components:
+    page:
+      width: 210mm
+      height: 297mm
+      padding_top: 11mm
+      padding_right: 14mm
+      padding_bottom: 9mm
+      padding_left: 14mm
+    cover:
+      min_height: 43mm
+      margin_bottom: 4mm
+      padding_top: 1mm
+      padding_bottom: 2mm
+      stack_gap: 1mm
+      title_gap: 1mm
+      logo_width: 25mm
+      logo_height: 25mm
+      title_max_width: 120mm
+    running_header:
+      min_height: 16mm
+      margin_bottom: 5mm
+      logo_width: 12mm
+      logo_height: 12mm
+      logo_margin_right: 2mm
+      title_margin_left: 2mm
+      logo_image_scale: 63%
+    section_group_heading:
+      margin_bottom: 2mm
     food_image:
-      border_width: 0.25mm
-      border_radius: 1mm
+      width: 24mm
+      height: 24mm
+      border_width: 0.15mm
+      border_radius: 12mm
     text_only_row:
       min_height: 14mm
       vertical_padding: 1mm
+    section_heading:
+      dot_size: 1.5mm
+      rule_width: 0.25mm
+      dot_gap: 2mm
+      gap_after_divider: 2mm
+      stack_gap: 1.2mm
+      margin_bottom: 4mm
+      rule_min_width: 5mm
+    section_intro:
+      max_width: 125mm
+    subsection:
+      margin_top: 2mm
+      margin_bottom: 1mm
+    product_row:
+      divider_width: 0.25mm
+      food_divider_offset: 29mm
+      image_column: 25mm
+      gap: 4mm
+      min_height: 28mm
+      padding_top: 2mm
+      padding_bottom: 2.5mm
+    description:
+      margin_top: 1.2mm
+    price:
+      min_width: 22mm
+      margin_left: 2mm
+    footer:
+      min_height: 6mm
+      margin_top: 3mm
+      padding_top: 2mm
+      rule_width: 0.25mm
+    pagination:
+      first_page_budget: 194mm
+      following_page_budget: 218mm
+      group_heading_height: 8mm
+      section_heading_height: 10mm
+      subsection_heading_height: 11mm
   principles:
   - Use clear category headings and consistent item-name, description, and price hierarchy.
   - Keep descriptions concise and omit them when source data is absent.
   - Use food photography for dishes and desserts; keep beverage lists typographic.
   - Use the supplied logo consistently and preserve generous page margins.
-  - Use Playfair Display for section titles while preserving the Doce Cozinha palette and rectangular food photography.
+  - Use a clean white background, generous whitespace, and a centered original Doce Cozinha logo.
+  - Use circular crops for existing food photographs, keeping product names, descriptions, prices, and local imagery unchanged.
 research:
   consulted_on: 2026-11-26
-  scope_note: References are template galleries and platform-authored examples, used for general visual direction rather than copying a specific template.
+  scope_note: References are template galleries and platform-authored examples, used for general visual direction rather than
+    copying a specific template.
   sources:
   - title: 10 Modelos de Cardapio Gratuitos que Todo Restaurante Precisa
     publisher: BOWWE
@@ -60,7 +172,8 @@ research:
     reuse: General inspiration only; no template copy, wording, images, logo, or distinctive graphics reused.
     observations:
     - Course-led food sections and repeated name, description, image, and price fields informed the menu hierarchy.
-    - Retain Doce Cozinha's palette, fonts, square-cornered imagery, section names, and product data for a distinct result.
+    - Use only general editorial principles; preserve the Doce Cozinha logo, brand palette, Portuguese labels, and local product
+      data in an original composition.
 catalog:
   category_order:
   - Entradas
@@ -68,6 +181,7 @@ catalog:
   - Sobremesas
   - Bebidas
   - Vinhos
+  - Espumantes
   section_group_headings:
     Bebidas: Para acompanhar
   product_display:
@@ -78,6 +192,7 @@ catalog:
     text_only_categories:
     - Bebidas
     - Vinhos
+    - Espumantes
     required_fields:
       food:
       - image
@@ -94,17 +209,22 @@ catalog:
   - Água
   - Cervejas
   wine_order:
-  - Vinhos
-  - Espumantes
+  - Tintos
+  - Brancos
+  - Rosés
+  - Taças
+  - Outros
   - Serviço
   flow_groups:
   - - Bebidas
     - Vinhos
+    - Espumantes
   section_intros:
     Entradas: Para abrir a mesa
     Pratos: Receitas para apreciar sem pressa
     Bebidas: ''
-    Vinhos: Rótulos e serviço para acompanhar a mesa
+    Vinhos: Rótulos para acompanhar a mesa
+    Espumantes: ''
     Sobremesas: Um final feito para ficar na memória
   category_ids:
     Entradas:
@@ -130,6 +250,11 @@ catalog:
     - dcp7446
     - hkz1214
     - lhf1740
+    Espumantes:
+    - mgf8782
+    - njb4147
+    - tjc6926
+    - wfu5561
   beverage_groups:
     Refrigerantes:
     - csc8101
@@ -152,28 +277,26 @@ catalog:
     - cvs5147
     - sel3235
     Cervejas:
-    - mrv6349
     - rrr1361
     - xdk1634
   wine_groups:
-    Vinhos:
+    Tintos:
     - bck0680
-    - bzu1643
-    - edf4391
-    - eol7652
     - fwi4240
     - gmm7059
     - hvh5052
-    - mgf8782
     - mqi1439
-    - mso1177
-    - njb4147
     - qua0288
     - rfo8796
-    - tjc6926
-    - wdq1724
     - ymn1370
-    Espumantes:
-    - wfu5561
+    Brancos:
+    - edf4391
+    - eol7652
+    - wdq1724
+    Rosés: []
+    Taças:
+    - bzu1643
+    - mso1177
+    Outros: []
     Serviço:
     - qdg3150

@@ -6,8 +6,8 @@ descricao: null
 preco_brl: 8.0
 preco_texto_fonte: R$ 8,00
 categoria: Bebidas
-subcategoria: "Sucos"
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F7b2c7aa5-f9f1-4f63-bed7-9a56522b55a2%3Fv%3D2026-04-12T01%3A02%3A26%2B00%3A00
+subcategoria: Sucos
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F2fa18615-dcaa-4015-ae0a-f65fc818ceb3%3Fv%3D2026-11-29T20%3A29%3A27%2B00%3A00
 imagem_arquivo: input\products\images\scs4375.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -17,5 +17,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Bebidas / Sucos.'

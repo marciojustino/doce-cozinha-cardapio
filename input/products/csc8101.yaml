@@ -6,8 +6,8 @@ descricao: null
 preco_brl: 9.0
 preco_texto_fonte: R$ 9,00
 categoria: Bebidas
-subcategoria: "Refrigerantes"
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F8f64c512-2382-4c7c-a579-8b1ee562f4b5%3Fv%3D2026-04-19T15%3A33%3A49%2B00%3A00
+subcategoria: Refrigerantes
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4e3333f8-34e3-4adb-97c3-513d1a65a863%3Fv%3D2026-11-29T20%3A25%3A08%2B00%3A00
 imagem_arquivo: input\products\images\csc8101.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -17,5 +17,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Bebidas / Refrigerantes.'

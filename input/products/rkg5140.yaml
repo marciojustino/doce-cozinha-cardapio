@@ -7,7 +7,7 @@ preco_brl: 75.9
 preco_texto_fonte: R$ 75,90
 categoria: Pratos
 subcategoria: null
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F9671cbe3-6f33-4256-89e2-1a04cf36aa24%3Fv%3D2026-04-19T15%3A04%3A46%2B00%3A00
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F9dc913bc-8f44-4a93-9ec1-f9ba0c3c4eab%3Fv%3D2026-11-29T21%3A06%3A43%2B00%3A00
 imagem_arquivo: input\products\images\rkg5140.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -17,5 +17,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Pratos.'

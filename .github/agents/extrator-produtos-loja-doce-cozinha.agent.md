@@ -24,6 +24,10 @@ Sempre exiba esta mensagem no início da resposta/interação:
 1. Leia `.memory/MEMORY.md` **antes de qualquer outra ação**. Consulte `.memory/decisions.md`, `.memory/runs.md` e `.memory/backlog.md` quando necessário.
 2. Atualize a memória de forma otimizada ao final de ações relevantes: registre apenas estado, decisões duráveis, resultado e pendências (caminhos/comandos), sem copiar YAMLs, imagens, PDFs ou logs completos. Rotacione `runs.md`.
 
+## Registro de consumo
+
+Se esta execução alterar arquivos do projeto, registre o bloco da tarefa em `reports/agents/usage-ledger.jsonl` conforme `AGENTS.md` e execute `python scripts/report_agent_usage.py`. Use somente métricas exatas fornecidas pela telemetria; registre como indisponíveis quando não houver acesso e não distribua o consumo entre arquivos.
+
 # Processo obrigatório
 
 1. Leia `README.md` e confira `lista-links-produtos.txt` antes de executar. Esse inventário é a única fonte de URLs e de quais produtos processar. Não descubra nem inclua produtos por conta própria.

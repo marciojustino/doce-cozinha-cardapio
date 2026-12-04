@@ -1,12 +1,12 @@
 id: hxm9327
 slug: hxm9327-guarana-antartica-zero-lata-250ml
 url: https://loja.infinitepay.io/docecozinhaliviacorrea/hxm9327-guarana-antartica-zero-lata-250ml
-titulo: Guaraná Antartica Zero Lata 250ml
-descricao: Zero Açúcar
+titulo: Guaraná Antartica Zero Lata 350ml
+descricao: null
 preco_brl: 9.0
 preco_texto_fonte: R$ 9,00
 categoria: Bebidas
-subcategoria: "Refrigerantes"
+subcategoria: Refrigerantes
 imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fea2505c0-7fac-46ec-9ffa-042d31566d54%3Fv%3D2026-11-15T18%3A55%3A08%2B00%3A00
 imagem_arquivo: input\products\images\hxm9327.webp
 seletores_html:
@@ -17,5 +17,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Bebidas / Refrigerantes.'

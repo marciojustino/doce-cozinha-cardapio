@@ -6,8 +6,8 @@ descricao: null
 preco_brl: 6.5
 preco_texto_fonte: R$ 6,50
 categoria: Bebidas
-subcategoria: "Água"
-imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Fbe310605-1eae-4c4e-9860-1d1cfa998d8e%3Fv%3D2026-04-12T00%3A38%3A05%2B00%3A00
+subcategoria: Água
+imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2Febda5f66-03d6-4c45-91c9-7c7aa0b1af78%3Fv%3D2026-11-29T20%3A39%3A35%2B00%3A00
 imagem_arquivo: input\products\images\sel3235.webp
 seletores_html:
   titulo: h1[data-testid="product-name-txt"]
@@ -17,5 +17,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Bebidas / Água.'

@@ -53,23 +53,40 @@ Depois da execução:
 Quando o pedido for somente gerar ou validar o cardápio, use o catálogo existente e execute:
 
 ```bash
-python gerador-cardapio/gerar_cardapio.py --check
-python gerador-cardapio/gerar_cardapio.py
+python scripts/menu_workflow.py catalog
+python scripts/menu_workflow.py verify
+python scripts/menu_workflow.py generate
 ```
 
-Faça o pré-check e a geração em chamadas separadas. O gerador confere os dados, categorias e imagens; valida as regras de conteúdo, fontes, carregamento das imagens e paginação; e informa a contagem de itens, formato e overflow.
+O runner executa subprocessos determinísticos e retorna um resumo JSON compacto: `catalog` verifica inventário/YAMLs/imagens; `verify` também executa o pré-check do gerador; `generate` executa as validações e, se passarem, gera HTML/PDF. Use apenas o modo correspondente ao pedido. Para itens incompletos, `--allow-incomplete` só pode ser usado com autorização explícita do usuário e é encaminhado ao gerador.
+
+Esse caminho reduz chamadas repetidas e evita carregar logs extensos no contexto do agente; em sucesso, consulte o resumo. Em falha, use os diagnósticos incluídos para investigar apenas a etapa necessária.
+
+A geração técnica não representa aprovação visual. Apresente o HTML/PDF recém-gerado e aguarde confirmação explícita do usuário antes de registrar a versão como aprovada. O runner não faz scraping nem sincroniza o inventário.
 
 Quando o pedido combinar atualização de catálogo e geração, mantenha as fases separadas: **crawl/extração → validação estrutural → revisão independente → geração do cardápio**, registrando o resultado de cada etapa. Se o usuário autorizar gerar com dados incompletos, `--allow-incomplete` permite ignorar produtos parciais e reporta as exclusões.
 
+## Relatório de consumo de agentes
+
+Alterações feitas com agentes devem ser registradas por bloco de tarefa/turno em `reports/agents/usage-ledger.jsonl`, sem ratear tokens entre arquivos. Inclua as métricas exatas por modelo quando a telemetria as fornecer; use `partial` ou `unavailable` e valores `null` para dados ausentes, nunca estimativas nem zeros substitutos.
+
+Após atualizar o ledger, gere novamente o relatório compartilhável:
+
+```bash
+python scripts/report_agent_usage.py
+```
+
+O relatório HTML responsivo fica em `reports/agents/token-usage-report.html`, com resumo, filtros, métricas por alteração/modelo e acumulados cronológicos. Ele usa Tailwind via CDN, portanto a estilização completa precisa de conexão à internet. O histórico retrospectivo inclui somente sessões e eventos de consumo preservados na telemetria local.
+
 ### Especificação visual vigente
 
-- PDF em formato **A4 retrato**, com paginação sem overflow.
-- Cabeçalho/capa full-bleed, imagem intimista, gradiente preto escurecendo a parte inferior, sem borda, logomarca ao lado de `Doce Menu`.
-- **Olivia** em `Doce Menu` e nos textos do cabeçalho recorrente, carregada de `input/marca/Olivia.ttf`. Na capa, `COZINHA ITALIANA · ALMA MINEIRA` e `Doce Cozinha · Lívia Corrêa` mantêm Playfair Display.
-- **Playfair Display** em títulos de seção; **Montserrat** em categorias/subgrupos e nomes dos itens.
-- **Open Sans** em descrições, preços/valores e textos de apoio fora dos cabeçalhos. Montserrat, Open Sans e Playfair Display WOFF2 ficam em `gerador-cardapio/assets/fonts/`.
-- Entradas, Pratos e Sobremesas: imagem, nome, descrição somente se houver na fonte e valor. Bebidas e Vinhos: nome, descrição somente se houver e valor, sem imagem.
-- Categorias e sequências de subgrupos seguem `knowledge-sources/definitions.yaml`; Vinhos segue Vinhos → Espumantes → Serviço. Cervejas e Vinhos fluem sem quebra forçada quando houver espaço.
+- A base Italia Taste e os refinamentos atuais foram revisados e aprovados pelo usuário em 2026-12-04. Preservar os tokens abaixo nas próximas gerações; só alterar mediante solicitação explícita.
+- PDF em formato **A4 retrato**, com fundo branco, abertura editorial limpa, logomarca original centralizada e paginação sem overflow.
+- **Lato Light** nos títulos de seção e `Doce Menu`, nomes de produtos, subgrupos e preços; **Open Sans regular** em descrições, assinaturas da capa e textos de apoio. As fontes WOFF2 são locais; a licença OFL da Lato fica em `gerador-cardapio/assets/fonts/OFL-Lato.txt`.
+- Títulos de categoria em verde botânico de 22 pt, com ponto âmbar e filete vinho à direita; sem filete inferior no cabeçalho recorrente ou em “Para acompanhar”. Nomes em rosa queimado, descrições cinza, preços champagne em 11 pt sem negrito e separadores verdes alinhados à coluna textual. Categorias após filetes divisores têm 2 mm de respiro vertical. Tokens e medidas estão em `knowledge-sources/definitions.yaml`.
+- Entradas, Pratos e Sobremesas: foto local circular, nome, descrição somente se houver na fonte e valor. Bebidas, Vinhos e Espumantes: nome, descrição somente se houver e valor, sem imagem.
+- Categorias e sequências seguem `knowledge-sources/definitions.yaml`; Vinhos segue Tintos → Brancos → Rosés → Taças → Outros → Serviço; Espumantes é categoria principal. Produtos são ordenados alfabeticamente dentro de cada grupo.
+- Bebidas, Vinhos e Espumantes fluem sem quebra forçada quando houver espaço.
 
 ## Artefatos e integridade
 

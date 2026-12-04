@@ -7,7 +7,7 @@ descricao: Aproximadamente meia taça. Vinho tinto seco (cabernet savignon ou me
 preco_brl: 30.0
 preco_texto_fonte: R$ 30,00
 categoria: Vinhos
-subcategoria: null
+subcategoria: Taças
 imagem_url: https://assets.infinitepay.io/unsafe/3840x0/filters:quality(75)/https%3A%2F%2Finfinitepay-sales.services.production.infinitepay.io%2Fpdv%2Fv1%2Fproducts%2Fvariation%2Fmedia_proxy%2F4dc1da48-e202-4d75-8c97-5fa23e398cd7%3Fv%3D2026-11-14T21%3A52%3A28%2B00%3A00
 imagem_arquivo: input\products\images\mso1177.webp
 seletores_html:
@@ -18,5 +18,6 @@ seletores_html:
 status_extracao: confirmado
 erros_extracao: []
 avisos_extracao: []
-observacoes: A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
-  preço, descrição e imagem foram buscados nos seletores HTML configurados. A categoria e a subcategoria não são extraídas da página; são definidas no mapeamento do projeto.
+observacoes: 'A URL de origem veio exclusivamente de lista-links-produtos.txt. Título,
+  preço, descrição e imagem foram buscados nos seletores HTML configurados. Categoria/subcategoria
+  mapeadas em definitions.yaml: Vinhos / Taças.'

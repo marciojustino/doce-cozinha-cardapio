@@ -11,15 +11,17 @@ Manter dois domínios coordenados e separados: (1) sincronização, extração e
 - **Revisor:** compara todos os produtos com as páginas atuais da loja; é independente e não altera arquivos.
 - **Gerador de cardápio:** produz/valida PDF e HTML usando apenas o catálogo local e as regras visuais.
 
-## Estado atual — 2026-11-26
-
-- Inventário sincronizado: **58 URLs**; última extração: **58/58 confirmados**, 0 erros; validação estrutural: **58 YAMLs e 58 imagens**.
-- Revisão independente: **54 conformes, 4 divergências de identidade do slug e 0 não verificáveis**. A divergência apontada é entre o slug do URL e a identidade atual da página; títulos, preços e demais campos reportados conferiram.
-- Classificações confirmadas pelo usuário: uma categoria principal por produto e `subcategoria` obrigatória/nula quando não aplicável; `ppb8058` = Entradas, `bbf0650` = Bebidas / Sucos, `ktz5206` = Bebidas / Sucos, `wfu5561` = Vinhos / Espumantes. URLs de `bzu1643`, `mso1177`, `cvs5147` e `ktz5206` confirmadas como intencionais apesar de slugs descritivos desatualizados.
-- Cardápio mais recente: **58 itens, A4 retrato, 8 páginas, sem overflow**; ordem Entradas → Pratos → Sobremesas → Bebidas → Vinhos, divisor “Para acompanhar” e títulos de seção em Playfair Display. O usuário revisou e aprovou a versão em 2026-11-26.
-- A migração de classificação está concluída em 58 YAMLs; validação estrutural confirmou 58 YAMLs e 58 imagens. Não foi feita nova extração da loja.
+## Estado atual — 2026-12-04
+- Regeneração após a atualização pontual de `cvs5147`, às 18:06: `python scripts/menu_workflow.py generate` passou com 57 URLs/YAMLs/imagens, 57 classificados/renderizados e paginação sem overflow. Saídas atualizadas: `gerador-cardapio/menu-livia-correa.html` (26.396 bytes) e `.pdf` (4.380.850 bytes); PDF verificado em 9 páginas A4 retrato. HTML contém 57 linhas de produto, 20 fotos de alimentos e 37 itens text-only; o título e o preço de `cvs5147` estão presentes. Padrão visual preservado; aprovação visual continua pendente.
+- Extração/sincronização de 17:51: `Todos` retornou 57 URLs; o inventário tinha 58 e terminou com 57 após remoção na sincronização de `dzb3999` (artefatos locais/mapeamento limpos; não classificado como indisponibilidade confirmada). Os 57 restantes foram ignorados pelo extrator como previamente confirmados, portanto 0 foram reextraídos ao vivo. `validate.py` passou com 57 URLs, 57 YAMLs e 57 imagens.
+- Revisão independente de todos os 57 produtos: **52 CONFERE, 5 DIVERGENTE, 0 NÃO VERIFICÁVEL**. As divergências de URL/slug são `bzu1643`, `mso1177`, `cvs5147`, `ktz5206` e `hxm9327`; identidade/título/preço atuais conferem com os YAMLs, mas slugs antigos conflitam com a página para os cinco. O revisor não conseguiu inspecionar visualmente os pixels das imagens locais. O status “confirmado” do relatório do extrator não significa revisão atual, pois 57/57 foram ignorados.
+- Classificações vigentes: uma categoria principal por produto e `subcategoria` obrigatória/nula quando não aplicável; Espumantes é categoria principal separada de Vinhos. Contagens: Vinhos 14 e Espumantes 4. Vinhos agrupados por Tintos, Brancos, Rosés, Taças, Outros e Serviço, com nomes em ordem alfabética dentro dos grupos.
+- Padrão visual vigente: **57 produtos, A4 retrato, 9 páginas, sem overflow**; ordem Entradas → Pratos → Sobremesas → Bebidas → Vinhos → Espumantes, texto “Para acompanhar” preservado, capa branca com logomarca centralizada e fotos de comida circulares. Mantêm-se os refinamentos aprovados: sem filetes inferiores no cabeçalho recorrente e em “Para acompanhar”, títulos de categoria de 22 pt, preços de 11 pt e respiro de 2 mm após filetes divisores. Novas gerações exigem aprovação visual explícita.
+- Runner determinístico `scripts/menu_workflow.py` valida catálogo, faz pré-check e gera sem scraping; a geração corrente passou para os 57 produtos. Os artefatos HTML/PDF foram inspecionados tecnicamente e aguardam revisão visual do usuário.
+- Classificações permanecem consistentes nos 57 YAMLs; `validate.py` passou. A aprovação do catálogo permanece distinta da validação técnica da geração.
 - Os relatórios de extração agora são gerados em HTML interativo, JSON e Markdown. O HTML inclui todos os campos do YAML por produto, status da sincronização, categorias, reclassificações e estado dos arquivos; filtro de texto/categoria/status e impressão. Não executar crawl só para validar o template.
-- Tipografia vigente: Olivia (`input/marca/Olivia.ttf`) em `Doce Menu` e no cabeçalho recorrente; Playfair Display nos títulos de seção e em `COZINHA ITALIANA · ALMA MINEIRA` / `Doce Cozinha · Lívia Corrêa`; Montserrat em nomes e subgrupos, Open Sans em descrições, preços e apoio.
+- Relatório de consumo dos agentes disponível em `reports/agents/token-usage-report.html`, gerado de `reports/agents/usage-ledger.jsonl` por `python scripts/report_agent_usage.py`. Retrospecto após esta execução: 22 registros em 10 sessões, 69.732.766 tokens de entrada+saída e 152.362.433.500 nano-AIU; o turno atual está marcado indisponível e não altera as métricas medidas. A atribuição é por tarefa/turno, nunca por arquivo.
+- Estilo vigente: Lato Light 300 em `Doce Menu`, cabeçalho, títulos, subgrupos, nomes e preços; Open Sans 400 em descrições e apoio. Títulos de categoria em 22 pt, verde botânico, com ponto âmbar e filete vinho à direita; sem filetes inferiores no cabeçalho recorrente e no texto “Para acompanhar”; nomes rosa queimado, preços champagne 11 pt e filetes verdes sob os itens alinhados à coluna textual; após filetes divisores entre categorias, aplicar respiro vertical de 2 mm. Lato WOFF2 e licença OFL estão em `gerador-cardapio/assets/fonts/`.
 
 ## Regras operacionais essenciais
 
@@ -27,14 +29,17 @@ Manter dois domínios coordenados e separados: (1) sincronização, extração e
 - Extração: abrir a loja, selecionar `Todos`, coletar URLs e sincronizar `lista-links-produtos.txt`; criar backup quando houver diferenças. Se o crawl vier vazio, preservar o inventário local.
 - Produtos com extração confirmada e arquivos válidos podem ser ignorados pelo extrator. Portanto, uma execução do script não prova que todos foram reabertos; o revisor independente deve conferir o inventário completo.
 - `python scripts/validate.py` verifica inventário ↔ YAMLs ↔ imagens; não verifica fidelidade à loja nem layout do PDF.
+- Para tarefas determinísticas do cardápio, prefira `python scripts/menu_workflow.py catalog|verify|generate` e leia o resumo JSON; investigue logs/fontes completas somente em caso de falha ou mudança de código. Não automatizar extração/sincronização sem solicitação explícita.
+- Para alterações feitas por agentes, registre um bloco de tarefa/turno em `reports/agents/usage-ledger.jsonl` e gere `reports/agents/token-usage-report.html`; use métricas exatas quando disponíveis e `null`/indisponível quando não, sem estimar ou distribuir tokens por arquivo. O relatório usa Tailwind CDN.
 - Pedido combinado segue fases: extração → validação estrutural → revisão independente → geração do cardápio. Não declarar catálogo revisado sem parecer do revisor.
-- Cardápio: Entradas, Pratos e Sobremesas exibem imagem; Bebidas e Vinhos são text-only. Descrição só aparece quando preenchida na fonte.
+- Cardápio: Entradas, Pratos e Sobremesas exibem imagem; Bebidas, Vinhos e Espumantes são text-only. Descrição só aparece quando preenchida na fonte.
 
 ## Design e paginação vigentes
 
-- A4 retrato; capa full-bleed com gradiente preto escurecendo a parte inferior, sem borda, logomarca ao lado de `Doce Menu`.
-- Seções na ordem Entradas → Pratos → Sobremesas → Bebidas → Vinhos; divisor “Para acompanhar” antes de Bebidas/Vinhos. Referências externas servem só para inspiração geral; manter identidade e recursos próprios.
-- Bebidas: Refrigerantes → Sucos → Água → Cervejas. Vinhos: Vinhos → Espumantes → Serviço. Cervejas e Vinhos fluem sem quebra forçada quando houver espaço.
+- A4 retrato; capa branca com logomarca centralizada, sem foto de capa; fotos de comida circulares. Lato Light em títulos, nomes e preços; Open Sans nas descrições e apoio.
+- Paleta operacional do guia Italia Taste: fundo `#FFFFFF`, verde `#30745B`, linha de seção `#8E4C4B`, nomes `#A66A79`, ponto `#F7B560`, preços `#D9B875` e descrições `#929292`. Valores são aproximações visuais; manter legibilidade na impressão.
+- Seções na ordem Entradas → Pratos → Sobremesas → Bebidas → Vinhos → Espumantes; texto “Para acompanhar” antes da seção de Bebidas, sem filete inferior. Referências externas servem só para inspiração geral; manter identidade e recursos próprios.
+- Bebidas: Refrigerantes → Sucos → Água → Cervejas. Vinhos: Tintos → Brancos → Rosés → Taças → Outros → Serviço; produtos alfabéticos dentro de cada grupo. Cervejas, Vinhos e Espumantes fluem sem quebra forçada quando houver espaço.
 - Configuração operacional em `knowledge-sources/definitions.yaml`; tokens e especificações em `knowledge-sources/design-system/`; agente e processo completos em `AGENTS.md`, `README.md` e `.github/agents/`.
 
 ## Índice da memória
